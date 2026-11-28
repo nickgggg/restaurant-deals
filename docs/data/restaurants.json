@@ -59,7 +59,7 @@
     "last_scanned_cities": [
       "Westminster"
     ],
-    "last_source_scan_at": "2026-11-27T22:53:48Z",
+    "last_source_scan_at": "2026-11-28T21:51:38Z",
     "map_cells": 458,
     "official_websites": 1486,
     "operational_count": 1898,
@@ -70,7 +70,7 @@
     "successful_map_cells": 54
   },
   "discovery_version": 4,
-  "generated_at": "2026-11-27T22:53:48Z",
+  "generated_at": "2026-11-28T21:51:38Z",
   "refresh_after": "2026-12-03T19:49:04Z",
   "restaurants": [
     {
@@ -29029,7 +29029,7 @@
       "phone": "(562) 596-8508",
       "place_id": "ChIJG64eir0v3YAR-daX7GhEavs",
       "primary_type": "fast_food_restaurant",
-      "specials_checked_at": "2026-10-29T19:48:05Z",
+      "specials_checked_at": "2026-11-28T21:51:12Z",
       "specials_discovery_version": 4,
       "specials_pages": [
         {
@@ -32991,7 +32991,7 @@
       "phone": "(562) 596-0636",
       "place_id": "ChIJaQ3vw90v3YARlJxsz-hMVHE",
       "primary_type": "breakfast_restaurant",
-      "specials_checked_at": "2026-10-29T19:48:05Z",
+      "specials_checked_at": "2026-11-28T21:51:12Z",
       "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
@@ -35788,7 +35788,7 @@
       "phone": "(562) 346-2277",
       "place_id": "ChIJW1vaY-Qv3YAR7s0-nPKvnwk",
       "primary_type": "italian_restaurant",
-      "specials_checked_at": "2026-10-29T19:48:05Z",
+      "specials_checked_at": "2026-11-28T21:51:12Z",
       "specials_discovery_version": 4,
       "specials_pages": [
         {
@@ -37228,6 +37228,7 @@
       "primary_type": "chinese_restaurant",
       "specials_checked_at": "2026-10-29T19:48:05Z",
       "specials_discovery_version": 4,
+      "specials_error": "OSError: [Errno 39] Directory not empty: '/tmp/restaurant-deals-chrome-2sqivwq3'",
       "specials_pages": [],
       "types": [
         "chinese_restaurant",
@@ -41468,7 +41469,7 @@
       "phone": "(562) 825-0130",
       "place_id": "ChIJqZq9Bdkv3YARF0HbMfkAOhA",
       "primary_type": "hamburger_restaurant",
-      "specials_checked_at": "2026-10-29T19:48:05Z",
+      "specials_checked_at": "2026-11-28T21:51:12Z",
       "specials_discovery_version": 4,
       "specials_pages": [
         {
@@ -43250,7 +43251,7 @@
       "phone": "(562) 598-6456",
       "place_id": "ChIJewiSa_sv3YAR3QnDrt9ZAIg",
       "primary_type": "bar_and_grill",
-      "specials_checked_at": "2026-10-29T19:48:05Z",
+      "specials_checked_at": "2026-11-28T21:51:12Z",
       "specials_discovery_version": 4,
       "specials_pages": [
         {
@@ -43272,10 +43273,34 @@
           "url": "https://www.hennesseystavern.com/promotions-rewards"
         },
         {
-          "confidence": "medium",
-          "discovered_via": "page_text",
-          "label": "Website specials",
-          "url": "https://www.hennesseystavern.com/locations-seal-beach"
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://www.hennesseystavern.com/promotions/2024/all-day-long"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://www.hennesseystavern.com/promotions/bloody-mary"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://www.hennesseystavern.com/promotions/cocktail-of-the-month"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://www.hennesseystavern.com/promotions/half-century-highball"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://www.hennesseystavern.com/promotions/happy-hours"
         }
       ],
       "types": [
@@ -43956,26 +43981,14 @@
       "phone": "(562) 799-9552",
       "place_id": "ChIJY72dLmcu3YARY1cRNz4du_0",
       "primary_type": "american_restaurant",
-      "specials_checked_at": "2026-10-29T19:48:05Z",
+      "specials_checked_at": "2026-11-28T21:51:12Z",
       "specials_discovery_version": 4,
       "specials_pages": [
         {
           "confidence": "high",
           "discovered_via": "site_link",
-          "label": "click here to learn more",
-          "url": "https://hofshut.com/promotions/fall-winter-gather-together-2026"
-        },
-        {
-          "confidence": "high",
-          "discovered_via": "site_link",
           "label": "View the Happy Hour menu",
           "url": "https://hofshut.com/promotions/happy-hour"
-        },
-        {
-          "confidence": "high",
-          "discovered_via": "site_link",
-          "label": "click here to learn more",
-          "url": "https://hofshut.com/promotions/thanksgiving"
         },
         {
           "confidence": "high",
@@ -44788,7 +44801,7 @@
       "phone": "(562) 493-2722",
       "place_id": "ChIJW7hfqa4v3YARb79AzLwjji0",
       "primary_type": "american_restaurant",
-      "specials_checked_at": "2026-10-29T19:48:05Z",
+      "specials_checked_at": "2026-11-28T21:51:12Z",
       "specials_discovery_version": 4,
       "specials_pages": [
         {
@@ -45525,7 +45538,7 @@
       "phone": "(562) 430-9009",
       "place_id": "ChIJk4MpMtgv3YARTzBK4MZszgo",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-10-29T19:48:05Z",
+      "specials_checked_at": "2026-11-28T21:51:12Z",
       "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
@@ -47476,7 +47489,7 @@
       "phone": "(800) 786-1000",
       "place_id": "ChIJNQzTsiLczYAR06A9OOXb4VQ",
       "primary_type": "hamburger_restaurant",
-      "specials_checked_at": "2026-10-29T19:48:05Z",
+      "specials_checked_at": "2026-11-28T21:51:12Z",
       "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
@@ -48151,7 +48164,7 @@
       "phone": "(562) 431-6400",
       "place_id": "ChIJ3c5MZlMu3YARxgBESjVDHdw",
       "primary_type": "american_restaurant",
-      "specials_checked_at": "2026-10-29T19:48:05Z",
+      "specials_checked_at": "2026-11-28T21:51:12Z",
       "specials_discovery_version": 4,
       "specials_pages": [
         {
@@ -49708,7 +49721,7 @@
       "phone": "(562) 626-8202",
       "place_id": "ChIJS_8xEvsv3YARy0LaNg9crms",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-10-29T19:48:05Z",
+      "specials_checked_at": "2026-11-28T21:51:12Z",
       "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
