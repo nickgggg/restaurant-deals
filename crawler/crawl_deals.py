@@ -8,7 +8,7 @@ import sys
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass, field
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from decimal import Decimal
 from html.parser import HTMLParser
 from pathlib import Path
@@ -16,6 +16,7 @@ from typing import Any, Iterable, TypedDict
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlparse
 from urllib.request import Request, urlopen
+from zoneinfo import ZoneInfo
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -948,8 +949,16 @@ def sort_deals(deals: list[dict]) -> list[dict]:
     return sorted(deals, key=lambda deal: (deal.get("status") != "active", deal.get("restaurant", ""), deal.get("validity", ""), deal.get("summary", "")))
 
 
+def offer_expired(deal: dict, today: date) -> bool:
+    try:
+        return date.fromisoformat(deal.get("valid_through") or "") < today
+    except (TypeError, ValueError):
+        return False
+
+
 def main() -> int:
     now = utc_now()
+    today = now.astimezone(ZoneInfo("America/Los_Angeles")).date()
     sources = load_sources()
     existing = load_existing()
     all_deals: list[dict] = []
@@ -972,12 +981,12 @@ def main() -> int:
         all_deals.extend(deals)
         source_statuses.append(status)
 
-    rejected_ids = {deal["id"] for deal in all_deals if not is_verified_offer(deal)}
+    rejected_ids = {deal["id"] for deal in all_deals if offer_expired(deal, today) or not is_verified_offer(deal)}
     all_deals = [deal for deal in all_deals if deal["id"] not in rejected_ids]
     all_deals, suppressed_ids = merge_duplicate_deals(all_deals)
     all_deals = [annotate_deal(deal) for deal in all_deals]
     seen_ids = {deal["id"] for deal in all_deals} | suppressed_ids | rejected_ids
-    all_deals.extend(carry_forward_stale(existing, seen_ids, now))
+    all_deals.extend(deal for deal in carry_forward_stale(existing, seen_ids, now) if not offer_expired(deal, today))
     all_deals, retired_variants = archive_replaced_variants(all_deals, now)
     history_count = write_history(retired_variants, now)
     active_count = sum(1 for deal in all_deals if deal.get("status") == "active")

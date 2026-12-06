@@ -18,7 +18,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any, Iterable
 from urllib.error import HTTPError, URLError
-from urllib.parse import urljoin, urlparse, urlunparse
+from urllib.parse import urlencode, urljoin, urlparse, urlunparse
 from urllib.request import Request, urlopen
 
 
@@ -26,6 +26,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CONFIG_PATH = ROOT / "crawler" / "places_config.json"
 OUTPUT_PATH = ROOT / "docs" / "data" / "restaurants.json"
 PLACES_URL = "https://places.googleapis.com/v1/places:searchNearby"
+CENSUS_PLACES_URL = "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4/query"
 REQUEST_TIMEOUT = 15
 DISCOVERY_VERSION = 4
 RENDER_TIMEOUT = 25
@@ -167,9 +168,9 @@ def api_request(api_key: str, point: dict[str, Any], config: dict[str, Any]) -> 
 
 
 def city_from_address(address: str, expected: str) -> str | None:
-    if re.search(rf"\b{re.escape(expected)}\s*,\s*CA\b", address, re.I):
+    if re.search(rf"(?:^|,)\s*{re.escape(expected)}\s*,\s*CA\b", address, re.I):
         return expected
-    return expected if not address else None
+    return None
 
 
 def normalize_hours(raw: dict[str, Any] | None) -> dict[str, list[dict[str, str]]]:
@@ -487,6 +488,7 @@ def add_specials_pages(restaurants: list[dict[str, Any]], limit: int | None = No
                 pages = future.result()
             except Exception as exc:
                 restaurant["specials_error"] = f"{type(exc).__name__}: {exc}"
+                restaurant["specials_checked_at"] = checked_at
                 continue
             if pages:
                 restaurant["specials_pages"] = pages
@@ -504,6 +506,7 @@ def refresh_existing_sources(config: dict[str, Any], existing: dict[str, Any], a
     now = utc_now()
     payload = dict(existing)
     coverage = dict(existing.get("coverage", {}))
+    coverage["queued_cities"] = [city for city, info in area_status.items() if info["status"] == "queued"]
     coverage["official_websites"] = sum(bool(item.get("website_url")) for item in restaurants)
     coverage["specials_pages_found"] = sum(bool(item.get("specials_pages")) for item in restaurants)
     coverage["source_sites_checked"] = checked
@@ -520,6 +523,85 @@ def refresh_existing_sources(config: dict[str, Any], existing: dict[str, Any], a
     )
     OUTPUT_PATH.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n")
     return checked
+
+
+def next_catalog_area(config: dict[str, Any]) -> dict[str, Any] | None:
+    expansion = config["auto_expand"]
+    bounds = expansion["bounds"]
+    query = urlencode({
+        "where": "STATE = '06'",
+        "geometry": ",".join(str(bounds[key]) for key in ("west", "south", "east", "north")),
+        "geometryType": "esriGeometryEnvelope",
+        "inSR": 4326,
+        "outFields": "BASENAME,INTPTLAT,INTPTLON",
+        "returnGeometry": "false",
+        "f": "json",
+    })
+    with urlopen(f"{CENSUS_PLACES_URL}?{query}", timeout=REQUEST_TIMEOUT) as response:
+        catalog = json.load(response)
+    if "features" not in catalog or catalog.get("exceededTransferLimit"):
+        raise ValueError("Census city catalog returned an incomplete response")
+
+    known = {area["city"].casefold() for area in config["areas"]}
+    origin = expansion["origin"]
+    candidates = []
+    for feature in catalog["features"]:
+        fields = feature["attributes"]
+        city = fields["BASENAME"]
+        lat, lon = float(fields["INTPTLAT"]), float(fields["INTPTLON"])
+        if city.casefold() in known or not (
+            bounds["south"] <= lat <= bounds["north"] and bounds["west"] <= lon <= bounds["east"]
+        ):
+            continue
+        # At this latitude, a degree of longitude is about 83% of a degree of latitude.
+        distance = (lat - origin["latitude"]) ** 2 + (0.83 * (lon - origin["longitude"])) ** 2
+        candidates.append((distance, city, lat, lon))
+    if not candidates:
+        return None
+    _, city, lat, lon = min(candidates)
+    return {
+        "city": city,
+        "bounds": {
+            "south": round(lat - expansion["half_height"], 6),
+            "north": round(lat + expansion["half_height"], 6),
+            "west": round(lon - expansion["half_width"], 6),
+            "east": round(lon + expansion["half_width"], 6),
+        },
+    }
+
+
+def extend_area_queue(config: dict[str, Any], existing: dict[str, Any]) -> None:
+    automatic = list(existing.get("automatic_areas", []))
+    known = {area["city"] for area in config["areas"]}
+    automatic = [area for area in automatic if area["city"] not in known]
+    config["areas"].extend(automatic)
+    statuses, _ = build_area_status(config, existing)
+    if config.get("auto_expand") and not any(info["status"] == "queued" for info in statuses.values()):
+        checked_at = parse_iso(existing.get("catalog_checked_at"))
+        if not checked_at or utc_now() - checked_at >= timedelta(days=config.get("queue_activation_days", 7)):
+            try:
+                area = next_catalog_area(config)
+            except (OSError, ValueError, KeyError, TypeError) as exc:
+                print(f"City catalog unavailable; continuing regular refresh: {exc}")
+            else:
+                existing["catalog_checked_at"] = iso(utc_now())
+                if area:
+                    config["areas"].append(area)
+                    automatic.append(area)
+                    print(f'Queued {area["city"]} from the Census city catalog')
+    existing["automatic_areas"] = automatic
+
+
+def retain_restaurant_inventory(previous: list[dict], found: dict[str, dict]) -> list[dict]:
+    merged = {item["place_id"]: item for item in previous}
+    for place_id, restaurant in found.items():
+        old = merged.get(place_id, {})
+        if old.get("website_url") == restaurant.get("website_url"):
+            for key in ("specials_pages", "specials_checked_at", "specials_discovery_version", "specials_error"):
+                if key in old:
+                    restaurant[key] = old[key]
+        merged[place_id] = restaurant
+    return sorted(merged.values(), key=lambda item: (item["name"].casefold(), item["address"].casefold()))
 
 
 def build_area_status(config: dict[str, Any], existing: dict[str, Any]) -> tuple[dict[str, dict[str, Any]], bool]:
@@ -602,6 +684,7 @@ def main() -> int:
     if not config:
         raise RuntimeError(f"Missing discovery configuration: {CONFIG_PATH}")
     existing = load_json(OUTPUT_PATH, {})
+    extend_area_queue(config, existing)
     selected_areas, area_status = select_areas(config, existing, args.force)
     if not selected_areas:
         checked = refresh_existing_sources(config, existing, area_status)
@@ -629,7 +712,8 @@ def main() -> int:
         except Exception as exc:
             failures.append(f'{point["latitude"]},{point["longitude"]}: {exc}')
             if "per day" in str(exc).lower() and "429" in str(exc):
-                print("Daily Places quota is exhausted; deferring this city without changing restaurant data")
+                print("Daily Places quota is exhausted; deferring this city and continuing website checks")
+                refresh_existing_sources(config, existing, area_status)
                 return 0
         if index % 25 == 0:
             print(f"Scanned {index}/{len(points)} map cells; found {len(found)} restaurants")
@@ -639,12 +723,15 @@ def main() -> int:
         sample = failures[0] if failures else "unknown error"
         raise RuntimeError(f"Places discovery failed for too many map cells ({success_count}/{len(points)} succeeded): {sample}")
 
-    refreshed_restaurants = list(found.values())
-    checked_sites = add_specials_pages(refreshed_restaurants)
+    if not found:
+        print("Places scan returned no matching restaurants; keeping the city eligible for retry")
+        refresh_existing_sources(config, existing, area_status)
+        return 0
+
+    restaurants = retain_restaurant_inventory(existing.get("restaurants", []), found)
+    checked_sites = add_specials_pages(restaurants, int(config.get("max_source_sites_per_run", 12)))
     now = utc_now()
     selected_cities = {area["city"] for area in selected_areas}
-    retained = [item for item in existing.get("restaurants", []) if item.get("city") not in selected_cities]
-    restaurants = sorted([*retained, *refreshed_restaurants], key=lambda item: (item["name"].casefold(), item["address"].casefold()))
     for city in selected_cities:
         status = area_status[city]
         status["status"] = "active"
@@ -655,6 +742,8 @@ def main() -> int:
     queued_cities = [area["city"] for area in config["areas"] if area_status[area["city"]]["status"] == "queued"]
     active_areas = [area for area in config["areas"] if area["city"] in active_cities]
     payload = {
+        "automatic_areas": existing["automatic_areas"],
+        "catalog_checked_at": existing.get("catalog_checked_at"),
         "discovery_version": DISCOVERY_VERSION,
         "generated_at": iso(now),
         "refresh_after": iso(next_refresh_at(config, area_status, now)),

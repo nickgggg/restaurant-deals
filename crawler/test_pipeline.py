@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 import unittest
 from datetime import date, datetime, timezone
 from unittest.mock import patch
@@ -52,6 +53,36 @@ class LogoCacheTests(unittest.TestCase):
 
 
 class SourceDiscoveryTests(unittest.TestCase):
+    def test_city_catalog_refills_queue_once_and_respects_cell_budget(self) -> None:
+        config = discover_restaurants.load_json(discover_restaurants.CONFIG_PATH, {})
+        existing = {"area_status": {area["city"]: {"status": "active"} for area in config["areas"]}}
+        catalog = {"features": [
+            {"attributes": {"BASENAME": "Huntington Beach", "INTPTLAT": "33.70", "INTPTLON": "-117.99"}},
+            {"attributes": {"BASENAME": "Outside", "INTPTLAT": "34.01", "INTPTLON": "-117.99"}},
+            {"attributes": {"BASENAME": "Stanton", "INTPTLAT": "33.80", "INTPTLON": "-117.99"}},
+        ]}
+        with patch.object(discover_restaurants, "urlopen") as request:
+            request.return_value.__enter__.return_value.read.return_value = json.dumps(catalog)
+            discover_restaurants.extend_area_queue(config, existing)
+        area, = existing["automatic_areas"]
+        self.assertEqual(area["city"], "Stanton")
+        self.assertLessEqual(len(discover_restaurants.grid_points(config, [area])), config["max_map_cells_per_area"])
+
+        fresh_config = discover_restaurants.load_json(discover_restaurants.CONFIG_PATH, {})
+        with patch.object(discover_restaurants, "next_catalog_area") as fetch:
+            discover_restaurants.extend_area_queue(fresh_config, existing)
+        fetch.assert_not_called()
+        self.assertIn(area, fresh_config["areas"])
+
+    def test_places_rescan_retains_previously_discovered_links(self) -> None:
+        old = {"place_id": "1", "name": "Grill", "address": "Main", "website_url": "https://example.com",
+               "specials_pages": [{"url": "https://example.com/specials"}]}
+        refreshed = {**old, "specials_pages": []}
+        kept = {**old, "place_id": "2"}
+        merged = discover_restaurants.retain_restaurant_inventory([old, kept], {"1": refreshed})
+        self.assertEqual(len(merged), 2)
+        self.assertEqual(refreshed["specials_pages"], old["specials_pages"])
+
     def test_rendered_navigation_recovers_specials_routes(self) -> None:
         rendered = """
             <html><body>
@@ -583,6 +614,12 @@ Tuesday tacos are missing.
 
 
 class DealHistoryTests(unittest.TestCase):
+    def test_expiration_is_inclusive_and_ignores_unknown_dates(self) -> None:
+        today = date(2026, 12, 5)
+        self.assertTrue(crawl_deals.offer_expired({"valid_through": "2026-12-04"}, today))
+        self.assertFalse(crawl_deals.offer_expired({"valid_through": "2026-12-05"}, today))
+        self.assertFalse(crawl_deals.offer_expired({"valid_through": "unknown"}, today))
+
     def deal(self, deal_id: str, summary: str, status: str, source: str = "https://example.com/specials") -> dict:
         return {
             "id": deal_id,
