@@ -19,6 +19,12 @@ from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
 
+if __package__:
+    from .offer_pauses import named_pause_windows, pause_dates, pause_windows
+else:
+    from offer_pauses import named_pause_windows, pause_dates, pause_windows
+
+
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES_PATH = ROOT / "crawler" / "sources.json"
 RESTAURANTS_PATH = ROOT / "docs" / "data" / "restaurants.json"
@@ -479,6 +485,7 @@ def build_static_deal(source: Source, raw: dict[str, Any], now: datetime, existi
         "is_stale": False,
         "days_since_seen": 0,
         "valid_through": raw.get("valid_through"),
+        "pauses": pause_windows(raw.get("pauses") or []),
         "source_evidence": raw.get("source_evidence", []),
         "ai_confidence": raw.get("ai_confidence"),
     }
@@ -734,7 +741,13 @@ def crawl_source(source: Source, now: datetime, existing: dict[str, dict]) -> tu
 
     page_html = fetch_html(source)
     lines = clean_text(page_html)
-    deals = [build_deal(source, candidate, now, existing) for candidate in candidate_windows(lines)]
+    notices = [(line, bounds) for line in lines if (bounds := pause_dates(line))]
+    notice_lines = {line for line, _ in notices}
+    deals = [
+        {**build_deal(source, candidate, now, existing),
+         "pauses": pause_windows(named_pause_windows(candidate["summary"], notices))}
+        for candidate in candidate_windows([line for line in lines if line not in notice_lines])
+    ]
     deals = aggregate_deals(source, deals, now, existing)
     return deals, source_status(source, True, len(deals), now, mode="crawled")
 
@@ -823,6 +836,11 @@ def duplicate_offer(left: dict, right: dict) -> bool:
     right_variants = {item.lower() for item in variant_pattern.findall(right.get("summary") or "")}
     if left_variants and right_variants and left_variants.isdisjoint(right_variants):
         return False
+    if left.get("pauses") or right.get("pauses"):
+        left_days = set(left.get("applies_days") or [])
+        right_days = set(right.get("applies_days") or [])
+        if left_days and right_days and left_days.isdisjoint(right_days):
+            return False
     if left_key == right_key:
         return True
     left_tokens, right_tokens = duplicate_tokens(left), duplicate_tokens(right)
@@ -855,6 +873,7 @@ def merge_duplicate_deals(deals: list[dict]) -> tuple[list[dict], set[str]]:
         merged[match_index] = {
             **richer,
             "details": dedupe([*richer.get("details", []), *other.get("details", [])])[:8],
+            "pauses": pause_windows([*richer.get("pauses", []), *other.get("pauses", [])]),
             "source_evidence": dedupe([*richer.get("source_evidence", []), *other.get("source_evidence", [])])[:12],
             "source_urls": dedupe([
                 *richer.get("source_urls", [richer.get("source_url", "")]),

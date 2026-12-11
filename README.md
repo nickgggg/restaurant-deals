@@ -51,6 +51,11 @@ Each deal includes:
 - `status`
 - `is_stale`
 - `days_since_seen`
+- `pauses` (optional): inclusive `start` and `end` dates for evidence-backed,
+  temporary breaks in a specific recurring offer. The site hides the offer
+  during those dates in Pacific time, including on an offline feed, then
+  resumes showing it on its ordinary schedule without needing another crawl.
+  This is distinct from a permanent `valid_through` expiration.
 
 ## Staleness Handling
 
