@@ -27,22 +27,50 @@
         document.head.append(tracker);
       }
     </script>
-    <link rel="stylesheet" href="styles.css?v=19">
+    <link rel="stylesheet" href="styles.css?v=20">
   </head>
   <body>
+    <a class="skip-link" href="#results">Skip to deals</a>
     <header class="topbar">
       <img class="brand-mark brand-mark-left" src="favicon.svg" alt="">
       <div class="brand-center">
         <h1>Restaurant Deals</h1>
         <div class="stats" id="stats" aria-live="polite"></div>
       </div>
-      <img class="brand-mark brand-mark-right" src="favicon.svg" alt="">
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Use dark mode" title="Use dark mode">
+        <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 15.1A8.8 8.8 0 0 1 8.9 3.5 9 9 0 1 0 20.5 15.1Z"></path></svg>
+        <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"></path></svg>
+      </button>
     </header>
 
     <main>
       <section class="controls" id="filters" aria-label="Deal filters">
+        <div class="browse-bar" role="search" aria-label="Find deals">
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+            <label class="sr-only" for="search">Search deals</label>
+            <input id="search" type="search" placeholder="Search deals or places" enterkeyhint="search">
+            <button id="clear-search" type="button" aria-label="Clear search" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg>
+            </button>
+          </div>
+          <label class="day-control">
+            <span class="sr-only">Deal day</span>
+            <select id="day">
+              <option value="today">Today</option>
+              <option value="">Any day</option>
+              <option value="monday">Monday</option>
+              <option value="tuesday">Tuesday</option>
+              <option value="wednesday">Wednesday</option>
+              <option value="thursday">Thursday</option>
+              <option value="friday">Friday</option>
+              <option value="saturday">Saturday</option>
+              <option value="sunday">Sunday</option>
+            </select>
+          </label>
+        </div>
         <div class="filter-toolbar">
-          <button id="filter-toggle" class="filter-toggle" type="button" aria-expanded="false" aria-controls="filter-fields" title="Filters">
+          <button id="filter-toggle" class="filter-toggle" type="button" aria-expanded="false" aria-controls="filter-fields" aria-label="Filters" title="Filters">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"></path></svg>
             <span class="control-button-label">Filters</span>
             <span id="filter-count" class="filter-count" hidden></span>
@@ -59,17 +87,10 @@
               <button type="button" data-sort="distance">Nearest</button>
             </div>
           </details>
-          <span id="filter-summary" class="filter-summary">Today · All restaurants</span>
-          <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Use dark mode" title="Use dark mode">
-            <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 15.1A8.8 8.8 0 0 1 8.9 3.5 9 9 0 1 0 20.5 15.1Z"></path></svg>
-            <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"></path></svg>
-          </button>
+          <span id="filter-summary" class="filter-summary">All restaurants</span>
+          <button id="reset-filters" type="button" class="reset-filters" aria-label="Reset all filters" hidden>Reset</button>
         </div>
-        <div class="filter-fields" id="filter-fields">
-          <label class="search-control">
-          Search
-          <input id="search" type="search" placeholder="happy hour, tacos, beer">
-          </label>
+        <div class="filter-fields" id="filter-fields" hidden>
           <label class="restaurant-control">
           Restaurant
           <select id="restaurant">
@@ -83,20 +104,6 @@
               <div id="city-options" class="multi-select-options"></div>
             </details>
           </div>
-          <label class="day-control">
-          Day
-          <select id="day">
-            <option value="today">Today</option>
-            <option value="">Any day</option>
-            <option value="monday">Mon</option>
-            <option value="tuesday">Tue</option>
-            <option value="wednesday">Wed</option>
-            <option value="thursday">Thu</option>
-            <option value="friday">Fri</option>
-            <option value="saturday">Sat</option>
-            <option value="sunday">Sun</option>
-          </select>
-          </label>
           <div class="offer-control">
             <span class="control-label">Show</span>
             <details id="offer-picker" class="multi-select">
@@ -128,7 +135,7 @@
 
       <section class="meta" id="meta"></section>
       <p class="connection-status" id="connection-status" role="status" hidden></p>
-      <section class="results-toolbar" aria-label="Result controls">
+      <section class="results-toolbar" id="results" aria-label="Result controls" tabindex="-1">
         <div class="quick-filters">
           <button id="available-now" class="quick-toggle" type="button" aria-pressed="false">
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
@@ -161,7 +168,9 @@
         <div id="map"></div>
         <p id="map-message" class="map-message" hidden></p>
       </section>
-      <section class="deals" id="deals" aria-live="polite"></section>
+      <section class="deals" id="deals" aria-label="Restaurant deals" aria-busy="true">
+        <p class="empty">Loading deals…</p>
+      </section>
       <details class="project-status" id="project-status">
         <summary>
           <span class="project-status-title">Coverage</span>
@@ -198,6 +207,6 @@
 
     <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-    <script src="app.js?v=23"></script>
+    <script src="app.js?v=24"></script>
   </body>
 </html>
