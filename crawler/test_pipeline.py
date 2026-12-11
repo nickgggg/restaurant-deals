@@ -628,7 +628,7 @@ class EventSourceDiscoveryTests(unittest.TestCase):
 
 
 class OfferPauseTests(unittest.TestCase):
-    notice = "Wine Wednesday and Martini Thursday are suspended from November 24, 2026 to January 1, 2027."
+    notice = "Wine Wednesday and Martini Thursday are excluded from the holiday season, which runs from November 24, 2026, to January 1, 2027."
     expected = [{"start": "2026-11-24", "end": "2027-01-01"}]
 
     def test_dates_require_positive_pause_evidence_and_a_year(self) -> None:
@@ -689,7 +689,23 @@ class OfferPauseTests(unittest.TestCase):
             deals, _ = crawl_deals.crawl_source(source, datetime(2026, 12, 11, tzinfo=timezone.utc), {})
         self.assertEqual(next(deal for deal in deals if deal["summary"].startswith("Wine Wednesday"))["pauses"], self.expected)
         self.assertEqual(next(deal for deal in deals if deal["summary"] == "$12 Happy Hour")["pauses"], [])
-        self.assertFalse(any("are suspended" in deal["summary"] for deal in deals))
+        self.assertFalse(any("are excluded" in deal["summary"] for deal in deals))
+
+    def test_event_calendar_cannot_bypass_structured_validation(self) -> None:
+        url = "https://example.com/events"
+        inventory = [{
+            "name": "Example Grill", "city": "Huntington Beach", "business_status": "OPERATIONAL",
+            "website_url": "https://example.com/",
+            "specials_pages": [{"url": url, "publish": True, "confidence": "high", "discovered_via": "event_link"}],
+        }]
+        with patch.object(crawl_deals, "load_restaurant_inventory", return_value=inventory), \
+             patch.object(crawl_deals, "load_ai_sources", return_value=[]):
+            self.assertNotIn(url, [source.url for source in crawl_deals.load_sources()])
+        verified = [{"name": "Example Grill", "city": "Huntington Beach", "url": url,
+                     "options": {"static_deals": [{"summary": "Happy Hour"}], "ai_extracted": True}}]
+        with patch.object(crawl_deals, "load_restaurant_inventory", return_value=inventory), \
+             patch.object(crawl_deals, "load_ai_sources", return_value=verified):
+            self.assertIn(url, [source.url for source in crawl_deals.load_sources()])
 
     def test_old_cache_only_refreshes_text_with_a_verified_dated_break(self) -> None:
         previous = {"status": "ok", "content_hash": "x", "extraction_version": 5}
