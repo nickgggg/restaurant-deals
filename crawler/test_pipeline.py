@@ -613,6 +613,91 @@ Tuesday tacos are missing.
         self.assertEqual(fields["what needs attention?"], "Missing deal")
 
 
+class EventSourceDiscoveryTests(unittest.TestCase):
+    def test_official_event_link_only_promoted_when_page_has_a_deal(self) -> None:
+        home = "https://example.com/"
+        homepage = '<a href="/weekly">Event Calendar</a><a href="/shows">Weekly Events</a>'
+        pages = {home: homepage, home + "weekly": "<p>Happy hour: $12 food Tue–Sun</p>",
+                 home + "shows": "<p>Friday concert and art show</p>"}
+        with patch.object(discover_restaurants, "fetch_homepage", side_effect=lambda url: pages.get(url, "")), \
+             patch.object(discover_restaurants, "sitemap_urls", return_value=[]), \
+             patch.object(discover_restaurants, "render_page", return_value=""):
+            found = discover_restaurants.discover_specials_pages({"website_url": home})
+        self.assertEqual([(item["url"], item["discovered_via"]) for item in found],
+                         [(home + "weekly", "event_link")])
+
+
+class OfferPauseTests(unittest.TestCase):
+    notice = "Wine Wednesday and Martini Thursday are suspended from November 24, 2026 to January 1, 2027."
+    expected = [{"start": "2026-11-24", "end": "2027-01-01"}]
+
+    def test_dates_require_positive_pause_evidence_and_a_year(self) -> None:
+        self.assertEqual(extract_with_gemini.pause_dates(self.notice), ("2026-11-24", "2027-01-01"))
+        self.assertEqual(extract_with_gemini.pause_dates("Paused Dec 24th through Jan 2, 2027"), ("2026-12-24", "2027-01-02"))
+        self.assertEqual(extract_with_gemini.pause_dates("Not available 2026-12-24–2026-12-26"), ("2026-12-24", "2026-12-26"))
+        for notice in (
+            "Valid Dec 24, 2026 through Dec 31, 2026",
+            "Paused Dec 24 through Jan 2",
+            "Paused February 30, 2026 to March 1, 2026",
+            "May be paused Nov 24, 2026 through Jan 1, 2027",
+        ):
+            self.assertIsNone(extract_with_gemini.pause_dates(notice))
+
+    def test_extraction_keeps_offer_scope_and_exports_pause_without_expiry(self) -> None:
+        def raw(label, proof, day, attached_label=None):
+            return {
+                "summary": label, "evidence": [proof], "applies_days": [day],
+                "categories": ["drink"], "confidence": 0.96,
+                "pauses": [{"offer_label": attached_label or label, "notice": self.notice}],
+                "valid_through": "2027-01-01" if not attached_label else "",
+            }
+
+        proofs = ["Wine Wednesday: 50% off bottles", "Martini Thursday: $12 specials",
+                  "Happy Hour: $12 food and drinks Tuesday to Sunday"]
+        context = "\n".join([*proofs, self.notice])
+        candidates = [
+            raw("Wine Wednesday", proofs[0], "wednesday"),
+            raw("Martini Thursday", proofs[1], "thursday"),
+            raw("Happy Hour", proofs[2], "thursday", attached_label="Wine Wednesday"),
+        ]
+        with patch("crawler.extract_with_gemini.date") as dates:
+            dates.today.return_value = date(2027, 1, 2)
+            dates.fromisoformat.side_effect = date.fromisoformat
+            deals, rejected = extract_with_gemini.validate_deals({"deals": candidates}, context)
+        self.assertEqual(rejected, [])
+        source = crawl_deals.Source("Example Grill", "Huntington Beach", "https://example.com/weekly")
+        now = datetime(2027, 1, 2, tzinfo=timezone.utc)
+        published = [crawl_deals.build_static_deal(source, deal, now, {}) for deal in deals]
+        self.assertEqual([deal["pauses"] for deal in published], [self.expected, self.expected, []])
+        self.assertFalse(any(crawl_deals.offer_expired(deal, now.date()) for deal in published))
+        self.assertEqual(extract_with_gemini.validate_deals({"deals": candidates}, "\n".join(proofs))[0][0]["pauses"], [])
+
+    def test_duplicate_keeps_pause_but_different_weekday_does_not_inherit_it(self) -> None:
+        base = {"restaurant": "Example", "city": "Huntington Beach", "summary": "Half-price wine", "status": "active"}
+        normal = {**base, "id": "a", "applies_days": ["wednesday"], "details": ["All bottles on the main list"]}
+        paused = {**base, "id": "b", "applies_days": ["wednesday"], "pauses": self.expected}
+        other = {**base, "id": "c", "applies_days": ["friday"]}
+        merged, _ = crawl_deals.merge_duplicate_deals([normal, paused, other])
+        self.assertEqual(len(merged), 2)
+        self.assertEqual(merged[0]["pauses"], self.expected)
+        self.assertEqual(merged[1]["id"], "c")
+
+    def test_legacy_crawl_does_not_publish_notice_as_deal(self) -> None:
+        source = crawl_deals.Source("Example Grill", "Huntington Beach", "https://example.com/weekly")
+        page = f"<h2>Wine Wednesday — All Day!</h2><p>50% off bottled wine</p><p>{self.notice}</p><h2>$12 Happy Hour</h2><p>Food and drinks Tuesday to Sunday</p>"
+        with patch("crawler.crawl_deals.fetch_html", return_value=page):
+            deals, _ = crawl_deals.crawl_source(source, datetime(2026, 12, 11, tzinfo=timezone.utc), {})
+        self.assertEqual(next(deal for deal in deals if deal["summary"].startswith("Wine Wednesday"))["pauses"], self.expected)
+        self.assertEqual(next(deal for deal in deals if deal["summary"] == "$12 Happy Hour")["pauses"], [])
+        self.assertFalse(any("are suspended" in deal["summary"] for deal in deals))
+
+    def test_old_cache_only_refreshes_text_with_a_verified_dated_break(self) -> None:
+        previous = {"status": "ok", "content_hash": "x", "extraction_version": 5}
+        item = {"page": {}, "content_hash": "x", "context": self.notice}
+        self.assertFalse(extract_with_gemini.reusable_page(item, previous))
+        self.assertTrue(extract_with_gemini.reusable_page({**item, "context": "Regular daily specials"}, previous))
+
+
 class DealHistoryTests(unittest.TestCase):
     def test_expiration_is_inclusive_and_ignores_unknown_dates(self) -> None:
         today = date(2026, 12, 5)

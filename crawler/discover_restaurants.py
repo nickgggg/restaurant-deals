@@ -42,6 +42,8 @@ SPECIAL_LINK = re.compile(
     r"team[\s_-]*specials?|promotions?|coupons?|deals?)\b",
     re.I,
 )
+EVENT_LINK = re.compile(r"\b(?:event[\s_-]*calendars?|weekly[\s_-]*events?|whats?[\s_-]*on)\b", re.I)
+OFFER_VALUE = re.compile(r"\$\s*\d|\d{1,3}%\s*off|\b(?:half price|bogo|buy one|get one|kids eat free)\b", re.I)
 WEAK_SPECIAL_LINK = re.compile(r"\bspecials?\b", re.I)
 PAGE_PROMO_SIGNAL = re.compile(
     r"(?:\d{1,3}%\s*off|\b(?:happy\s*hour|daily\s*specials?|weekday\s*specials?|"
@@ -382,6 +384,7 @@ def discover_specials_pages(restaurant: dict[str, Any]) -> list[dict[str, Any]]:
     parser.feed(page)
     home_host = host_key(homepage)
     candidates: dict[str, dict[str, Any]] = {}
+    event_links: dict[str, str] = {}
 
     def collect_links(links: list[tuple[str, str]], base_url: str) -> None:
         for href, label in links:
@@ -403,6 +406,8 @@ def discover_specials_pages(restaurant: dict[str, Any]) -> list[dict[str, Any]]:
                     "confidence": "medium",
                     "discovered_via": "site_link",
                 }
+            elif EVENT_LINK.search(evidence):
+                event_links.setdefault(absolute, label.strip() or "Events")
 
     collect_links(parser.links, homepage)
     for sitemap_url in sitemap_urls(homepage):
@@ -419,6 +424,23 @@ def discover_specials_pages(restaurant: dict[str, Any]) -> list[dict[str, Any]]:
             rendered_parser.feed(rendered)
             collect_links(rendered_parser.links, homepage)
             parser.text.extend(rendered_parser.text)
+
+    # Some venues publish recurring specials under an events calendar. Check
+    # at most two linked pages and require actual deal evidence, not the label.
+    for event_url, label in list(event_links.items())[:2]:
+        if event_url in candidates:
+            continue
+        try:
+            event_page = fetch_homepage(event_url)
+        except Exception:
+            continue
+        event_parser = LinkParser()
+        event_parser.feed(event_page)
+        event_text = " ".join(event_parser.text)
+        if PAGE_PROMO_SIGNAL.search(event_text) and OFFER_VALUE.search(event_text):
+            candidates[event_url] = {
+                "url": event_url, "label": label, "confidence": "high", "discovered_via": "event_link",
+            }
 
     if not any(item["confidence"] == "high" for item in candidates.values()):
         root = f"{urlparse(homepage).scheme or 'https'}://{urlparse(homepage).netloc}"

@@ -22,6 +22,12 @@ from urllib.parse import quote, urljoin, urlparse
 from urllib.request import Request, urlopen
 
 
+if __package__:
+    from .offer_pauses import pause_dates
+else:
+    from offer_pauses import pause_dates
+
+
 ROOT = Path(__file__).resolve().parents[1]
 RESTAURANTS_PATH = ROOT / "docs" / "data" / "restaurants.json"
 OUTPUT_PATH = ROOT / "docs" / "data" / "ai_extractions.json"
@@ -37,7 +43,7 @@ MAX_VISUAL_ASSETS_PER_PAGE = 3
 MAX_VISUAL_ASSET_BYTES = 4_000_000
 MAX_VISUAL_REQUEST_BYTES = 11_000_000
 RENDER_TIMEOUT = 25
-EXTRACTION_VERSION = 5
+EXTRACTION_VERSION = 6
 TRUSTED_REPORTERS = {"nickgggg", "nickg-erg"}
 DAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
 DAY_ALIASES = {
@@ -293,7 +299,7 @@ def relevant_context(page_html: str) -> str:
     lines = [line for line in parser.lines() if 2 <= len(line) <= 500]
     selected: set[int] = set()
     for index, line in enumerate(lines):
-        if PROMO_SIGNAL.search(line) or VALUE_SIGNAL.search(line):
+        if PROMO_SIGNAL.search(line) or VALUE_SIGNAL.search(line) or pause_dates(line):
             selected.update(range(max(0, index - 5), min(len(lines), index + 9)))
     if not selected:
         return ""
@@ -430,6 +436,15 @@ def response_schema() -> dict[str, Any]:
                             "items": {"type": "STRING", "enum": ["food", "drink", "general"]},
                         },
                         "valid_through": {"type": "STRING"},
+                        "pauses": {
+                            "type": "ARRAY",
+                            "maxItems": 4,
+                            "items": {
+                                "type": "OBJECT",
+                                "properties": {"offer_label": {"type": "STRING"}, "notice": {"type": "STRING"}},
+                                "required": ["offer_label", "notice"],
+                            },
+                        },
                         "evidence": {"type": "ARRAY", "items": {"type": "STRING"}},
                         "confidence": {"type": "NUMBER"},
                     },
@@ -441,6 +456,7 @@ def response_schema() -> dict[str, Any]:
                         "time_window",
                         "categories",
                         "valid_through",
+                        "pauses",
                         "evidence",
                         "confidence",
                     ],
@@ -482,6 +498,7 @@ Rules:
 - Use all seven applies_days values only when the source explicitly says daily or every day.
 - Put calendar-date recurrence such as "every 29th of the month" in applies_month_days. Do not turn it into every day.
 - Use an empty list when the days are unknown, and an empty string when time or expiration is unknown.
+- Keep recurring offers with temporary breaks. For each explicit dated pause, put the exact announcement in pauses[].notice and the exact affected offer name shared by the notice and normal offer evidence in pauses[].offer_label. Include that exact affected offer name in summary and a separate excerpt proving the normal recurring offer in evidence. Do not attach the pause to other deals, and do not use the pause end as valid_through. Use [] if there is no temporary break.
 - Evidence must contain one or more short exact excerpts copied from the supplied text that prove the offer.
 - Confidence is 0 to 1. Use at least 0.9 only when price/discount and validity are explicit.
 - Return an empty deals array when the source is too vague.
@@ -519,6 +536,7 @@ Rules:
 - Use all seven applies_days values only when the visual says daily/every day or explicit ranges cover all seven days.
 - Put calendar-date recurrence such as "every 29th of the month" in applies_month_days.
 - Use an empty list when days are unknown, and an empty string when time or expiration is unknown.
+- Keep recurring offers with temporary breaks. For each explicit dated pause, put the exact announcement in pauses[].notice and the exact affected offer name shared by the notice and normal offer evidence in pauses[].offer_label. Include that exact affected offer name in summary and a separate excerpt proving the normal recurring offer in evidence. Do not attach the pause to other deals, and do not use the pause end as valid_through. Use [] if there is no temporary break.
 - Evidence must contain one or more short exact excerpts visible in the attached asset and copied into visual_text.
 - Include the shared schedule excerpt in evidence for every deal governed by that schedule.
 - If weekday and weekend hours differ, keep both ranges together in time_window.
@@ -673,7 +691,8 @@ def shared_schedule_for(deals: list[dict[str, Any]], promotion_name: str) -> tup
     scheduled = [
         value
         for value in candidates
-        if evidence_days([value])
+        if not pause_dates(value)
+        and evidence_days([value])
         and re.search(r"\d{1,2}(?::\d{2})?\s*(?:-|–|—|to)\s*\d{1,2}(?::\d{2})?", value)
     ]
     if not scheduled:
@@ -724,15 +743,16 @@ def consolidate_related_deals(deals: list[dict[str, Any]]) -> list[dict[str, Any
             }
         )
 
-    grouped: dict[str, list[tuple[int, dict[str, Any]]]] = {}
+    grouped: dict[tuple[str, tuple], list[tuple[int, dict[str, Any]]]] = {}
     for index, deal in enumerate(prepared):
         family = promotion_family(deal.get("summary", ""))
         if re.search(r"\b(?:happy|social)\s+hour\b", family, re.I):
-            grouped.setdefault(family, []).append((index, deal))
+            windows = tuple(sorted({(window["start"], window["end"]) for window in deal.get("pauses", [])}))
+            grouped.setdefault((family, windows), []).append((index, deal))
 
     replacements: dict[int, dict[str, Any]] = {}
     removed: set[int] = set()
-    for family, members in grouped.items():
+    for (family, _windows), members in grouped.items():
         if len(members) < 2:
             continue
         member_deals = [deal for _, deal in members]
@@ -811,6 +831,8 @@ def consolidate_related_deals(deals: list[dict[str, Any]]) -> list[dict[str, Any
             ),
             "categories": categories or ["general"],
             "valid_through": valid_through,
+            "pauses": list({(pause["notice"], pause["offer_label"]): pause
+                            for deal in member_deals for pause in deal.get("pauses", [])}.values())[:4],
             "source_evidence": evidence[:12],
             "ai_confidence": min(deal.get("ai_confidence", 0) for deal in member_deals),
             "grouped_deals": len(member_deals),
@@ -818,6 +840,27 @@ def consolidate_related_deals(deals: list[dict[str, Any]]) -> list[dict[str, Any
         removed.update(index for index, _ in members[1:])
 
     return [replacements.get(index, deal) for index, deal in enumerate(prepared) if index not in removed]
+
+
+def validated_pauses(raw: list, summary: str, evidence: list[str], context_key: str) -> list[dict[str, str]]:
+    result = []
+    for item in raw:
+        if not isinstance(item, dict):
+            continue
+        label = normalize(str(item.get("offer_label") or ""))
+        notice = normalize(str(item.get("notice") or ""))
+        label_key = normalized_key(label)
+        bounds = pause_dates(notice)
+        if not bounds or not label_key or normalized_key(notice) not in context_key:
+            continue
+        label_pattern = rf"(?<!\w){re.escape(label_key)}(?!\w)"
+        if not re.search(label_pattern, normalized_key(notice)) or not re.search(label_pattern, normalized_key(summary)):
+            continue
+        if not any(not pause_dates(excerpt) and re.search(label_pattern, normalized_key(excerpt))
+                   for excerpt in evidence):
+            continue
+        result.append({"start": bounds[0], "end": bounds[1], "offer_label": label, "notice": notice})
+    return result
 
 
 def validate_deals(
@@ -855,6 +898,13 @@ def validate_deals(
         valid_through = normalize(deal.get("valid_through") or "")
         if valid_through.lower() in {"none", "null", "n/a", "unknown"}:
             valid_through = ""
+        pauses = validated_pauses(deal.get("pauses") or [], summary, evidence, context_key)
+        # A pause is not a permanent expiry, even if the extraction copied that end date.
+        if any(valid_through == pause["end"] for pause in pauses) and not any(
+            re.search(r"\b(?:expires?|ends permanently|last day|final day)\b", excerpt, re.I)
+            for excerpt in evidence
+        ):
+            valid_through = ""
         expires = parse_date(valid_through)
         evidence_matches = evidence and all(normalized_key(item) in context_key for item in evidence)
         supported_days = evidence_days(evidence)
@@ -891,6 +941,7 @@ def validate_deals(
                 "time_window": time_window or None,
                 "categories": list(dict.fromkeys(categories)) or ["general"],
                 "valid_through": valid_through or None,
+                "pauses": pauses,
                 "source_evidence": evidence,
                 "ai_confidence": round(confidence, 3),
             }
@@ -1101,7 +1152,8 @@ def build_sources(pages: list[dict[str, Any]]) -> list[dict[str, Any]]:
         for deal in page["deals"]:
             evidence_key = "|".join(sorted(normalized_key(item) for item in deal.get("source_evidence", [])))
             identity = evidence_key or normalized_key(deal["summary"])
-            key = f"{restaurant['place_id']}|{identity}"
+            windows = tuple(sorted({(pause["start"], pause["end"]) for pause in deal.get("pauses", [])}))
+            key = f"{restaurant['place_id']}|{identity}|{windows}"
             if key in seen_deals:
                 continue
             seen_deals.add(key)
@@ -1133,6 +1185,8 @@ def reusable_page(item: dict[str, Any], previous: dict[str, Any] | None) -> bool
     return (
         previous.get("content_hash") == item["content_hash"]
         and previous.get("status") in {"ok", "no_deals"}
+        and (previous.get("extraction_version") == EXTRACTION_VERSION
+             or not any(pause_dates(line) for line in item.get("context", "").splitlines()))
         and report_already_processed
     )
 

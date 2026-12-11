@@ -1,11 +1,10 @@
-const CACHE_VERSION = "v9";
-const SHELL_CACHE = `restaurant-deals-shell-${CACHE_VERSION}`;
-const DATA_CACHE = `restaurant-deals-data-${CACHE_VERSION}`;
+const SHELL_CACHE = "restaurant-deals-shell-v10";
+const DATA_CACHE = "restaurant-deals-data-v9";
 const SHELL_FILES = [
   "./",
   "./index.html",
   "./styles.css?v=19",
-  "./app.js?v=22",
+  "./app.js?v=23",
   "./analytics-config.js",
   "./favicon.svg",
   "./icon-192.png",

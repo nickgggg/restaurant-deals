@@ -445,7 +445,26 @@ function timeRanges(value = "", location = {}) {
   return ranges;
 }
 
+// The feed currently covers Southern California. Use its business date for
+// exclusions, even when the viewer is traveling or reading an offline feed.
+const OFFER_DATE_FORMAT = new Intl.DateTimeFormat("en-CA", {
+  timeZone: "America/Los_Angeles", year: "numeric", month: "2-digit", day: "2-digit",
+});
+
+function isOfferPaused(deal, now = new Date()) {
+  if (!Array.isArray(deal.pauses) || !deal.pauses.length) return false;
+  const { year, month, day } = Object.fromEntries(
+    OFFER_DATE_FORMAT.formatToParts(now).map(({ type, value }) => [type, value]),
+  );
+  const today = `${year}-${month}-${day}`;
+  const isoDate = /^\d{4}-\d{2}-\d{2}$/;
+  return deal.pauses.some(({ start, end }) =>
+    isoDate.test(start) && isoDate.test(end) && start <= today && today <= end
+  );
+}
+
 function dealAvailableNow(deal) {
+  if (isOfferPaused(deal)) return false;
   const currentDay = todayKey();
   if (!matchesRecurringDate(deal, new Date())) return false;
   const applies = deal.applies_days || [];
@@ -492,6 +511,7 @@ function matchesFilters(deal) {
     (!state.restaurant || deal.restaurant === state.restaurant) &&
     (!state.cities.size || state.cities.has(deal.city)) &&
     deal.status === "active" &&
+    !isOfferPaused(deal) &&
     typeMatch &&
     kindMatch &&
     (state.includeChains || !isChain) &&
