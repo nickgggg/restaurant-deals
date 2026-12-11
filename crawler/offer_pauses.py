@@ -10,7 +10,7 @@ MONTH_NUMBERS = {name.casefold(): index for index, name in enumerate(MONTHS, 1)}
 MONTH_NUMBERS.update({name[:3].casefold(): index for index, name in enumerate(MONTHS, 1)})
 _MONTH = "|".join(f"{name}|{name[:3]}" for name in MONTHS)
 _DATE = rf"(?:\d{{4}}-\d{{2}}-\d{{2}}|(?:{_MONTH})\.?\s+\d{{1,2}}(?:st|nd|rd|th)?(?:,?\s+\d{{4}})?)"
-_RANGE = re.compile(rf"\b(?P<start>{_DATE})\s*(?:through|thru|to|until|[-–—])\s*(?P<end>{_DATE})\b", re.I)
+_RANGE = re.compile(rf"\b(?P<start>{_DATE})[\s,]*(?:through|thru|to|until|[-–—])\s*(?P<end>{_DATE})\b", re.I)
 _PAUSE = re.compile(
     r"\b(?:paus(?:ed|es)|suspend(?:ed|s)|excluded|blackout|unavailable|"
     r"not\s+(?:available|offered|valid|running)|will\s+not\s+(?:run|be offered|be available))\b", re.I

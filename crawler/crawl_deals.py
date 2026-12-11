@@ -239,7 +239,10 @@ def load_sources() -> list[Source]:
             continue
         for page in restaurant.get("specials_pages", []):
             url = page.get("url", "").rstrip("/")
-            if not page.get("publish") or page.get("confidence") != "high" or not url or url in seen_urls:
+            # Event calendars often mix sale language, restrictions, and unrelated
+            # events. Only publish from them after structured extraction above.
+            if (page.get("discovered_via") == "event_link" or not page.get("publish")
+                    or page.get("confidence") != "high" or not url or url in seen_urls):
                 continue
             seen_urls.add(url)
             sources.append(
