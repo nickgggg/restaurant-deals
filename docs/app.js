@@ -48,6 +48,9 @@ const statsEl = document.querySelector("#stats");
 const metaEl = document.querySelector("#meta");
 const sourcesEl = document.querySelector("#sources");
 const searchEl = document.querySelector("#search");
+const clearSearchEl = document.querySelector("#clear-search");
+const resetFiltersEl = document.querySelector("#reset-filters");
+const filterFieldsEl = document.querySelector("#filter-fields");
 const restaurantEl = document.querySelector("#restaurant");
 const cityPickerEl = document.querySelector("#city-picker");
 const citySummaryEl = document.querySelector("#city-summary");
@@ -149,29 +152,31 @@ function trackEvent(name, data = {}) {
   if (window.umami?.track) window.umami.track(name, data);
 }
 
-function renderFilterSummary() {
-  const labels = [];
-  labels.push(state.day === "today" ? "Today" : state.day ? DAY_LABELS[state.day] : "Any day");
-  const cityLabel = state.cities.size === 1 ? [...state.cities][0] : state.cities.size ? `${state.cities.size} cities` : "";
-  labels.push(state.restaurant || cityLabel || "All restaurants");
-
-  const activeCount = [
-    state.query,
+function activeFilterCount(includePrimary = true) {
+  return [
+    includePrimary && state.query,
+    includePrimary && state.day !== "today",
     state.restaurant,
-    state.cities.size ? "cities" : "",
-    state.day !== "today" ? state.day || "any" : "",
-    state.types.size !== DEFAULT_TYPES.length ? "types" : "",
-    state.kinds.size !== DEFAULT_KINDS.length ? "offers" : "",
-    !state.includeChains ? "chains" : "",
-    state.radius ? "radius" : "",
-    state.availableNow ? "now" : "",
-    state.favoritesOnly ? "favorites" : "",
-    state.newOnly ? "new" : "",
+    state.cities.size,
+    state.types.size !== DEFAULT_TYPES.length,
+    state.kinds.size !== DEFAULT_KINDS.length,
+    !state.includeChains,
+    state.radius,
+    includePrimary && state.availableNow,
+    includePrimary && state.favoritesOnly,
+    includePrimary && state.newOnly,
   ].filter(Boolean).length;
+}
 
-  filterSummaryEl.textContent = labels.join(" · ");
+function renderFilterSummary() {
+  const cityLabel = state.cities.size === 1 ? [...state.cities][0] : state.cities.size ? `${state.cities.size} cities` : "";
+  const activeCount = activeFilterCount(false);
+  filterSummaryEl.textContent = state.restaurant || cityLabel || "All restaurants";
   filterCountEl.textContent = activeCount;
   filterCountEl.hidden = activeCount === 0;
+  filterToggleEl.setAttribute("aria-label", activeCount ? `Filters, ${activeCount} active` : "Filters");
+  clearSearchEl.hidden = !searchEl.value;
+  resetFiltersEl.hidden = activeFilterCount() === 0;
 }
 
 function formatDate(value) {
@@ -494,7 +499,16 @@ function dealAvailableNow(deal) {
   return true;
 }
 
-function matchesFilters(deal) {
+function matchesSearch(deal, words) {
+  const searchable = dealText(deal).normalize("NFD").replace(/\p{M}/gu, "");
+  return words.every((word) => searchable.includes(word));
+}
+
+function searchWords(value) {
+  return String(value).toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").split(/\s+/).filter(Boolean);
+}
+
+function matchesFilters(deal, words = searchWords(state.query)) {
   const categories = deal.categories || ["general"];
   const isHappyHour = (deal.tags || []).includes("happy_hour") || /happy\s*hour/i.test(dealText(deal));
   const knownTypes = categories.filter((category) => DEFAULT_TYPES.includes(category));
@@ -507,7 +521,7 @@ function matchesFilters(deal) {
     ? distanceMiles(state.userLocation, deal.location)
     : Number.POSITIVE_INFINITY;
   return (
-    (!state.query || dealText(deal).includes(state.query.toLowerCase())) &&
+    (!words.length || matchesSearch(deal, words)) &&
     (!state.restaurant || deal.restaurant === state.restaurant) &&
     (!state.cities.size || state.cities.has(deal.city)) &&
     deal.status === "active" &&
@@ -635,12 +649,11 @@ function renderFilterOptions() {
   updateOfferSummary();
 }
 
-function renderSummary(visibleDeals) {
-  const { summary, generated_at: generatedAt, scope } = state.payload;
-  const visibleGroups = groupDeals(visibleDeals);
+function renderSummary(visibleDeals, visibleGroups) {
+  const { generated_at: generatedAt } = state.payload;
   statsEl.innerHTML = `
-    <span><strong>${visibleGroups.length}</strong> restaurants</span>
-    <span><strong>${visibleDeals.length}</strong> deals</span>
+    <span><strong>${visibleGroups.length}</strong> ${visibleGroups.length === 1 ? "restaurant" : "restaurants"}</span>
+    <span><strong>${visibleDeals.length}</strong> ${visibleDeals.length === 1 ? "deal" : "deals"}</span>
   `;
 
   const locationText = state.locationMessage ? ` ${state.locationMessage}` : "";
@@ -694,7 +707,7 @@ function actionButton(label, iconName, handler, active = false) {
   button.type = "button";
   button.title = label;
   button.setAttribute("aria-label", label);
-  button.setAttribute("aria-pressed", String(active));
+  if (iconName === "star") button.setAttribute("aria-pressed", String(active));
   button.innerHTML = ICONS[iconName];
   button.addEventListener("click", (event) => {
     event.preventDefault();
@@ -869,7 +882,7 @@ function readUrlState() {
   state.includeChains = params.get("chains") !== "0";
   state.sort = ["alpha", "newest", "distance"].includes(params.get("sort")) ? params.get("sort") : "best";
   state.radius = "";
-  state.availableNow = params.get("now") === "1";
+  state.availableNow = state.day === "today" && params.get("now") === "1";
   state.newOnly = params.get("new") === "1";
   state.view = params.get("view") === "map" ? "map" : "list";
   state.spot = params.get("spot") || "";
@@ -963,7 +976,7 @@ function renderGroup(group, needsQualifier = false) {
   const section = document.createElement("details");
   section.className = "location";
   section.id = locationSlug(group);
-  section.open = Boolean(state.restaurant || state.query);
+  section.open = Boolean(state.restaurant);
 
   const summary = document.createElement("summary");
   summary.className = "location-heading";
@@ -985,11 +998,20 @@ function renderGroup(group, needsQualifier = false) {
 
   const preview = document.createElement("div");
   preview.className = "deal-preview";
-  for (const deal of bestDeals(group)) preview.append(badge(normalizeScheduleText(deal.summary || "Deal")));
+  const [lead] = bestDeals(group);
+  preview.append(badge(normalizeScheduleText(lead?.summary || "Deal")));
+  const schedule = normalizeScheduleText(lead?.time_window || lead?.validity || "");
+  if (schedule && !isValidityRedundant({ validity: schedule }, lead.summary || "")) {
+    preview.append(badge(schedule, "preview-schedule"));
+  }
+  const count = badge(`${group.deals.length} ${group.deals.length === 1 ? "deal" : "deals"}`, "deal-count");
+  title.id = `${section.id}-title`;
+  summary.setAttribute("aria-labelledby", `${title.id} ${section.id}-count`);
+  count.id = `${section.id}-count`;
 
   const actions = document.createElement("div");
   actions.className = "location-actions";
-  actions.append(badge(`${group.deals.length} ${group.deals.length === 1 ? "deal" : "deals"}`, "deal-count"));
+  actions.setAttribute("aria-label", `Actions for ${baseLabel}`);
   const favorite = state.favorites.has(group.key);
   actions.append(actionButton(favorite ? "Remove favorite" : "Save favorite", "star", () => {
     if (favorite) state.favorites.delete(group.key);
@@ -1002,6 +1024,13 @@ function renderGroup(group, needsQualifier = false) {
         ? "Saved on this device; private sessions may clear it"
         : "Saved for this session only");
     rerender();
+    const current = document.getElementById(section.id);
+    if (current) {
+      current.open = true;
+      current.querySelector(".location-actions button")?.focus({ preventScroll: true });
+    } else {
+      favoritesOnlyEl.focus({ preventScroll: true });
+    }
   }, favorite));
   if (group.location?.address) {
     actions.append(actionLink(mapsUrl(group.restaurant, group.location.address, group.location.google_maps_url), "Directions", "directions", true));
@@ -1019,7 +1048,7 @@ function renderGroup(group, needsQualifier = false) {
   disclosure.className = "disclosure";
   disclosure.innerHTML = ICONS.chevron;
 
-  summary.append(titleWrap, preview, actions, disclosure);
+  summary.append(titleWrap, preview, count, disclosure);
   section.append(summary);
 
   const body = document.createElement("div");
@@ -1030,7 +1059,7 @@ function renderGroup(group, needsQualifier = false) {
     ? group.deals.slice().sort((a, b) => firstSeenTime(b) - firstSeenTime(a))
     : group.deals;
   for (const deal of displayDeals) rows.append(renderDealRow(deal));
-  body.append(rows);
+  body.append(actions, rows);
   section.append(body);
   return section;
 }
@@ -1136,38 +1165,114 @@ async function renderMap(groups) {
 }
 
 function renderDeals() {
-  const deals = (state.payload.deals || []).filter(matchesFilters);
+  const words = searchWords(state.query);
+  const deals = (state.payload.deals || []).filter((deal) => matchesFilters(deal, words));
   const groups = groupDeals(deals);
   const nameCounts = groups.reduce((counts, group) => counts.set(group.restaurant, (counts.get(group.restaurant) || 0) + 1), new Map());
-  dealsEl.innerHTML = "";
-  renderSummary(deals);
+  const expanded = new Set([...dealsEl.querySelectorAll(".location[open]")].map((item) => item.id));
+  dealsEl.replaceChildren();
+  dealsEl.setAttribute("aria-busy", "false");
+  renderSummary(deals, groups);
   syncControls();
   syncUrl();
   const mapActive = state.view === "map";
-  dealsEl.hidden = mapActive;
-  mapPanelEl.hidden = !mapActive;
-  if (mapActive) renderMap(groups);
+  dealsEl.hidden = mapActive && groups.length > 0;
+  mapPanelEl.hidden = !mapActive || !groups.length;
+  if (mapActive && groups.length) renderMap(groups);
 
   if (!groups.length) {
-    const selected = (state.restaurants?.restaurants || []).find((item) => item.name === state.restaurant);
-    if (selected) {
-      const link = selected.website_url
-        ? ` <a href="${selected.website_url}" target="_blank" rel="noopener">Check its official site</a>.`
-        : "";
-      dealsEl.innerHTML = `<p class="empty"><strong>No verified special found for ${selected.name} yet.</strong>${link}</p>`;
-    } else {
-      dealsEl.innerHTML = '<p class="empty">No matching verified deals found.</p>';
-    }
+    renderEmptyState();
     return;
   }
-
-  for (const group of groups) dealsEl.append(renderGroup(group, nameCounts.get(group.restaurant) > 1));
+  const fragment = document.createDocumentFragment();
+  for (const group of groups) {
+    const card = renderGroup(group, nameCounts.get(group.restaurant) > 1);
+    if (expanded.has(card.id) || (state.query && groups.length === 1)) card.open = true;
+    fragment.append(card);
+  }
+  dealsEl.append(fragment);
   if (state.spot) {
     requestAnimationFrame(() => {
       const section = document.getElementById(state.spot);
       if (section) section.open = true;
     });
   }
+}
+
+function resetBrowseFilters() {
+  Object.assign(state, {
+    query: "", restaurant: "", cities: new Set(), day: "today",
+    types: new Set(DEFAULT_TYPES), kinds: new Set(DEFAULT_KINDS), includeChains: true,
+    radius: "", availableNow: false, favoritesOnly: false, newOnly: false, spot: "",
+  });
+  for (const input of cityOptionsEl.querySelectorAll('input[type="checkbox"]')) input.checked = false;
+  syncControls();
+  updateCitySummary();
+  renderFilterSummary();
+  rerender();
+}
+
+function renderEmptyState() {
+  const panel = document.createElement("div");
+  panel.className = "empty empty-state";
+  const title = document.createElement("h2");
+  const copy = document.createElement("p");
+  const actions = document.createElement("div");
+  actions.className = "empty-actions";
+  const noFavorites = state.favoritesOnly && !state.favorites.size;
+  const selected = (state.restaurants?.restaurants || []).find((item) => item.name === state.restaurant);
+  title.textContent = noFavorites ? "No favorites yet" : "No matching deals";
+  copy.textContent = noFavorites ? "Open a restaurant and tap its star to save it on this device."
+    : state.availableNow ? "Nothing matches right now. Try another day or clear a filter."
+    : state.query ? `No deals match “${state.query}” with these filters.`
+    : selected ? `No verified deals for ${selected.name} with these filters.`
+    : "Try a different day, city, or search.";
+  const addButton = (label, action) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = label;
+    button.addEventListener("click", action);
+    actions.append(button);
+  };
+  if (!noFavorites && (state.day || state.availableNow)) {
+    addButton("Show any day", () => {
+      state.day = "";
+      state.availableNow = false;
+      renderFilterSummary();
+      rerender();
+      dayEl.focus({ preventScroll: true });
+    });
+  }
+  if (noFavorites) {
+    addButton("Browse deals", () => {
+      state.favoritesOnly = false;
+      renderFilterSummary();
+      rerender();
+      favoritesOnlyEl.focus({ preventScroll: true });
+    });
+  } else if (activeFilterCount() > 0) {
+    addButton("Reset filters", () => {
+      resetBrowseFilters();
+      searchEl.focus({ preventScroll: true });
+    });
+  }
+  if (selected?.website_url) {
+    try {
+      const website = new URL(selected.website_url);
+      if (["https:", "http:"].includes(website.protocol)) {
+        const link = document.createElement("a");
+        link.href = website.href;
+        link.target = "_blank";
+        link.rel = "noopener";
+        link.textContent = "Restaurant website";
+        actions.append(link);
+      }
+    } catch (_) {
+      // The directory can include incomplete restaurant website URLs.
+    }
+  }
+  panel.append(title, copy, actions);
+  dealsEl.append(panel);
 }
 
 function renderSources() {
@@ -1275,6 +1380,7 @@ function renderProjectStatus() {
 }
 
 function rerender() {
+  if (!state.payload) return;
   renderDeals();
   renderSources();
 }
@@ -1318,12 +1424,12 @@ async function init() {
     fetch("data/project.json", { cache: "no-store" }).catch(() => null),
     fetch("data/logos.json", { cache: "no-store" }).catch(() => null),
   ]);
+  if (!dealsResponse.ok) throw new Error("Deal feed unavailable");
   state.payload = await dealsResponse.json();
   state.restaurants = restaurantsResponse?.ok ? await restaurantsResponse.json() : null;
   state.project = projectResponse?.ok ? await projectResponse.json() : null;
   state.logos = logosResponse?.ok ? await logosResponse.json() : { logos: {} };
   renderConnectionStatus();
-  readUrlState();
   renderFilterOptions();
   syncControls();
   renderFilterSummary();
@@ -1338,6 +1444,16 @@ searchEl.addEventListener("input", (event) => {
   rerender();
 });
 
+clearSearchEl.addEventListener("click", () => {
+  searchEl.value = "";
+  searchEl.dispatchEvent(new Event("input", { bubbles: true }));
+  searchEl.focus();
+});
+resetFiltersEl.addEventListener("click", () => {
+  resetBrowseFilters();
+  filterToggleEl.focus({ preventScroll: true });
+});
+
 restaurantEl.addEventListener("change", (event) => {
   state.restaurant = event.target.value;
   state.spot = "";
@@ -1345,7 +1461,7 @@ restaurantEl.addEventListener("change", (event) => {
   rerender();
   if (state.restaurant) {
     requestAnimationFrame(() => {
-      const group = groupDeals((state.payload.deals || []).filter(matchesFilters))[0];
+      const group = groupDeals((state.payload.deals || []).filter((deal) => matchesFilters(deal)))[0];
       const section = group && document.getElementById(locationSlug(group));
       if (section) {
         section.open = true;
@@ -1401,6 +1517,7 @@ document.addEventListener("click", (event) => {
 
 dayEl.addEventListener("change", (event) => {
   state.day = event.target.value;
+  if (state.day !== "today") state.availableNow = false;
   state.spot = "";
   renderFilterSummary();
   rerender();
@@ -1444,23 +1561,44 @@ newOnlyEl.addEventListener("click", () => {
 
 listViewEl.addEventListener("click", () => {
   state.view = "list";
-  filtersEl.classList.remove("is-open");
-  filterToggleEl.setAttribute("aria-expanded", "false");
+  setFiltersOpen(false);
   rerender();
 });
 
 mapViewEl.addEventListener("click", () => {
   state.view = "map";
   state.spot = "";
-  filtersEl.classList.remove("is-open");
-  filterToggleEl.setAttribute("aria-expanded", "false");
+  setFiltersOpen(false);
   trackEvent("view_map");
   rerender();
 });
 
-filterToggleEl.addEventListener("click", () => {
-  const expanded = filtersEl.classList.toggle("is-open");
+function setFiltersOpen(expanded) {
+  filtersEl.classList.toggle("is-open", expanded);
+  filterFieldsEl.hidden = !expanded;
   filterToggleEl.setAttribute("aria-expanded", String(expanded));
+  if (!expanded) {
+    cityPickerEl.open = false;
+    offerPickerEl.open = false;
+  }
+}
+
+filtersEl.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape") return;
+  const openPicker = [cityPickerEl, offerPickerEl, sortMenuEl].find((picker) => picker.open);
+  if (openPicker) {
+    openPicker.open = false;
+    openPicker.querySelector("summary")?.focus();
+  } else if (filtersEl.classList.contains("is-open")) {
+    setFiltersOpen(false);
+    filterToggleEl.focus();
+  } else return;
+  event.preventDefault();
+});
+
+filterToggleEl.addEventListener("click", () => {
+  const expanded = !filtersEl.classList.contains("is-open");
+  setFiltersOpen(expanded);
   trackEvent("filters_toggle", { expanded });
 });
 
@@ -1542,10 +1680,14 @@ window.addEventListener("appinstalled", () => {
   showToast("Restaurant Deals installed");
 });
 
+readUrlState();
+syncControls();
 renderFilterSummary();
 syncThemeButton();
 
 registerServiceWorker();
-init().catch((error) => {
-  dealsEl.innerHTML = `<p class="empty">Could not load deals: ${error.message}</p>`;
+init().catch(() => {
+  dealsEl.setAttribute("aria-busy", "false");
+  dealsEl.innerHTML = '<div class="empty empty-state"><h2>Couldn’t load the deals</h2><p>Try reloading when you’re back online.</p><div class="empty-actions"><button type="button">Try again</button></div></div>';
+  dealsEl.querySelector("button").addEventListener("click", () => location.reload());
 });
