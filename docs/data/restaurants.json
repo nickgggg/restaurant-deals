@@ -78,18 +78,18 @@
     "last_scanned_cities": [
       "Newport Beach"
     ],
-    "last_source_scan_at": "2026-12-11T07:15:58Z",
+    "last_source_scan_at": "2026-12-12T07:18:03Z",
     "map_cells": 507,
     "official_websites": 1909,
     "operational_count": 2578,
     "queued_cities": [],
     "restaurant_count": 2693,
     "source_sites_checked": 12,
-    "specials_pages_found": 438,
+    "specials_pages_found": 444,
     "successful_map_cells": 120
   },
   "discovery_version": 4,
-  "generated_at": "2026-12-11T07:15:58Z",
+  "generated_at": "2026-12-12T07:18:03Z",
   "refresh_after": "2026-12-17T21:35:10Z",
   "restaurants": [
     {
@@ -38435,6 +38435,8 @@
       "phone": "(714) 957-0900",
       "place_id": "ChIJI6AAoL7Y3IARic5vvCbWmZo",
       "primary_type": "fast_food_restaurant",
+      "specials_checked_at": "2026-12-12T07:12:06Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
@@ -38659,6 +38661,8 @@
       "phone": "(657) 553-2416",
       "place_id": "ChIJQwhSManY3IARuoJVa50a2d8",
       "primary_type": "fast_food_restaurant",
+      "specials_checked_at": "2026-12-12T07:12:06Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
@@ -39236,7 +39240,16 @@
       "phone": "(714) 835-4436",
       "place_id": "ChIJq0fqSk_Y3IAReANDal8NXqg",
       "primary_type": "restaurant",
-      "specials_pages": [],
+      "specials_checked_at": "2026-12-12T07:12:06Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "medium",
+          "discovered_via": "page_text",
+          "label": "Website specials",
+          "url": "https://locations.dennys.com/ca/santa-ana/246715?utm_source=G&utm_medium=organic&utm_campaign=DAC"
+        }
+      ],
       "types": [
         "restaurant",
         "brunch_restaurant",
@@ -39264,7 +39277,16 @@
       "phone": "(714) 662-5715",
       "place_id": "ChIJA1h5ldDY3IARzlRf7bIhGIs",
       "primary_type": "restaurant",
-      "specials_pages": [],
+      "specials_checked_at": "2026-12-12T07:12:06Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "medium",
+          "discovered_via": "page_text",
+          "label": "Website specials",
+          "url": "https://locations.dennys.com/ca/santa-ana/248500?utm_source=G&utm_medium=organic&utm_campaign=DAC"
+        }
+      ],
       "types": [
         "restaurant",
         "brunch_restaurant",
@@ -40005,6 +40027,8 @@
       "phone": "(714) 542-8927",
       "place_id": "ChIJ51nRWF7Y3IARhbgqD3H7OQQ",
       "primary_type": "hamburger_restaurant",
+      "specials_checked_at": "2026-12-12T07:12:06Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "hamburger_restaurant",
@@ -40468,7 +40492,40 @@
       "phone": "(657) 231-3700",
       "place_id": "ChIJ0cH-BNzZ3IAR2uIjJO8LSvs",
       "primary_type": "pizza_restaurant",
-      "specials_pages": [],
+      "specials_checked_at": "2026-12-12T07:12:06Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://www.dominos.com/about-pizza/family-meal-deals/"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://www.dominos.com/about-pizza/pizza-deals-near-me/"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "site_link",
+          "label": "Deals",
+          "url": "https://www.dominos.com/deals"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "site_link",
+          "label": "My Rewards",
+          "url": "https://www.dominos.com/my-deals-and-rewards"
+        },
+        {
+          "confidence": "medium",
+          "discovered_via": "page_text",
+          "label": "Website specials",
+          "url": "https://www.dominos.com/?utm_source=google&utm_medium=loclist&utm_campaign=localmaps"
+        }
+      ],
       "types": [
         "pizza_restaurant",
         "fast_food_restaurant",
@@ -40603,7 +40660,16 @@
       "phone": "(714) 434-0821",
       "place_id": "ChIJhVS6VbnY3IAREApWwVH6Wl4",
       "primary_type": "mexican_restaurant",
-      "specials_pages": [],
+      "specials_checked_at": "2026-12-12T07:12:06Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "medium",
+          "discovered_via": "site_link",
+          "label": "Special",
+          "url": "http://orderdonjacintopollogrill.mobile-webview3.com/special.php"
+        }
+      ],
       "types": [
         "mexican_restaurant",
         "restaurant",
@@ -40965,6 +41031,8 @@
       "phone": "(714) 542-5633",
       "place_id": "ChIJa6zHa4bZ3IAR50lW_mxiVp4",
       "primary_type": "donut_shop",
+      "specials_checked_at": "2026-12-12T07:12:06Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "donut_shop",
@@ -41192,7 +41260,16 @@
       "phone": "(714) 558-3377",
       "place_id": "ChIJb2evg3TZ3IAR54yt7x3zpVw",
       "primary_type": "donut_shop",
-      "specials_pages": [],
+      "specials_checked_at": "2026-12-12T07:12:06Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "high",
+          "discovered_via": "known_path",
+          "label": "Happy Hour",
+          "url": "http://donut-star-4-santa-ana.keeq.io/happy-hour"
+        }
+      ],
       "types": [
         "donut_shop",
         "bakery",
@@ -41694,6 +41771,8 @@
       "phone": "(714) 531-9989",
       "place_id": "ChIJOzwvDn7Y3IARm6I-IkyfPlc",
       "primary_type": "chinese_restaurant",
+      "specials_checked_at": "2026-12-12T07:12:06Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "chinese_restaurant",
@@ -42132,6 +42211,8 @@
       "phone": "(714) 557-5480",
       "place_id": "ChIJq4BLELzY3IARSDyW8u44cbA",
       "primary_type": "hamburger_restaurant",
+      "specials_checked_at": "2026-12-12T07:12:06Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "hamburger_restaurant",
@@ -42284,7 +42365,34 @@
       "phone": "(714) 839-8608",
       "place_id": "ChIJO0KrmHnY3IARdyfl3oFQjNQ",
       "primary_type": "coffee_shop",
-      "specials_pages": [],
+      "specials_checked_at": "2026-12-12T07:12:06Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://www.dunkindonuts.com/menu/categories/6-meal-deal/"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://www.dunkindonuts.com/menu/categories/6-meal-deal/6-meal-deal/"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://www.dunkindonuts.com/menu/categories/8-meal-deal/"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://www.dunkindonuts.com/menu/categories/8-meal-deal/8-meal-deal/"
+        }
+      ],
       "types": [
         "coffee_shop",
         "donut_shop",
