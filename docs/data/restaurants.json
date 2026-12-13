@@ -42,6 +42,12 @@
       "restaurant_count": 81,
       "status": "active"
     },
+    "Stanton": {
+      "activated_at": "2026-12-13T05:42:55Z",
+      "last_refreshed": "2026-12-13T05:42:55Z",
+      "restaurant_count": 99,
+      "status": "active"
+    },
     "Westminster": {
       "activated_at": "2026-09-17T16:13:29Z",
       "last_refreshed": "2026-11-26T23:15:23Z",
@@ -58,9 +64,18 @@
         "west": -117.924906
       },
       "city": "Santa Ana"
+    },
+    {
+      "bounds": {
+        "east": -117.951449,
+        "north": 33.836233,
+        "south": 33.764233,
+        "west": -118.035449
+      },
+      "city": "Stanton"
     }
   ],
-  "catalog_checked_at": "2026-12-06T02:00:48Z",
+  "catalog_checked_at": "2026-12-13T05:42:26Z",
   "coverage": {
     "cities": [
       "Huntington Beach",
@@ -70,28 +85,93 @@
       "Seal Beach",
       "Newport Beach",
       "Garden Grove",
-      "Santa Ana"
+      "Santa Ana",
+      "Stanton"
     ],
-    "closed_count": 115,
+    "closed_count": 120,
     "failed_map_cells": 0,
-    "last_scan_map_cells": 120,
+    "last_scan_map_cells": 49,
     "last_scanned_cities": [
-      "Newport Beach"
+      "Stanton"
     ],
-    "last_source_scan_at": "2026-12-12T07:18:03Z",
-    "map_cells": 507,
-    "official_websites": 1909,
-    "operational_count": 2578,
+    "last_source_scan_at": "2026-12-13T05:42:55Z",
+    "map_cells": 556,
+    "official_websites": 1967,
+    "operational_count": 2672,
     "queued_cities": [],
-    "restaurant_count": 2693,
+    "restaurant_count": 2792,
     "source_sites_checked": 12,
-    "specials_pages_found": 444,
-    "successful_map_cells": 120
+    "specials_pages_found": 445,
+    "successful_map_cells": 49
   },
   "discovery_version": 4,
-  "generated_at": "2026-12-12T07:18:03Z",
+  "generated_at": "2026-12-13T05:42:55Z",
   "refresh_after": "2026-12-17T21:35:10Z",
   "restaurants": [
+    {
+      "address": "12885 Beach Blvd #1, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=4510898598350444215&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.774978,
+      "longitude": -117.9943627,
+      "name": "+ 57 Colombian Cuisine",
+      "phone": "(714) 310-9292",
+      "place_id": "ChIJvRtQjAUp3YARt1Z8HGDumT4",
+      "primary_type": "restaurant",
+      "specials_pages": [],
+      "types": [
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
     {
       "address": "404 N Grand Ave, Santa Ana, CA 92701, USA",
       "business_status": "CLOSED_TEMPORARILY",
@@ -3838,6 +3918,72 @@
       "website_url": "https://www.allafricanstores.com/"
     },
     {
+      "address": "7151 Katella Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=17625389033206071962&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "20:00",
+            "open": "08:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:00",
+            "open": "08:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:00",
+            "open": "08:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:00",
+            "open": "08:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:00",
+            "open": "08:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:00",
+            "open": "08:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:00",
+            "open": "08:00"
+          }
+        ]
+      },
+      "latitude": 33.8033613,
+      "longitude": -118.00853429999998,
+      "name": "Alm\u00fad Cocina Oaxaque\u00f1a",
+      "phone": "(714) 699-1158",
+      "place_id": "ChIJhUXzN3wp3YARmkJQQPH1mfQ",
+      "primary_type": "restaurant",
+      "specials_checked_at": "2026-12-13T05:42:33Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.almudcocinaoaxaquenaca.com/"
+    },
+    {
       "address": "2729 N Bristol St, Santa Ana, CA 92706, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -4231,6 +4377,28 @@
         "establishment"
       ],
       "website_url": "http://amaihuntingtonbeach.square.site/"
+    },
+    {
+      "address": "7027 Katella Ave, Stanton, CA 90680, USA",
+      "business_status": "CLOSED_TEMPORARILY",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=9873577167112366259&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.803688199999996,
+      "longitude": -118.0097174,
+      "name": "Amara Mediterranean Grill",
+      "phone": "(714) 886-2047",
+      "place_id": "ChIJnYzuSFUp3YARs-gj_B7-BYk",
+      "primary_type": "mediterranean_restaurant",
+      "specials_pages": [],
+      "types": [
+        "mediterranean_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://order.toasttab.com/online/kitchen"
     },
     {
       "address": "12902 Brookhurst St # C, Garden Grove, CA 92840, USA",
@@ -7612,6 +7780,28 @@
       "website_url": "https://locations.auntieannes.com/ca/westminster/2004-westminster-mall?utm_source=google&utm_medium=organic&utm_campaign=locations_partner"
     },
     {
+      "address": "7449 W Cerritos Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=13130746330694010416&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.8107426,
+      "longitude": -118.0025365,
+      "name": "Authentic Mexican Food",
+      "phone": "",
+      "place_id": "ChIJ56ZJFTsp3YARMMbH1DfIObY",
+      "primary_type": "mexican_restaurant",
+      "specials_pages": [],
+      "types": [
+        "mexican_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "1951 E Dyer Rd Unit B, Santa Ana, CA 92705, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -9120,6 +9310,72 @@
         "bakery",
         "dessert_shop",
         "confectionery",
+        "food_store",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
+      "address": "10428 Dale Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=17581173847094570572&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "05:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "05:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "05:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "15:00",
+            "open": "06:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "05:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "05:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "05:00"
+          }
+        ]
+      },
+      "latitude": 33.8110186,
+      "longitude": -117.9840901,
+      "name": "Bakery El Trigal",
+      "phone": "(714) 886-2975",
+      "place_id": "ChIJzUt_5oYp3YARTK51Anfg_PM",
+      "primary_type": "bakery",
+      "specials_pages": [],
+      "types": [
+        "bakery",
         "food_store",
         "food",
         "store",
@@ -12711,6 +12967,73 @@
       "website_url": "https://besahealth.org/"
     },
     {
+      "address": "8502 Chapman Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=12762894251676827894&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "17:00",
+            "open": "04:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "17:00",
+            "open": "04:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "17:00",
+            "open": "04:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "14:00",
+            "open": "05:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "17:00",
+            "open": "04:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "17:00",
+            "open": "04:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "17:00",
+            "open": "04:00"
+          }
+        ]
+      },
+      "latitude": 33.7881557,
+      "longitude": -117.9836096,
+      "name": "Best Donuts",
+      "phone": "(714) 643-9296",
+      "place_id": "ChIJFWuZwR8p3YAR9oASgbPoHrE",
+      "primary_type": "donut_shop",
+      "specials_pages": [],
+      "types": [
+        "donut_shop",
+        "bakery",
+        "food_store",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "1601 N Bristol St, Santa Ana, CA 92706, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -12774,6 +13097,75 @@
         "food_store",
         "food",
         "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://betterbuzzcoffee.com/"
+    },
+    {
+      "address": "11961 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=4905478152134528594&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "04:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "22:00",
+            "open": "04:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "04:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "22:00",
+            "open": "04:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "22:00",
+            "open": "04:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "22:00",
+            "open": "04:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "22:00",
+            "open": "04:00"
+          }
+        ]
+      },
+      "latitude": 33.7886635,
+      "longitude": -117.9934452,
+      "name": "Better Buzz Coffee Stanton",
+      "phone": "(657) 295-7566",
+      "place_id": "ChIJB6snBAAp3YARUg5rl2PCE0Q",
+      "primary_type": "coffee_shop",
+      "specials_checked_at": "2026-12-13T05:42:33Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "coffee_shop",
+        "cafe",
+        "food_store",
+        "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -13131,6 +13523,69 @@
         "establishment"
       ],
       "website_url": "https://www.bigrobspizzeriamenu.com/"
+    },
+    {
+      "address": "8595 Katella Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=2870100405166138369&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "02:00",
+            "open": "12:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "02:00",
+            "open": "12:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "02:00",
+            "open": "12:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "02:00",
+            "open": "12:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "02:00",
+            "open": "12:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "02:00",
+            "open": "12:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "02:00",
+            "open": "12:00"
+          }
+        ]
+      },
+      "latitude": 33.8034501,
+      "longitude": -117.98269599999999,
+      "name": "Bikini in a Bottle",
+      "phone": "(657) 256-1155",
+      "place_id": "ChIJ8Tzy3cIp3YARAeShrxyl1Cc",
+      "primary_type": "bar",
+      "specials_pages": [],
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
     },
     {
       "address": "Costa Mesa, CA 92627, USA",
@@ -13819,6 +14274,73 @@
         "establishment"
       ],
       "website_url": ""
+    },
+    {
+      "address": "7931 Katella Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=11117101953978685448&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "09:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "09:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.803146,
+      "longitude": -117.99394790000001,
+      "name": "Birrieria Guadalajara Stanton",
+      "phone": "(714) 723-0711",
+      "place_id": "ChIJxcyztBIp3YARCFizglPhR5o",
+      "primary_type": "mexican_restaurant",
+      "specials_checked_at": "2026-12-13T05:42:33Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "mexican_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://birrieriaguadalajara.site/"
     },
     {
       "address": "404 N Grand Ave A, Santa Ana, CA 92701, USA",
@@ -15413,6 +15935,72 @@
         "establishment"
       ],
       "website_url": "http://www.mybluebowl.com/"
+    },
+    {
+      "address": "12885 Beach Blvd #27, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=3323110272875164979&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "20:00",
+            "open": "09:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "19:00",
+            "open": "09:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:00",
+            "open": "09:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "19:00",
+            "open": "09:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "19:00",
+            "open": "09:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "19:00",
+            "open": "09:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "19:00",
+            "open": "09:00"
+          }
+        ]
+      },
+      "latitude": 33.775406800000006,
+      "longitude": -117.9942252,
+      "name": "Blue Bowl Superfoods - Stanton",
+      "phone": "(714) 880-4489",
+      "place_id": "ChIJ_2VSgRUp3YARM_UsxC8PHi4",
+      "primary_type": "restaurant",
+      "specials_checked_at": "2026-12-13T05:42:33Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://mybluebowl.com/"
     },
     {
       "address": "1810 N McClay St, Santa Ana, CA 92705, USA",
@@ -20663,6 +21251,30 @@
       "website_url": "https://cafeartys.com/"
     },
     {
+      "address": "11100 Cedar St, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=14453765273451843369&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.801674,
+      "longitude": -117.99505669999999,
+      "name": "Cafe Casa Libr\u00e9",
+      "phone": "",
+      "place_id": "ChIJvYIRYgAp3YARKU_51u8Wlsg",
+      "primary_type": "coffee_shop",
+      "specials_pages": [],
+      "types": [
+        "coffee_shop",
+        "cafe",
+        "food_store",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "12180 Brookhurst St, Garden Grove, CA 92840, USA",
       "business_status": "OPERATIONAL",
       "city": "Garden Grove",
@@ -22585,6 +23197,68 @@
       "website_url": "https://www.cafeoasis.org/"
     },
     {
+      "address": "10401 Beach Blvd Y- 153, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=4758182428441297373&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "18:30",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "18:30",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "17:30",
+            "open": "10:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "17:30",
+            "open": "10:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "18:30",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "18:30",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.811112699999995,
+      "longitude": -117.993825,
+      "name": "Caf\u00e9 Salud Natural",
+      "phone": "(714) 766-3537",
+      "place_id": "ChIJTcnYx-sp3YAR3cG_b7V1CEI",
+      "primary_type": "cafe",
+      "specials_checked_at": "2026-12-13T05:42:33Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "cafe",
+        "health",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://willies.pro/"
+    },
+    {
       "address": "3436 W Roberts Dr, Santa Ana, CA 92704, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -24454,6 +25128,80 @@
         "establishment"
       ],
       "website_url": ""
+    },
+    {
+      "address": "12885 Beach Blvd #23, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=10177687351598108511&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.7751923,
+      "longitude": -117.99461550000001,
+      "name": "Capo Craft",
+      "phone": "",
+      "place_id": "ChIJz2IIbwAp3YARX8_9-rhoPo0",
+      "primary_type": "american_restaurant",
+      "specials_checked_at": "2026-12-13T05:42:33Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "high",
+          "discovered_via": "known_path",
+          "label": "Happy Hour",
+          "url": "https://www.capocraft.com/happy-hour"
+        }
+      ],
+      "types": [
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.capocraft.com/"
     },
     {
       "address": "19688 Beach Blvd #10, Huntington Beach, CA 92648, USA",
@@ -26777,6 +27525,72 @@
       "website_url": "https://casajimenezhb.com/"
     },
     {
+      "address": "Inside Northgate Gonz\u00e1lez Market, 7910 Katella Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=3199976916160156655&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "07:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "07:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "07:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "07:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "07:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "07:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "07:00"
+          }
+        ]
+      },
+      "latitude": 33.8017748,
+      "longitude": -117.9948042,
+      "name": "Casa Libre",
+      "phone": "",
+      "place_id": "ChIJ59PUlq8p3YAR7xMtEQ2aaCw",
+      "primary_type": "cafe",
+      "specials_checked_at": "2026-12-13T05:42:33Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "cafe",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://cafecasalibre.com/"
+    },
+    {
       "address": "3317 W 1st St, Santa Ana, CA 92703, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -26857,6 +27671,71 @@
         "food",
         "point_of_interest",
         "store",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
+      "address": "7151 Katella Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=15889433897380625736&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:00",
+            "open": "08:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:00",
+            "open": "08:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ]
+      },
+      "latitude": 33.8033613,
+      "longitude": -118.00853429999998,
+      "name": "Casita La Salsa Brava",
+      "phone": "(657) 214-2439",
+      "place_id": "ChIJ584nwVIp3YARSD1sn_Gbgtw",
+      "primary_type": "mexican_restaurant",
+      "specials_pages": [],
+      "types": [
+        "mexican_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -28412,6 +29291,132 @@
       "website_url": ""
     },
     {
+      "address": "12885 Beach Blvd Ste 14, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=525308691561974543&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.77544820000001,
+      "longitude": -117.9943956,
+      "name": "Chic Now Hainan Chicken Rice",
+      "phone": "(949) 978-6133",
+      "place_id": "ChIJAeldqDsp3YARDwv6xXhFSgc",
+      "primary_type": "asian_restaurant",
+      "specials_checked_at": "2026-12-13T05:42:33Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "asian_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://chicnowrodeo39.com/"
+    },
+    {
+      "address": "6959 Cerritos Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=15902137942399105868&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "23:00",
+            "open": "10:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "10:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "23:00",
+            "open": "10:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "10:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "10:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "10:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "10:30"
+          }
+        ]
+      },
+      "latitude": 33.810307099999996,
+      "longitude": -118.0113974,
+      "name": "Chicama Peruvian Restaurant",
+      "phone": "(714) 995-2510",
+      "place_id": "ChIJUX0dDTEp3YARTLv1mTS-r9w",
+      "primary_type": "peruvian_restaurant",
+      "specials_pages": [],
+      "types": [
+        "peruvian_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "12101 Seal Beach Blvd, Seal Beach, CA 90740, USA",
       "business_status": "OPERATIONAL",
       "city": "Seal Beach",
@@ -29636,6 +30641,81 @@
         "establishment"
       ],
       "website_url": ""
+    },
+    {
+      "address": "12007 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=9233323091840808330&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "10:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "22:00",
+            "open": "10:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "10:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "22:00",
+            "open": "10:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "22:00",
+            "open": "10:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "22:00",
+            "open": "10:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "22:00",
+            "open": "10:30"
+          }
+        ]
+      },
+      "latitude": 33.7877266,
+      "longitude": -117.9934981,
+      "name": "Chipotle Mexican Grill",
+      "phone": "(657) 656-6076",
+      "place_id": "ChIJgdVcLgAp3YARijWViW5aI4A",
+      "primary_type": "fast_food_restaurant",
+      "specials_checked_at": "2026-12-13T05:42:33Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "fast_food_restaurant",
+        "burrito_restaurant",
+        "catering_service",
+        "food_delivery",
+        "taco_restaurant",
+        "shipping_service",
+        "mexican_restaurant",
+        "meal_takeaway",
+        "restaurant",
+        "food",
+        "service",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://locations.chipotle.com/ca/stanton/12007-beach-blvd?utm_source=google&utm_medium=yext&utm_campaign=yext_listings?restaurant=5395"
     },
     {
       "address": "12359 Seal Beach Blvd, Seal Beach, CA 90740, USA",
@@ -32208,6 +33288,73 @@
       "website_url": "http://www.classof47.com/"
     },
     {
+      "address": "6979 W Cerritos Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=3099322564868635040&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:30",
+            "open": "05:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "05:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:30",
+            "open": "05:10"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "06:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "05:15"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "05:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "05:00"
+          }
+        ]
+      },
+      "latitude": 33.8103914,
+      "longitude": -118.01129680000001,
+      "name": "Claudia nutrici\u00f3n",
+      "phone": "",
+      "place_id": "ChIJsZgHZAAp3YARoPlYq3MBAys",
+      "primary_type": "coffee_shop",
+      "specials_pages": [],
+      "types": [
+        "coffee_shop",
+        "cafe",
+        "food_store",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "124 W MacArthur Blvd, Santa Ana, CA 92707, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -33509,6 +34656,70 @@
       "website_url": "https://comtamthienhao.shop/"
     },
     {
+      "address": "10444 Dale Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=12040012485181882145&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "15:30",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.8107864,
+      "longitude": -117.98410860000001,
+      "name": "Comidad Mexicana",
+      "phone": "",
+      "place_id": "ChIJLcfWBzEp3YARIb-IhpC3Fqc",
+      "primary_type": "restaurant",
+      "specials_pages": [],
+      "types": [
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "9950 Slater Ave, Fountain Valley, CA 92708, USA",
       "business_status": "OPERATIONAL",
       "city": "Fountain Valley",
@@ -33934,6 +35145,69 @@
         "establishment"
       ],
       "website_url": "https://www.cornerbakerycafe.com/"
+    },
+    {
+      "address": "10781 Dale Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=5863724147326010251&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "02:00",
+            "open": "12:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "02:00",
+            "open": "12:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "02:00",
+            "open": "12:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "02:00",
+            "open": "12:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "02:00",
+            "open": "12:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "02:00",
+            "open": "12:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "02:00",
+            "open": "12:00"
+          }
+        ]
+      },
+      "latitude": 33.8059891,
+      "longitude": -117.9849142,
+      "name": "Corner Pocket",
+      "phone": "(714) 952-1437",
+      "place_id": "ChIJj9zr3xwp3YARi0M_bgsiYFE",
+      "primary_type": "bar",
+      "specials_pages": [],
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
     },
     {
       "address": "2401 S Fairview St, Santa Ana, CA 92704, USA",
@@ -34708,6 +35982,74 @@
       "website_url": ""
     },
     {
+      "address": "7145 Katella Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=9640635561626305206&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "11:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:30",
+            "open": "11:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "12:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "12:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:30",
+            "open": "11:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:30",
+            "open": "11:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:30",
+            "open": "11:30"
+          }
+        ]
+      },
+      "latitude": 33.8031681,
+      "longitude": -118.00845919999999,
+      "name": "Crazy Rock'N Sushi - Stanton",
+      "phone": "(714) 723-0182",
+      "place_id": "ChIJo7L7XPQp3YARtgK8C_dqyoU",
+      "primary_type": "sushi_restaurant",
+      "specials_checked_at": "2026-12-13T05:42:33Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "sushi_restaurant",
+        "japanese_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.crazyrocknsushistanton.net/"
+    },
+    {
       "address": "7561 Center Ave #37, Huntington Beach, CA 92647, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -34774,6 +36116,80 @@
         "establishment"
       ],
       "website_url": "https://www.cremedelacrepe.com/huntington-beach-2/"
+    },
+    {
+      "address": "12885 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=6065355285215172407&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "09:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "09:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "09:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "09:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "09:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "09:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "09:30"
+          }
+        ]
+      },
+      "latitude": 33.775382,
+      "longitude": -117.9943647,
+      "name": "Crepes Avenue Paris",
+      "phone": "(858) 733-5566",
+      "place_id": "ChIJJ83iTOIp3YARN9fJC394LFQ",
+      "primary_type": "dessert_shop",
+      "specials_checked_at": "2026-12-13T05:42:33Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "pastry_shop",
+        "french_restaurant",
+        "dessert_shop",
+        "bakery",
+        "confectionery",
+        "food_store",
+        "european_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "store",
+        "establishment"
+      ],
+      "website_url": "https://crepesavenue.com/"
     },
     {
       "address": "1301 S Bristol St, Santa Ana, CA 92704, USA",
@@ -35725,6 +37141,26 @@
         "establishment"
       ],
       "website_url": "https://www.urbankitchengroup.com/cucina-enoteca-newport-beach/"
+    },
+    {
+      "address": "10762 Chestnut Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=13079426281522627614&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.8061568,
+      "longitude": -117.9918007,
+      "name": "Culture Club",
+      "phone": "",
+      "place_id": "ChIJM6pFIgAp3YARHoQQwOd0g7U",
+      "primary_type": "bar",
+      "specials_pages": [],
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
     },
     {
       "address": "6618 Westminster Blvd., Westminster, CA 92683, USA",
@@ -37726,6 +39162,38 @@
         "establishment"
       ],
       "website_url": "https://locations.deltaco.com/us/ca/garden-grove/11070-garden-grove-blvd?utm_source=G&utm_medium=local&utm_campaign=google-local"
+    },
+    {
+      "address": "12800 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=5720264385707330454&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.775394999999996,
+      "longitude": -117.99228790000001,
+      "name": "Del Taco",
+      "phone": "(714) 898-4436",
+      "place_id": "ChIJo214h5Yo3YARlktnyyZ2Yk8",
+      "primary_type": "fast_food_restaurant",
+      "specials_checked_at": "2026-12-13T05:42:33Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "fast_food_restaurant",
+        "breakfast_restaurant",
+        "hamburger_restaurant",
+        "vegan_restaurant",
+        "vegetarian_restaurant",
+        "taco_restaurant",
+        "mexican_restaurant",
+        "meal_takeaway",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://locations.deltaco.com/us/ca/stanton/12800-beach-blvd?utm_source=G&utm_medium=local&utm_campaign=google-local"
     },
     {
       "address": "13731 Goldenwest St, Westminster, CA 92683, USA",
@@ -40841,6 +42309,72 @@
       "website_url": "http://donramonsrestaurant.com/"
     },
     {
+      "address": "10330 Beach Blvd Ste A & B, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=7334948504978481254&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.8127859,
+      "longitude": -117.9927852,
+      "name": "Dondam Restaurant Korean BBQ \ub3c8\ub2f4",
+      "phone": "(714) 886-2141",
+      "place_id": "ChIJdy_ELCsp3YARZmAGlc34ymU",
+      "primary_type": "korean_restaurant",
+      "specials_pages": [],
+      "types": [
+        "korean_restaurant",
+        "korean_barbecue_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://dondamrestaurant.com/?utm_source=google&utm_medium=maps&utm_campaign=website"
+    },
+    {
       "address": "13551 Beach Blvd, Westminster, CA 92683, USA",
       "business_status": "OPERATIONAL",
       "city": "Westminster",
@@ -41659,6 +43193,71 @@
         "establishment"
       ],
       "website_url": "https://www.dosamigoshb.com/"
+    },
+    {
+      "address": "8546 Chapman Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=15574668159984037985&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ]
+      },
+      "latitude": 33.787766999999995,
+      "longitude": -117.98361399999997,
+      "name": "Dos Amigos Restaurant and Bar",
+      "phone": "(714) 636-5907",
+      "place_id": "ChIJ5waXC9Yp3YARYXBvYixWJNg",
+      "primary_type": "mexican_restaurant",
+      "specials_pages": [],
+      "types": [
+        "mexican_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://dosamigosrb.com/"
     },
     {
       "address": "220 Marine Ave, Newport Beach, CA 92662, USA",
@@ -44658,6 +46257,69 @@
         "restaurant",
         "point_of_interest",
         "food",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
+      "address": "8040 Orangewood Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=9539790539086999777&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "02:00",
+            "open": "13:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "02:00",
+            "open": "13:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "02:00",
+            "open": "13:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "02:00",
+            "open": "13:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "02:00",
+            "open": "13:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "02:00",
+            "open": "13:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "02:00",
+            "open": "13:00"
+          }
+        ]
+      },
+      "latitude": 33.7952663,
+      "longitude": -117.99212089999997,
+      "name": "El Caballo Sports Bar",
+      "phone": "(714) 738-0059",
+      "place_id": "ChIJVe533uYo3YAR4bDpifMkZIQ",
+      "primary_type": "bar",
+      "specials_pages": [],
+      "types": [
+        "bar",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -48900,6 +50562,30 @@
       "website_url": "https://everytable.com/"
     },
     {
+      "address": "8130 Orangewood Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=16567159220228724401&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.7954169,
+      "longitude": -117.99019940000001,
+      "name": "Evolucion cafe",
+      "phone": "(714) 574-2710",
+      "place_id": "ChIJMW-ssOUp3YARsRYSw4hf6uU",
+      "primary_type": "coffee_shop",
+      "specials_pages": [],
+      "types": [
+        "coffee_shop",
+        "cafe",
+        "food_store",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://us.ganoexcel.com/Spiritganoshop"
+    },
+    {
       "address": "2231 E Santa Clara Ave, Santa Ana, CA 92705, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -49894,6 +51580,130 @@
         "establishment"
       ],
       "website_url": "http://fiestagrillhb.com/"
+    },
+    {
+      "address": "12115 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=818492073130895737&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "09:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "09:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "09:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "09:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "09:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "09:00"
+          }
+        ]
+      },
+      "latitude": 33.7874131,
+      "longitude": -117.9946987,
+      "name": "Fiesta Mex Grill",
+      "phone": "(714) 379-2422",
+      "place_id": "ChIJmz762uko3YARealwNjTeWws",
+      "primary_type": "mexican_restaurant",
+      "specials_pages": [],
+      "types": [
+        "mexican_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://fiestamexgrill.net/"
+    },
+    {
+      "address": "7026 Katella Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=14678636479131455676&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "19:00",
+            "open": "07:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "17:00",
+            "open": "07:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "15:00",
+            "open": "07:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "19:00",
+            "open": "07:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "19:00",
+            "open": "07:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "19:00",
+            "open": "07:30"
+          }
+        ]
+      },
+      "latitude": 33.8018958,
+      "longitude": -118.01033659999997,
+      "name": "Fili Eats",
+      "phone": "(714) 903-6262",
+      "place_id": "ChIJgywXAyYp3YARvJC4ZRv-tMs",
+      "primary_type": "filipino_restaurant",
+      "specials_pages": [],
+      "types": [
+        "filipino_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.instagram.com/filieats/"
     },
     {
       "address": "2400 Newport Blvd, Costa Mesa, CA 92627, USA",
@@ -51489,6 +53299,72 @@
       "website_url": "https://folkspizzeria.com/"
     },
     {
+      "address": "7483 Katella Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=12753176168869745443&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "20:00",
+            "open": "09:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:00",
+            "open": "09:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:00",
+            "open": "08:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:00",
+            "open": "08:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:00",
+            "open": "09:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:00",
+            "open": "09:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:00",
+            "open": "09:00"
+          }
+        ]
+      },
+      "latitude": 33.803189599999996,
+      "longitude": -118.00219729999999,
+      "name": "Fonda La Meche",
+      "phone": "(714) 484-0105",
+      "place_id": "ChIJ-7m5iyYp3YARI1N1Byhi_LA",
+      "primary_type": "mexican_restaurant",
+      "specials_pages": [],
+      "types": [
+        "mexican_restaurant",
+        "breakfast_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://fondameche.com/"
+    },
+    {
       "address": "2429 W McFadden Ave #108, Santa Ana, CA 92704, USA",
       "business_status": "CLOSED_TEMPORARILY",
       "city": "Santa Ana",
@@ -52624,6 +54500,74 @@
         "establishment"
       ],
       "website_url": ""
+    },
+    {
+      "address": "11382 Beach Blvd A, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=11358801791996101897&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "01:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "01:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "00:30",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "01:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "01:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "01:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "01:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.7969156,
+      "longitude": -117.9926976,
+      "name": "Fusion Corner",
+      "phone": "(714) 248-9968",
+      "place_id": "ChIJzYokLFop3YARCYX_XQySop0",
+      "primary_type": "vietnamese_restaurant",
+      "specials_pages": [],
+      "types": [
+        "vietnamese_restaurant",
+        "asian_fusion_restaurant",
+        "fusion_restaurant",
+        "asian_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.orderfusioncorner.com/"
     },
     {
       "address": "12282 Monarch St, Garden Grove, CA 92841, USA",
@@ -54248,6 +56192,73 @@
       "website_url": ""
     },
     {
+      "address": "12057 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=7777468383596836793&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.788057699999996,
+      "longitude": -117.9948091,
+      "name": "Golden Buffet",
+      "phone": "(714) 799-9929",
+      "place_id": "ChIJE6Zmu-ko3YARufcewEke72s",
+      "primary_type": "chinese_restaurant",
+      "specials_pages": [],
+      "types": [
+        "chinese_restaurant",
+        "asian_restaurant",
+        "buffet_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "2023 Harbor Blvd, Costa Mesa, CA 92627, USA",
       "business_status": "OPERATIONAL",
       "city": "Costa Mesa",
@@ -54520,6 +56531,83 @@
       "website_url": ""
     },
     {
+      "address": "7147 Katella Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=878002796651007895&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "14:00",
+            "open": "11:00"
+          },
+          {
+            "close": "21:30",
+            "open": "17:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "14:00",
+            "open": "11:00"
+          },
+          {
+            "close": "21:00",
+            "open": "17:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:30",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "14:00",
+            "open": "11:00"
+          },
+          {
+            "close": "21:00",
+            "open": "17:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "14:00",
+            "open": "11:00"
+          },
+          {
+            "close": "21:00",
+            "open": "17:00"
+          }
+        ]
+      },
+      "latitude": 33.8032542,
+      "longitude": -118.00844420000001,
+      "name": "Gomen | Ramen \u2022 Japanese",
+      "phone": "(714) 761-8007",
+      "place_id": "ChIJCXN9Ny8p3YARl88uRuRKLww",
+      "primary_type": "ramen_restaurant",
+      "specials_pages": [],
+      "types": [
+        "ramen_restaurant",
+        "noodle_shop",
+        "japanese_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.gomenramen.com/"
+    },
+    {
       "address": "2930 Bristol St, Costa Mesa, CA 92626, USA",
       "business_status": "OPERATIONAL",
       "city": "Costa Mesa",
@@ -54581,6 +56669,29 @@
         "establishment"
       ],
       "website_url": "https://www.thelab.com/goodtown"
+    },
+    {
+      "address": "Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=4867503698845716924&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.812723,
+      "longitude": -117.9927332,
+      "name": "Got The Dough",
+      "phone": "",
+      "place_id": "ChIJif5wmhcp3YARvFGZMNPYjEM",
+      "primary_type": "bakery",
+      "specials_pages": [],
+      "types": [
+        "bakery",
+        "food_store",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
     },
     {
       "address": "2431 N Tustin Ave r2, Santa Ana, CA 92705, USA",
@@ -58079,6 +60190,76 @@
       "website_url": "http://www.hbrackhouse.com/"
     },
     {
+      "address": "12021 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=17578201837695736516&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "05:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "05:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "05:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "05:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "05:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "05:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "05:30"
+          }
+        ]
+      },
+      "latitude": 33.7880533,
+      "longitude": -117.99413579999998,
+      "name": "Harry's Cafe",
+      "phone": "(714) 890-5600",
+      "place_id": "ChIJTZcSzOko3YARxBr5JXBR8vM",
+      "primary_type": "hamburger_restaurant",
+      "specials_pages": [],
+      "types": [
+        "hamburger_restaurant",
+        "coffee_shop",
+        "cafe",
+        "american_restaurant",
+        "food_store",
+        "store",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://order.online/store/24633192?slug=%5B...slug%5D&pickup=true&hideModal=true"
+    },
+    {
       "address": "6041 Bolsa Ave, Huntington Beach, CA 92647, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -58145,6 +60326,74 @@
         "establishment"
       ],
       "website_url": "http://harryscafeorangecounty.com/"
+    },
+    {
+      "address": "8461 Katella Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=16206974022142304996&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "23:00",
+            "open": "05:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "23:00",
+            "open": "05:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "23:00",
+            "open": "05:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "23:00",
+            "open": "05:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "23:00",
+            "open": "05:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "23:00",
+            "open": "05:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "23:00",
+            "open": "05:30"
+          }
+        ]
+      },
+      "latitude": 33.803349499999996,
+      "longitude": -117.98482349999999,
+      "name": "Harry's Cafe",
+      "phone": "(714) 828-6967",
+      "place_id": "ChIJHz4WoOIo3YAR5KLGQQG96uA",
+      "primary_type": "restaurant",
+      "specials_pages": [],
+      "types": [
+        "restaurant",
+        "brunch_restaurant",
+        "breakfast_restaurant",
+        "diner",
+        "cafe",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://harryscafekatella.com/"
     },
     {
       "address": "7181 W Garden Grove Blvd, Garden Grove, CA 92841, USA",
@@ -58529,6 +60778,58 @@
         "establishment"
       ],
       "website_url": "https://healthy-bistro.com/?utm_source=google"
+    },
+    {
+      "address": "11951 Beach Blvd # J, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=7541018332533928703&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "00:00",
+            "open": "17:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "00:00",
+            "open": "17:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "00:00",
+            "open": "17:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "00:00",
+            "open": "17:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "00:00",
+            "open": "17:00"
+          }
+        ]
+      },
+      "latitude": 33.7889799,
+      "longitude": -117.99389300000001,
+      "name": "Heaven Ultra Lounge",
+      "phone": "(714) 493-2999",
+      "place_id": "ChIJ65yyAi0p3YAR_7JkKzgUp2g",
+      "primary_type": "restaurant",
+      "specials_pages": [],
+      "types": [
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
     },
     {
       "address": "409 N Broadway, Santa Ana, CA 92701, USA",
@@ -59291,6 +61592,95 @@
       "specials_pages": [],
       "types": [
         "family_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
+      "address": "12885 Beach Blvd Ste 26, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=9415135349808717355&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "18:00",
+            "open": "07:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "18:00",
+            "open": "07:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "18:00",
+            "open": "07:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "18:00",
+            "open": "07:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "18:00",
+            "open": "07:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "18:00",
+            "open": "07:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "18:00",
+            "open": "07:00"
+          }
+        ]
+      },
+      "latitude": 33.774978,
+      "longitude": -117.9943627,
+      "name": "Here&There Coffee",
+      "phone": "(714) 372-1154",
+      "place_id": "ChIJATmmUXcp3YARK16SlbdHqYI",
+      "primary_type": "coffee_shop",
+      "specials_pages": [],
+      "types": [
+        "coffee_shop",
+        "cafe",
+        "bakery",
+        "food_store",
+        "food",
+        "point_of_interest",
+        "store",
+        "establishment"
+      ],
+      "website_url": "https://www.hereandthere.coffee/"
+    },
+    {
+      "address": "8611 W Cerritos Ave Apto #B, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=16733755369405269567&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.810506,
+      "longitude": -117.982552,
+      "name": "Hericks tacos &maz",
+      "phone": "(657) 346-1412",
+      "place_id": "ChIJS5zgjfQp3YARP8avZ9k9Oug",
+      "primary_type": "restaurant",
+      "specials_pages": [],
+      "types": [
         "restaurant",
         "food",
         "point_of_interest",
@@ -63929,6 +66319,74 @@
       "website_url": "https://locations.in-n-out.com/271"
     },
     {
+      "address": "12975 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=11164617363760254195&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "01:30",
+            "open": "10:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "01:00",
+            "open": "10:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "01:30",
+            "open": "10:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "01:00",
+            "open": "10:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "01:00",
+            "open": "10:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "01:00",
+            "open": "10:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "01:00",
+            "open": "10:30"
+          }
+        ]
+      },
+      "latitude": 33.7754289,
+      "longitude": -117.9933088,
+      "name": "In-N-Out Burger",
+      "phone": "(800) 786-1000",
+      "place_id": "ChIJm956d4sp3YAR84wW9Faw8Jo",
+      "primary_type": "hamburger_restaurant",
+      "specials_pages": [],
+      "types": [
+        "hamburger_restaurant",
+        "diner",
+        "fast_food_restaurant",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://locations.in-n-out.com/345"
+    },
+    {
       "address": "18062 Beach Blvd, Huntington Beach, CA 92646, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -64647,6 +67105,94 @@
         "establishment"
       ],
       "website_url": ""
+    },
+    {
+      "address": "7076 Katella Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=5974480300069360051&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "15:00",
+            "open": "11:30"
+          },
+          {
+            "close": "21:00",
+            "open": "17:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "15:00",
+            "open": "11:30"
+          },
+          {
+            "close": "20:30",
+            "open": "17:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "11:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:30",
+            "open": "11:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "15:00",
+            "open": "11:30"
+          },
+          {
+            "close": "20:30",
+            "open": "17:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "15:00",
+            "open": "11:30"
+          },
+          {
+            "close": "20:30",
+            "open": "17:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "15:00",
+            "open": "11:30"
+          },
+          {
+            "close": "20:30",
+            "open": "17:00"
+          }
+        ]
+      },
+      "latitude": 33.8022004,
+      "longitude": -118.00937859999998,
+      "name": "Irrawaddy Taste Of Burma",
+      "phone": "(844) 681-4342",
+      "place_id": "ChIJ-ezL0Sgp3YARsxE0wy2e6VI",
+      "primary_type": "asian_restaurant",
+      "specials_pages": [],
+      "types": [
+        "asian_restaurant",
+        "meal_takeaway",
+        "meal_delivery",
+        "food_delivery",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://eatburma.com/"
     },
     {
       "address": "1380 Bison Ave, Newport Beach, CA 92660, USA",
@@ -66425,6 +68971,61 @@
         "establishment"
       ],
       "website_url": "https://locations.jackinthebox.com/us/ca/santa-ana/720-e-dyer-rd?utm_source=google&utm_medium=local&utm_campaign=google-local"
+    },
+    {
+      "address": "7482 Katella Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=3545022290845379756&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "monday": [
+          {
+            "close": "03:00",
+            "open": "06:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "03:00",
+            "open": "06:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "03:00",
+            "open": "06:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "03:00",
+            "open": "06:00"
+          }
+        ]
+      },
+      "latitude": 33.8025017,
+      "longitude": -118.00223799999998,
+      "name": "Jack in the Box",
+      "phone": "(714) 891-6024",
+      "place_id": "ChIJ-Q_gwiYp3YARrCyuvv1yMjE",
+      "primary_type": "fast_food_restaurant",
+      "specials_pages": [],
+      "types": [
+        "fast_food_restaurant",
+        "breakfast_restaurant",
+        "hamburger_restaurant",
+        "dessert_restaurant",
+        "chicken_restaurant",
+        "mexican_restaurant",
+        "meal_delivery",
+        "food_delivery",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://locations.jackinthebox.com/us/ca/stanton/7482-katella-ave?utm_source=google&utm_medium=local&utm_campaign=google-local"
     },
     {
       "address": "820 N Harbor Blvd, Santa Ana, CA 92703, USA",
@@ -69997,6 +72598,69 @@
         "establishment"
       ],
       "website_url": "http://kala-thai.com/"
+    },
+    {
+      "address": "10448 Knott Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=1704967530956148620&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "01:45",
+            "open": "14:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "01:45",
+            "open": "14:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "01:45",
+            "open": "14:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "01:45",
+            "open": "14:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "01:45",
+            "open": "14:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "01:45",
+            "open": "14:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "01:45",
+            "open": "14:00"
+          }
+        ]
+      },
+      "latitude": 33.810496199999996,
+      "longitude": -118.0100315,
+      "name": "KALACAS BAR",
+      "phone": "",
+      "place_id": "ChIJc8jtSwAp3YARjE83pO9CqRc",
+      "primary_type": "bar",
+      "specials_pages": [],
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
     },
     {
       "address": "803 Dove St, Newport Beach, CA 92660, USA",
@@ -74758,6 +77422,64 @@
       "website_url": ""
     },
     {
+      "address": "Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=16995046648197446640&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "20:00",
+            "open": "08:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:00",
+            "open": "08:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:00",
+            "open": "08:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:00",
+            "open": "08:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:00",
+            "open": "08:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:00",
+            "open": "08:00"
+          }
+        ]
+      },
+      "latitude": 33.80248220000001,
+      "longitude": -117.9930967,
+      "name": "La Herencia Catering",
+      "phone": "(714) 851-5720",
+      "place_id": "ChIJaWBjxvAp3YAR8HsAB-KI2us",
+      "primary_type": "restaurant",
+      "specials_pages": [],
+      "types": [
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "424 E 17th St, Costa Mesa, CA 92627, USA",
       "business_status": "OPERATIONAL",
       "city": "Costa Mesa",
@@ -75268,6 +77990,72 @@
       "website_url": ""
     },
     {
+      "address": "10922 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=9520496908531536&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "23:00",
+            "open": "10:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "23:00",
+            "open": "10:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "22:00",
+            "open": "09:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ]
+      },
+      "latitude": 33.8036627,
+      "longitude": -117.99276809999999,
+      "name": "La Parrilla Guacamole Grill",
+      "phone": "(714) 226-0523",
+      "place_id": "ChIJm8Csrx8p3YARUHdRbNfSIQA",
+      "primary_type": "mexican_restaurant",
+      "specials_pages": [],
+      "types": [
+        "mexican_restaurant",
+        "seafood_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://laparrillaguacamolegrill.website/"
+    },
+    {
       "address": "2314 S Halladay St, Santa Ana, CA 92707, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -75589,6 +78377,71 @@
       "website_url": "http://solomeritarestaurant.com/"
     },
     {
+      "address": "12885 Beach Blvd Unit 2, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=7738140742360366246&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.77534010000001,
+      "longitude": -117.99319559999999,
+      "name": "LA Street Eats",
+      "phone": "(657) 848-0691",
+      "place_id": "ChIJlQa7Vd8p3YARpvxdugFmY2s",
+      "primary_type": "mexican_restaurant",
+      "specials_pages": [],
+      "types": [
+        "mexican_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "1041 W 1st St, Santa Ana, CA 92703, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -75653,6 +78506,27 @@
         "establishment"
       ],
       "website_url": "https://lasuperbirria.shop/"
+    },
+    {
+      "address": "11241 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "CLOSED_TEMPORARILY",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=15884606223371842731&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.7991631,
+      "longitude": -117.9935838,
+      "name": "La Super Birria",
+      "phone": "(424) 358-1017",
+      "place_id": "ChIJE05PXOAo3YARq7QJLTN1cdw",
+      "primary_type": "restaurant",
+      "specials_pages": [],
+      "types": [
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
     },
     {
       "address": "2300 Harbor Blvd, Costa Mesa, CA 92626, USA",
@@ -76766,6 +79640,71 @@
       "website_url": ""
     },
     {
+      "address": "A, 10401 Beach Blvd # B176, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=11198586617002711221&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.8107563,
+      "longitude": -117.99246409999998,
+      "name": "Las Cazuelitas Restaurant",
+      "phone": "(714) 471-5153",
+      "place_id": "ChIJa1SjJBgp3YARtdjjDDJfaZs",
+      "primary_type": "restaurant",
+      "specials_pages": [],
+      "types": [
+        "restaurant",
+        "family_restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "7230 Westminster Blvd., Westminster, CA 92683, USA",
       "business_status": "OPERATIONAL",
       "city": "Westminster",
@@ -77863,6 +80802,145 @@
       "website_url": "http://leesandwiches.com/"
     },
     {
+      "address": "7129 Katella Ave Unit K, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=13122226807166455216&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "23:00",
+            "open": "10:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:30",
+            "open": "10:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "23:00",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:30",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:30",
+            "open": "10:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:30",
+            "open": "10:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:30",
+            "open": "10:30"
+          }
+        ]
+      },
+      "latitude": 33.803156099999995,
+      "longitude": -118.0091244,
+      "name": "Legend Hot Chicken Stanton",
+      "phone": "(714) 886-2131",
+      "place_id": "ChIJD4nzQzAp3YARsM1Dr8GDG7Y",
+      "primary_type": "chicken_restaurant",
+      "specials_pages": [],
+      "types": [
+        "chicken_restaurant",
+        "brunch_restaurant",
+        "chicken_wings_restaurant",
+        "fast_food_restaurant",
+        "sandwich_shop",
+        "meal_takeaway",
+        "korean_restaurant",
+        "american_restaurant",
+        "family_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://legendhotchicken.com/stanton?utm_source=google"
+    },
+    {
+      "address": "11841 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=49207390387731401&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "10:00",
+            "open": "05:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "10:00",
+            "open": "05:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "10:00",
+            "open": "05:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "10:00",
+            "open": "06:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "10:00",
+            "open": "05:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "10:00",
+            "open": "05:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "10:00",
+            "open": "05:00"
+          }
+        ]
+      },
+      "latitude": 33.7904205,
+      "longitude": -117.99349079999998,
+      "name": "Leobardo's Bakery & Cafe",
+      "phone": "(714) 892-4230",
+      "place_id": "ChIJMbgPcego3YARyXtiYNzRrgA",
+      "primary_type": "bakery",
+      "specials_pages": [],
+      "types": [
+        "bakery",
+        "food_store",
+        "store",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://www.leobardosbakery.weebly.com/"
+    },
+    {
       "address": "315 Newport Center Dr, Newport Beach, CA 92660, USA",
       "business_status": "OPERATIONAL",
       "city": "Newport Beach",
@@ -78348,6 +81426,71 @@
         "establishment"
       ],
       "website_url": "http://www.lilpickle.com/"
+    },
+    {
+      "address": "12885 Beach Blvd Unit 4, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=8968501368832247943&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.7751348,
+      "longitude": -117.99460069999999,
+      "name": "Lil' Breezy",
+      "phone": "(714) 799-6397",
+      "place_id": "ChIJb1FDE-gp3YARh8jZUHqEdnw",
+      "primary_type": "filipino_restaurant",
+      "specials_pages": [],
+      "types": [
+        "filipino_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.experiencebreezy.com/"
     },
     {
       "address": "6242 Warner Ave, Huntington Beach, CA 92647, USA",
@@ -81063,6 +84206,70 @@
       "website_url": "http://www.lorenasmexicanfood.com/"
     },
     {
+      "address": "10450 Beach Blvd unit a, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=9519341425734485171&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "07:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "07:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ]
+      },
+      "latitude": 33.8107517,
+      "longitude": -117.9928686,
+      "name": "Los 7 Mares Chapin 502",
+      "phone": "(657) 465-5069",
+      "place_id": "ChIJVdyspb0p3YARs4SQUJd-G4Q",
+      "primary_type": "restaurant",
+      "specials_pages": [],
+      "types": [
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://los7mareschapinastanton.com/"
+    },
+    {
       "address": "622 S Harbor Blvd, Santa Ana, CA 92704, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -82692,6 +85899,70 @@
       "website_url": "http://luckychinesesantaana.com/"
     },
     {
+      "address": "12033 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=17562230636240990925&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "02:00",
+            "open": "08:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "02:00",
+            "open": "08:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "02:00",
+            "open": "08:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "02:00",
+            "open": "08:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "02:00",
+            "open": "08:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "02:00",
+            "open": "08:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "02:00",
+            "open": "08:00"
+          }
+        ]
+      },
+      "latitude": 33.788005399999996,
+      "longitude": -117.99415850000001,
+      "name": "Lucky Johns Kitchen and Cocktails",
+      "phone": "(714) 894-3459",
+      "place_id": "ChIJH9iG2-oo3YARzXKgCLeTufM",
+      "primary_type": "cocktail_bar",
+      "specials_pages": [],
+      "types": [
+        "cocktail_bar",
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://luckyjohhnskitchen.com/"
+    },
+    {
       "address": "15892 Springdale St, Huntington Beach, CA 92649, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -83772,6 +87043,73 @@
         "vietnamese_restaurant",
         "restaurant",
         "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
+      "address": "8510 Chapman Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=8982786020682848081&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "19:00",
+            "open": "07:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "19:00",
+            "open": "07:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "19:00",
+            "open": "07:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "19:00",
+            "open": "07:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "19:00",
+            "open": "07:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "19:00",
+            "open": "07:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "19:00",
+            "open": "07:00"
+          }
+        ]
+      },
+      "latitude": 33.7877197,
+      "longitude": -117.98394770000002,
+      "name": "L\u00daA CAFE",
+      "phone": "",
+      "place_id": "ChIJ152wr-sp3YARUVclAEtEqXw",
+      "primary_type": "coffee_shop",
+      "specials_pages": [],
+      "types": [
+        "coffee_shop",
+        "cafe",
+        "food_store",
+        "food",
+        "store",
         "point_of_interest",
         "establishment"
       ],
@@ -85364,6 +88702,72 @@
       "website_url": "https://www.mamason39.com/"
     },
     {
+      "address": "7027 Katella Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=13445782496760387180&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "20:30",
+            "open": "10:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:30",
+            "open": "10:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:30",
+            "open": "10:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:30",
+            "open": "10:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:30",
+            "open": "10:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:30",
+            "open": "10:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:30",
+            "open": "10:00"
+          }
+        ]
+      },
+      "latitude": 33.803688199999996,
+      "longitude": -118.0097174,
+      "name": "Mama's Kabab",
+      "phone": "",
+      "place_id": "ChIJ293rAyYp3YARbFaRJvEDmbo",
+      "primary_type": "kebab_shop",
+      "specials_pages": [],
+      "types": [
+        "kebab_shop",
+        "mediterranean_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "12171 Seal Beach Blvd, Seal Beach, CA 90740, USA",
       "business_status": "OPERATIONAL",
       "city": "Seal Beach",
@@ -85759,6 +89163,65 @@
         "establishment"
       ],
       "website_url": "http://www.manpukuus.com/"
+    },
+    {
+      "address": "10401 Beach Blvd B176, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=5579511450205499412&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "18:30",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "18:30",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "17:30",
+            "open": "10:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "17:30",
+            "open": "10:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "18:30",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "18:30",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.811107899999996,
+      "longitude": -117.99378770000001,
+      "name": "Maravilla's Restaurant",
+      "phone": "(714) 595-8180",
+      "place_id": "ChIJDxv_e94p3YARFDC5ORpobk0",
+      "primary_type": "mexican_restaurant",
+      "specials_pages": [],
+      "types": [
+        "mexican_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://usmaperx.org/details/maravilla-s-restaurant-ChIJDxv"
     },
     {
       "address": "7862 Pacific Coast Hwy, Newport Beach, CA 92657, USA",
@@ -87812,6 +91275,73 @@
       "website_url": ""
     },
     {
+      "address": "6999 W Cerritos Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=15272113401073657285&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "20:00",
+            "open": "09:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "17:00",
+            "open": "09:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:00",
+            "open": "09:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:00",
+            "open": "09:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "17:00",
+            "open": "09:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "17:00",
+            "open": "09:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "17:00",
+            "open": "09:00"
+          }
+        ]
+      },
+      "latitude": 33.8103718,
+      "longitude": -118.01097430000002,
+      "name": "Mariscos Vista Del Mar",
+      "phone": "(714) 821-6950",
+      "place_id": "ChIJC_pSCDEp3YARxWV6IDly8dM",
+      "primary_type": "pizza_restaurant",
+      "specials_pages": [],
+      "types": [
+        "pizza_restaurant",
+        "seafood_restaurant",
+        "mexican_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://mariscosvistadelmar.com/"
+    },
+    {
       "address": "3701 W McFadden Ave H, Santa Ana, CA 92704, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -88469,6 +91999,72 @@
       "website_url": "https://www.marnisoc.com/"
     },
     {
+      "address": "6967 W Cerritos Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=290531027467775878&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "04:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "04:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "04:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "05:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "04:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "04:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "04:00"
+          }
+        ]
+      },
+      "latitude": 33.8103988,
+      "longitude": -118.01136369999999,
+      "name": "Martha's Bakery",
+      "phone": "(714) 952-2270",
+      "place_id": "ChIJqdHNcjEp3YARhi9yIG4sCAQ",
+      "primary_type": "bakery",
+      "specials_pages": [],
+      "types": [
+        "bakery",
+        "food_store",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "1901 W Elder Ave, Santa Ana, CA 92704, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -88853,6 +92449,75 @@
         "establishment"
       ],
       "website_url": "https://www.massimospizza.com/"
+    },
+    {
+      "address": "12005 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=17190542395034706247&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "13:00",
+            "open": "05:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "19:00",
+            "open": "05:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "19:00",
+            "open": "05:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "19:00",
+            "open": "05:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "19:00",
+            "open": "05:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "19:00",
+            "open": "05:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "19:00",
+            "open": "05:00"
+          }
+        ]
+      },
+      "latitude": 33.788094199999996,
+      "longitude": -117.99347780000001,
+      "name": "Master Fresh Donuts",
+      "phone": "(714) 901-3301",
+      "place_id": "ChIJnb1usOko3YARRyFWmDoTke4",
+      "primary_type": "donut_shop",
+      "specials_pages": [],
+      "types": [
+        "donut_shop",
+        "bakery",
+        "dessert_shop",
+        "confectionery",
+        "food_store",
+        "store",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
     },
     {
       "address": "8112 East Coast Hwy, Newport Beach, CA 92657, USA",
@@ -89613,6 +93278,79 @@
         "establishment"
       ],
       "website_url": "https://www.mcdonalds.com/us/en-us/location/CA/SANTA-ANA/1100-S-GRAND-AVE/34206.html?cid=RF:YXT:GMB::Clicks"
+    },
+    {
+      "address": "11097 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=17354375851664471440&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "07:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "23:00",
+            "open": "05:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "07:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "23:00",
+            "open": "05:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "23:00",
+            "open": "05:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "23:00",
+            "open": "05:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "23:00",
+            "open": "05:00"
+          }
+        ]
+      },
+      "latitude": 33.8013896,
+      "longitude": -117.99365290000001,
+      "name": "McDonald's",
+      "phone": "(714) 379-5540",
+      "place_id": "ChIJqwmj2x8p3YARkPUTweMg1_A",
+      "primary_type": "fast_food_restaurant",
+      "specials_pages": [],
+      "types": [
+        "fast_food_restaurant",
+        "breakfast_restaurant",
+        "hamburger_restaurant",
+        "coffee_shop",
+        "cafe",
+        "sandwich_shop",
+        "american_restaurant",
+        "food_store",
+        "restaurant",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.mcdonalds.com/us/en-us/location/CA/STANTON/S-OF-SWC-BEACH--KATELLA/24671.html?cid=RF:YXT:GMB::Clicks"
     },
     {
       "address": "11171 W Garden Grove Blvd, Garden Grove, CA 92840, USA",
@@ -92764,6 +96502,29 @@
       "website_url": "https://www.millbakeryoc.com/"
     },
     {
+      "address": "12885 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "CLOSED_TEMPORARILY",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=3929066006308528998&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.7752434,
+      "longitude": -117.99432189999999,
+      "name": "Milly's Basket",
+      "phone": "",
+      "place_id": "ChIJg7EwcQAp3YARZiMVNbfYhjY",
+      "primary_type": "bakery",
+      "specials_pages": [],
+      "types": [
+        "bakery",
+        "food_store",
+        "food",
+        "point_of_interest",
+        "store",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "3142 W Balboa Blvd, Newport Beach, CA 92663, USA",
       "business_status": "OPERATIONAL",
       "city": "Newport Beach",
@@ -95689,6 +99450,66 @@
       "website_url": "https://www.mountainmikespizza.com/locations/fountain-valley/"
     },
     {
+      "address": "7500 Katella Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=13690615082439936866&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "19:00",
+            "open": "10:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "19:00",
+            "open": "10:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "15:30",
+            "open": "10:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "19:00",
+            "open": "10:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "19:00",
+            "open": "10:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "19:00",
+            "open": "10:00"
+          }
+        ]
+      },
+      "latitude": 33.8023874,
+      "longitude": -118.00165969999999,
+      "name": "Mr. Teriyaki",
+      "phone": "(714) 901-6389",
+      "place_id": "ChIJN8-20SYp3YARYgtwqeHV_r0",
+      "primary_type": "japanese_restaurant",
+      "specials_pages": [],
+      "types": [
+        "japanese_restaurant",
+        "asian_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://varmp.top/mr-teriyaki"
+    },
+    {
       "address": "301 Main St #107, Huntington Beach, CA 92648, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -96457,6 +100278,65 @@
         "establishment"
       ],
       "website_url": "https://myung-in-dumplings.com/?utm_source=google&utm_medium=maps&utm_campaign=website"
+    },
+    {
+      "address": "10332 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=6863158771497582473&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ]
+      },
+      "latitude": 33.812730300000005,
+      "longitude": -117.9922811,
+      "name": "Nam Won Gol Restaurant",
+      "phone": "(714) 821-5200",
+      "place_id": "ChIJk-ycnRcp3YARiT84RIrWPl8",
+      "primary_type": "korean_restaurant",
+      "specials_pages": [],
+      "types": [
+        "korean_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
     },
     {
       "address": "3601 Jamboree Rd, Newport Beach, CA 92660, USA",
@@ -102854,6 +106734,27 @@
       "website_url": "http://originaltommys.com/"
     },
     {
+      "address": "Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=5970307343643808549&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.803630399999996,
+      "longitude": -118.00965909999998,
+      "name": "Orleans Poboys & York Heros",
+      "phone": "",
+      "place_id": "ChIJy0FUIC8p3YARJZPLoeXK2lI",
+      "primary_type": "restaurant",
+      "specials_pages": [],
+      "types": [
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "17801 Sampson Ln Ste 1, Huntington Beach, CA 92647, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -104011,6 +107912,152 @@
         "establishment"
       ],
       "website_url": "https://panaderialachapina.shop/"
+    },
+    {
+      "address": "10464 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=7112918528307846926&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "09:30",
+            "open": "06:30"
+          },
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "09:30",
+            "open": "06:30"
+          },
+          {
+            "close": "20:00",
+            "open": "15:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "15:30",
+            "open": "06:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "09:30",
+            "open": "06:30"
+          },
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "09:30",
+            "open": "06:30"
+          },
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "09:30",
+            "open": "06:30"
+          },
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.810629399999996,
+      "longitude": -117.9927858,
+      "name": "Panaderia Y Pasteleria",
+      "phone": "(714) 827-2499",
+      "place_id": "ChIJ_87dSRgp3YARDl8VNLcptmI",
+      "primary_type": "bakery",
+      "specials_pages": [],
+      "types": [
+        "bakery",
+        "food_store",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
+      "address": "7506 Cerritos Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=2258428668134609970&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "05:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "05:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "05:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:00",
+            "open": "05:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "05:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "05:00"
+          }
+        ]
+      },
+      "latitude": 33.8096408,
+      "longitude": -118.00129629999999,
+      "name": "Panader\u00eda El Cortez",
+      "phone": "(714) 229-9142",
+      "place_id": "ChIJvSfBU6Mp3YARMtS4cuiMVx8",
+      "primary_type": "bakery",
+      "specials_pages": [],
+      "types": [
+        "bakery",
+        "food_store",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
     },
     {
       "address": "11940 Edinger Ave, Fountain Valley, CA 92708, USA",
@@ -110289,6 +114336,71 @@
       "website_url": "http://phoholic.la/"
     },
     {
+      "address": "12829 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=6308192586328366786&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "08:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "22:00",
+            "open": "08:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "08:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "22:00",
+            "open": "08:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "22:00",
+            "open": "08:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "22:00",
+            "open": "08:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "22:00",
+            "open": "08:00"
+          }
+        ]
+      },
+      "latitude": 33.7755401,
+      "longitude": -117.99444449999999,
+      "name": "Ph\u1edfholic - Stanton",
+      "phone": "(657) 348-9999",
+      "place_id": "ChIJtbms1PEp3YARwt7aKrwzi1c",
+      "primary_type": "vietnamese_restaurant",
+      "specials_pages": [],
+      "types": [
+        "vietnamese_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://phoholic2.site/"
+    },
+    {
       "address": "19171 Magnolia St, Huntington Beach, CA 92646, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -111198,6 +115310,80 @@
       "website_url": ""
     },
     {
+      "address": "6987 W Cerritos Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=11344757345598709039&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "23:45",
+            "open": "09:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:45",
+            "open": "09:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "23:45",
+            "open": "09:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:45",
+            "open": "10:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:45",
+            "open": "09:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:45",
+            "open": "09:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:45",
+            "open": "09:00"
+          }
+        ]
+      },
+      "latitude": 33.8103753,
+      "longitude": -118.01117579999999,
+      "name": "Pizza D'Amore",
+      "phone": "(714) 826-1233",
+      "place_id": "ChIJiaoWDTEp3YARLx1q37KscJ0",
+      "primary_type": "restaurant",
+      "specials_pages": [],
+      "types": [
+        "restaurant",
+        "chicken_wings_restaurant",
+        "salad_shop",
+        "catering_service",
+        "italian_restaurant",
+        "pizza_restaurant",
+        "food_delivery",
+        "food_store",
+        "european_restaurant",
+        "food",
+        "store",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "website_url": "http://pizzadamoreofstanton.com/"
+    },
+    {
       "address": "1145 Baker St, Costa Mesa, CA 92626, USA",
       "business_status": "OPERATIONAL",
       "city": "Costa Mesa",
@@ -111607,6 +115793,65 @@
         "establishment"
       ],
       "website_url": "https://www.pizzafactory.com/huntingtonbeach/"
+    },
+    {
+      "address": "7096 Katella Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=15244136455186181904&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.8021834,
+      "longitude": -118.009026,
+      "name": "Pizza Grande",
+      "phone": "(714) 897-0325",
+      "place_id": "ChIJzxjnRgAp3YAREG_0zlYNjtM",
+      "primary_type": "pizza_restaurant",
+      "specials_pages": [],
+      "types": [
+        "pizza_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://orderpizzagrande.com/"
     },
     {
       "address": "3601 Jamboree Rd Ste 3, Newport Beach, CA 92660, USA",
@@ -116645,6 +120890,73 @@
       "website_url": "https://locations.raisingcanes.com/ca/garden-grove/12202-s.-harbor-boulevard"
     },
     {
+      "address": "12775 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=15310642120171397648&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "04:00",
+            "open": "09:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "03:00",
+            "open": "09:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "04:00",
+            "open": "09:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "03:00",
+            "open": "09:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "04:00",
+            "open": "09:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "03:00",
+            "open": "09:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "03:00",
+            "open": "09:00"
+          }
+        ]
+      },
+      "latitude": 33.77598950000001,
+      "longitude": -117.99345009999999,
+      "name": "Raising Cane's Chicken Fingers",
+      "phone": "(714) 373-0188",
+      "place_id": "ChIJv-zaNa4p3YARECLzl-NTetQ",
+      "primary_type": "fast_food_restaurant",
+      "specials_pages": [],
+      "types": [
+        "fast_food_restaurant",
+        "chicken_restaurant",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://locations.raisingcanes.com/ca/stanton/12775-beach-blvd"
+    },
+    {
       "address": "1595 Newport Blvd, Costa Mesa, CA 92627, USA",
       "business_status": "OPERATIONAL",
       "city": "Costa Mesa",
@@ -116952,6 +121264,72 @@
         "establishment"
       ],
       "website_url": "https://www.taikofv.com/"
+    },
+    {
+      "address": "12885 Beach Blvd Unit 9, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=6966602894949988668&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.7753082,
+      "longitude": -117.9943221,
+      "name": "Ramen Mura Rodeo 39",
+      "phone": "(714) 248-9018",
+      "place_id": "ChIJS_-BJAAp3YARPLmzHGxYrmA",
+      "primary_type": "ramen_restaurant",
+      "specials_pages": [],
+      "types": [
+        "ramen_restaurant",
+        "japanese_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
     },
     {
       "address": "3333 Bear St Ste 151, Costa Mesa, CA 92626, USA",
@@ -117764,6 +122142,71 @@
       "website_url": "http://restaurantacapulco.com/"
     },
     {
+      "address": "10444 Dale Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=8122199700274195126&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "07:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "22:00",
+            "open": "07:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "07:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "22:00",
+            "open": "07:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "22:00",
+            "open": "07:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "22:00",
+            "open": "07:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "22:00",
+            "open": "07:00"
+          }
+        ]
+      },
+      "latitude": 33.810764299999995,
+      "longitude": -117.9841079,
+      "name": "Restaurant El Fortin",
+      "phone": "(714) 252-9120",
+      "place_id": "ChIJHWGs2Rop3YARtqqgGZjZt3A",
+      "primary_type": "mexican_restaurant",
+      "specials_pages": [],
+      "types": [
+        "mexican_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://restaurantelfortin.com/"
+    },
+    {
       "address": "1548 Adams Ave Ste 200, Costa Mesa, CA 92626, USA",
       "business_status": "CLOSED_TEMPORARILY",
       "city": "Costa Mesa",
@@ -117914,6 +122357,28 @@
         "establishment"
       ],
       "website_url": "https://sites.google.com/view/primysmexicanfood/"
+    },
+    {
+      "address": "12885 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=10545315646957131826&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.774978,
+      "longitude": -117.9943627,
+      "name": "Restaurante Vietnamita",
+      "phone": "",
+      "place_id": "ChIJAdhPOAAp3YARMpg_nbV8WJI",
+      "primary_type": "vietnamese_restaurant",
+      "specials_pages": [],
+      "types": [
+        "vietnamese_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
     },
     {
       "address": "1101 Newport Center Dr, Newport Beach, CA 92660, USA",
@@ -119009,6 +123474,70 @@
         "establishment"
       ],
       "website_url": "https://www.rocotopescabar.com/"
+    },
+    {
+      "address": "12865 Beach Blvd #25, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=5836655442648152809&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "23:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "23:00",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.7752341,
+      "longitude": -117.99461679999997,
+      "name": "Rodeo Bar",
+      "phone": "",
+      "place_id": "ChIJw-VDaF4p3YAR6bpkfzP3_1A",
+      "primary_type": "cocktail_bar",
+      "specials_pages": [],
+      "types": [
+        "cocktail_bar",
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.tiktok.com/@rodeobarr"
     },
     {
       "address": "15101 Goldenwest St, Huntington Beach, CA 92647, USA",
@@ -120461,6 +124990,79 @@
         "establishment"
       ],
       "website_url": "https://www.rubios.com/restaurant-locations/california/santa-ana-macarthur-blvd"
+    },
+    {
+      "address": "7063 Katella Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=15059686371410477898&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "10:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ]
+      },
+      "latitude": 33.803179,
+      "longitude": -118.0099973,
+      "name": "Rubio's Coastal Grill",
+      "phone": "(714) 827-6495",
+      "place_id": "ChIJ50Er2C4p3YARSoO2FPfA_tA",
+      "primary_type": "mexican_restaurant",
+      "specials_pages": [],
+      "types": [
+        "mexican_restaurant",
+        "burrito_restaurant",
+        "seafood_restaurant",
+        "catering_service",
+        "taco_restaurant",
+        "meal_takeaway",
+        "food_delivery",
+        "family_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "website_url": "https://www.rubios.com/restaurant-locations/california/stanton"
     },
     {
       "address": "1 Balboa Pier #1, Newport Beach, CA 92661, USA",
@@ -125026,6 +129628,74 @@
       "website_url": "https://www.setnewport.com/"
     },
     {
+      "address": "12505 Beach Blvd A3, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=617174693497145071&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "13:30",
+            "open": "05:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "13:30",
+            "open": "05:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "13:30",
+            "open": "05:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "14:00",
+            "open": "07:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "13:30",
+            "open": "05:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "13:30",
+            "open": "05:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "13:30",
+            "open": "05:30"
+          }
+        ]
+      },
+      "latitude": 33.7807388,
+      "longitude": -117.99363699999999,
+      "name": "Se\u00f1or Bagels",
+      "phone": "(714) 893-6700",
+      "place_id": "ChIJQcjENJUo3YAR7wZCIh2lkAg",
+      "primary_type": "bakery",
+      "specials_pages": [],
+      "types": [
+        "bakery",
+        "coffee_shop",
+        "cafe",
+        "food_store",
+        "store",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "1301 S Bristol St, Santa Ana, CA 92704, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -126691,6 +131361,75 @@
       "website_url": "https://www.ubereats.com/orange-county/food-delivery/shogun-japanese-restaurant/5apORvJiTiWFzyl6A4xqyg"
     },
     {
+      "address": "12885 Beach Blvd #11, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=15827101503252272457&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ]
+      },
+      "latitude": 33.7753097,
+      "longitude": -117.99464819999999,
+      "name": "Shootz",
+      "phone": "(714) 379-7077",
+      "place_id": "ChIJO_D3CbEp3YARSRVnLfYopds",
+      "primary_type": "asian_fusion_restaurant",
+      "specials_pages": [],
+      "types": [
+        "asian_fusion_restaurant",
+        "fusion_restaurant",
+        "asian_restaurant",
+        "hawaiian_restaurant",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.eatshootz.com/"
+    },
+    {
       "address": "1107 Jamboree Rd, Newport Beach, CA 92660, USA",
       "business_status": "OPERATIONAL",
       "city": "Newport Beach",
@@ -127437,6 +132176,28 @@
       "website_url": ""
     },
     {
+      "address": "12885 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=7504019759053864391&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.775132299999996,
+      "longitude": -117.99416049999999,
+      "name": "Sizzle",
+      "phone": "",
+      "place_id": "ChIJQ9ZCApwp3YARx_3qfTaiI2g",
+      "primary_type": "japanese_restaurant",
+      "specials_pages": [],
+      "types": [
+        "japanese_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "9480 Warner Ave, Fountain Valley, CA 92708, USA",
       "business_status": "OPERATIONAL",
       "city": "Fountain Valley",
@@ -127514,6 +132275,30 @@
         "establishment"
       ],
       "website_url": "https://sizzler.com/locations/sizzler-fountain-valley-warner"
+    },
+    {
+      "address": "7145 Katella Ave, Stanton, CA 90680, USA",
+      "business_status": "CLOSED_TEMPORARILY",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=10270247917175307634&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.8031222,
+      "longitude": -118.00847499999999,
+      "name": "Sky Sushi",
+      "phone": "(714) 816-1556",
+      "place_id": "ChIJvbtxMS8p3YARcv1tChFAh44",
+      "primary_type": "sushi_restaurant",
+      "specials_pages": [],
+      "types": [
+        "sushi_restaurant",
+        "asian_restaurant",
+        "japanese_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
     },
     {
       "address": "427 E 17th St, Costa Mesa, CA 92627, USA",
@@ -129795,6 +134580,131 @@
       "website_url": "http://www.facebook.com/stages.bar.1"
     },
     {
+      "address": "10464 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=13578227536423877083&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "19:00",
+            "open": "06:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "19:00",
+            "open": "06:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "19:00",
+            "open": "06:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "19:00",
+            "open": "06:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "19:00",
+            "open": "06:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "19:00",
+            "open": "06:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "19:00",
+            "open": "06:00"
+          }
+        ]
+      },
+      "latitude": 33.810629399999996,
+      "longitude": -117.9927858,
+      "name": "Stanton Bakery",
+      "phone": "(714) 827-2499",
+      "place_id": "ChIJrdBTNhgp3YAR2_n4-wCOb7w",
+      "primary_type": "cafe",
+      "specials_pages": [],
+      "types": [
+        "cafe",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
+      "address": "7440 W Cerritos Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=5887006982826455191&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "16:00",
+            "open": "09:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "16:00",
+            "open": "09:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "14:00",
+            "open": "09:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "14:00",
+            "open": "09:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "16:00",
+            "open": "09:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "16:00",
+            "open": "09:00"
+          }
+        ]
+      },
+      "latitude": 33.8097579,
+      "longitude": -118.0025996,
+      "name": "Stanton Mexicatessen",
+      "phone": "(714) 828-2111",
+      "place_id": "ChIJA3d6Nzsp3YARl3CdAanZslE",
+      "primary_type": "mexican_restaurant",
+      "specials_pages": [],
+      "types": [
+        "mexican_restaurant",
+        "latin_american_restaurant",
+        "breakfast_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "12470 Seal Beach Blvd, Seal Beach, CA 90740, USA",
       "business_status": "OPERATIONAL",
       "city": "Seal Beach",
@@ -130435,6 +135345,34 @@
         "establishment"
       ],
       "website_url": "https://www.starbucks.com/store-locator/store/1019048"
+    },
+    {
+      "address": "11931 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=10398869579615422330&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.7892406,
+      "longitude": -117.9935079,
+      "name": "Starbucks Coffee Company",
+      "phone": "(714) 890-4388",
+      "place_id": "ChIJFToXROgo3YAReseXfsk0UJA",
+      "primary_type": "coffee_shop",
+      "specials_pages": [],
+      "types": [
+        "coffee_shop",
+        "breakfast_restaurant",
+        "internet_cafe",
+        "cafe",
+        "food_store",
+        "store",
+        "restaurant",
+        "food",
+        "service",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.starbucks.com/store-locator/store/16115/"
     },
     {
       "address": "11999 Harbor Blvd, Garden Grove, CA 92840, USA",
@@ -135111,6 +140049,65 @@
         "establishment"
       ],
       "website_url": "https://bitelabgrill.com/?utm_source=google"
+    },
+    {
+      "address": "10338 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=5402474961888757282&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "11:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "11:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.8125882,
+      "longitude": -117.9923853,
+      "name": "Suazos Tacos",
+      "phone": "(714) 595-9588",
+      "place_id": "ChIJS7VSQCsp3YARIkZSs1py-Uo",
+      "primary_type": "taco_restaurant",
+      "specials_pages": [],
+      "types": [
+        "taco_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://suazostacos.com/"
     },
     {
       "address": "7862 Warner Ave, Huntington Beach, CA 92647, USA",
@@ -141650,6 +146647,77 @@
       "website_url": ""
     },
     {
+      "address": "10360 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=11968499287549289843&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "03:00",
+            "open": "09:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "01:00",
+            "open": "09:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "03:00",
+            "open": "09:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "01:00",
+            "open": "09:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "01:00",
+            "open": "09:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "01:00",
+            "open": "09:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "01:00",
+            "open": "09:00"
+          }
+        ]
+      },
+      "latitude": 33.8120897,
+      "longitude": -117.99278020000001,
+      "name": "Taco Bell",
+      "phone": "(714) 828-5125",
+      "place_id": "ChIJo34ugRcp3YARcyXksLCmGKY",
+      "primary_type": "fast_food_restaurant",
+      "specials_pages": [],
+      "types": [
+        "fast_food_restaurant",
+        "tex_mex_restaurant",
+        "burrito_restaurant",
+        "taco_restaurant",
+        "mexican_restaurant",
+        "meal_takeaway",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://locations.tacobell.com/ca/stanton/10360-beach-blvd.html?utm_source=yext&utm_campaign=googlelistings&utm_medium=referral&utm_term=002763&utm_content=website&y_source=1_NjE0NzI2MC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+    },
+    {
       "address": "11291 Talbert Ave, Fountain Valley, CA 92708, USA",
       "business_status": "OPERATIONAL",
       "city": "Fountain Valley",
@@ -143987,6 +149055,71 @@
       "website_url": "http://www.tacosnco.com/"
     },
     {
+      "address": "10472 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=15280997459665982024&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "20:30",
+            "open": "08:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:30",
+            "open": "08:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:30",
+            "open": "08:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:30",
+            "open": "08:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:30",
+            "open": "08:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:30",
+            "open": "08:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:30",
+            "open": "08:30"
+          }
+        ]
+      },
+      "latitude": 33.8105474,
+      "longitude": -117.99258259999998,
+      "name": "Tacos 3 Amigos",
+      "phone": "(714) 826-6010",
+      "place_id": "ChIJaXPxRxgp3YARSJIJNToCEdQ",
+      "primary_type": "mexican_restaurant",
+      "specials_pages": [],
+      "types": [
+        "mexican_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "3412 Westminster Ave, Santa Ana, CA 92703, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -144638,6 +149771,71 @@
         "establishment"
       ],
       "website_url": "https://tacoselgringo.net/?utm_source=google"
+    },
+    {
+      "address": "7006 Katella Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=8087994595131010612&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "23:00",
+            "open": "09:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "22:30",
+            "open": "09:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "23:00",
+            "open": "09:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "09:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "22:30",
+            "open": "09:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "22:30",
+            "open": "09:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "22:30",
+            "open": "09:00"
+          }
+        ]
+      },
+      "latitude": 33.801977199999996,
+      "longitude": -118.01059819999998,
+      "name": "Tacos El Jefe",
+      "phone": "(714) 622-4005",
+      "place_id": "ChIJaxEqRusp3YARNC4QdDtUPnA",
+      "primary_type": "mexican_restaurant",
+      "specials_pages": [],
+      "types": [
+        "mexican_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
     },
     {
       "address": "15002 Neece St, Westminster, CA 92683, USA",
@@ -146134,6 +151332,72 @@
         "establishment"
       ],
       "website_url": ""
+    },
+    {
+      "address": "7500 W Cerritos Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=17095359168608075131&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "00:00",
+            "open": "09:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "23:00",
+            "open": "09:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "00:00",
+            "open": "09:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "23:00",
+            "open": "09:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "23:00",
+            "open": "09:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "23:00",
+            "open": "09:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "23:00",
+            "open": "09:00"
+          }
+        ]
+      },
+      "latitude": 33.809695999999995,
+      "longitude": -118.00173439999999,
+      "name": "Tacos Puro Jalisco #2",
+      "phone": "(714) 236-5229",
+      "place_id": "ChIJQ-2aUjsp3YARe_2ZuJbqPu0",
+      "primary_type": "taco_restaurant",
+      "specials_pages": [],
+      "types": [
+        "taco_restaurant",
+        "mexican_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://tacospurojalisco2.shop/"
     },
     {
       "address": "13912 Enterprise Dr, Garden Grove, CA 92843, USA",
@@ -148454,6 +153718,71 @@
       "website_url": ""
     },
     {
+      "address": "8040 Orangewood Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=7583726351834153883&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "09:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "22:00",
+            "open": "09:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "09:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "22:00",
+            "open": "09:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "22:00",
+            "open": "09:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "22:00",
+            "open": "09:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "22:00",
+            "open": "09:00"
+          }
+        ]
+      },
+      "latitude": 33.7952663,
+      "longitude": -117.99212089999997,
+      "name": "Taquer\u00eda El Rancho | Mexican",
+      "phone": "(714) 893-8442",
+      "place_id": "ChIJO07V3uYo3YARmwPYyu_OPmk",
+      "primary_type": "mexican_restaurant",
+      "specials_pages": [],
+      "types": [
+        "mexican_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.taqueriaelrancho.com/"
+    },
+    {
       "address": "5966 Westminster Blvd., Westminster, CA 92683, USA",
       "business_status": "OPERATIONAL",
       "city": "Westminster",
@@ -149464,6 +154793,72 @@
       "website_url": "http://terracebymixmix.com/"
     },
     {
+      "address": "11440 Western Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=11572526611289802909&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "05:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "05:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "05:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "05:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "05:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "05:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "05:30"
+          }
+        ]
+      },
+      "latitude": 33.795833099999996,
+      "longitude": -118.00138489999999,
+      "name": "Terry's Cafe",
+      "phone": "(714) 897-5247",
+      "place_id": "ChIJ_598NNko3YARnQivm6PfmaA",
+      "primary_type": "mexican_restaurant",
+      "specials_pages": [],
+      "types": [
+        "mexican_restaurant",
+        "cafe",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://terrys-cafe.local-cafes.com/"
+    },
+    {
       "address": "Nevada Dr, Huntington Beach, CA 92647, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -149786,6 +155181,93 @@
         "establishment"
       ],
       "website_url": "http://eatthaiharbor.com/"
+    },
+    {
+      "address": "11951 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=11570987930358504388&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "15:00",
+            "open": "11:00"
+          },
+          {
+            "close": "21:30",
+            "open": "16:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "15:00",
+            "open": "11:00"
+          },
+          {
+            "close": "21:30",
+            "open": "16:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:30",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:30",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "15:00",
+            "open": "11:00"
+          },
+          {
+            "close": "21:30",
+            "open": "16:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "15:00",
+            "open": "11:00"
+          },
+          {
+            "close": "21:30",
+            "open": "16:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "15:00",
+            "open": "11:00"
+          },
+          {
+            "close": "21:30",
+            "open": "16:30"
+          }
+        ]
+      },
+      "latitude": 33.7890574,
+      "longitude": -117.9939967,
+      "name": "Thai Nakorn Restaurant",
+      "phone": "(714) 799-2031",
+      "place_id": "ChIJWxwEOOgo3YARxNtZiTdolKA",
+      "primary_type": "thai_restaurant",
+      "specials_pages": [],
+      "types": [
+        "thai_restaurant",
+        "asian_restaurant",
+        "seafood_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://thainakornonline.com/?utm_source=google"
     },
     {
       "address": "17431 Brookhurst St, Fountain Valley, CA 92708, USA",
@@ -152302,6 +157784,71 @@
         "establishment"
       ],
       "website_url": "http://thecornertacosandburgerfoodtruckca.com/"
+    },
+    {
+      "address": "12819 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=12762695006446734883&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:30",
+            "open": "11:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "22:00",
+            "open": "11:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:30",
+            "open": "11:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "22:30",
+            "open": "11:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "22:00",
+            "open": "11:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "22:00",
+            "open": "12:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "22:00",
+            "open": "11:30"
+          }
+        ]
+      },
+      "latitude": 33.775694099999996,
+      "longitude": -117.99436430000002,
+      "name": "The Crawfish Hut - Stanton",
+      "phone": "(424) 567-8418",
+      "place_id": "ChIJe-rKv3Yp3YARI87oG30zHrE",
+      "primary_type": "seafood_restaurant",
+      "specials_pages": [],
+      "types": [
+        "seafood_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.thecrawfishhut.com/"
     },
     {
       "address": "8900 Westminster Blvd., Westminster, CA 92683, USA",
@@ -156056,6 +161603,67 @@
         "establishment"
       ],
       "website_url": "https://vintagecafewestminster.com/"
+    },
+    {
+      "address": "8550 Chapman Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=1678553983980933364&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "02:00",
+            "open": "17:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "02:00",
+            "open": "17:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "00:00",
+            "open": "17:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "02:00",
+            "open": "17:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "02:00",
+            "open": "17:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "02:00",
+            "open": "17:00"
+          }
+        ]
+      },
+      "latitude": 33.78777470000001,
+      "longitude": -117.98348899999999,
+      "name": "The Vintage Cocktail Lounge",
+      "phone": "(714) 867-6686",
+      "place_id": "ChIJDdXWHsMo3YAR9BCAf_RrSxc",
+      "primary_type": "bar",
+      "specials_pages": [],
+      "types": [
+        "cocktail_bar",
+        "lounge_bar",
+        "night_club",
+        "karaoke",
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://thevintage8550.com/"
     },
     {
       "address": "843 W 19th St, Costa Mesa, CA 92627, USA",
@@ -160663,6 +166271,28 @@
       "website_url": "https://unionjackfac.com/"
     },
     {
+      "address": "12819 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "CLOSED_TEMPORARILY",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=8409149142727501144&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.775694099999996,
+      "longitude": -117.99436430000002,
+      "name": "Union Social",
+      "phone": "",
+      "place_id": "ChIJYTlPshsp3YARWKWNe5dMs3Q",
+      "primary_type": "lounge_bar",
+      "specials_pages": [],
+      "types": [
+        "lounge_bar",
+        "night_club",
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://www.unionsocialoc.com/"
+    },
+    {
       "address": "12549 Harbor Blvd, Garden Grove, CA 92840, USA",
       "business_status": "OPERATIONAL",
       "city": "Garden Grove",
@@ -160890,6 +166520,71 @@
         "establishment"
       ],
       "website_url": "http://www.vacancycoffee.com/"
+    },
+    {
+      "address": "6987 W Cerritos Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=2084587110849546592&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "00:00",
+            "open": "09:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "22:00",
+            "open": "09:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "00:00",
+            "open": "09:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "22:00",
+            "open": "09:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "22:00",
+            "open": "09:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "22:00",
+            "open": "09:00"
+          }
+        ]
+      },
+      "latitude": 33.810415899999995,
+      "longitude": -118.0111752,
+      "name": "Valintina Pizza",
+      "phone": "(714) 600-9633",
+      "place_id": "ChIJhwV4GLAp3YARYImLxe7w7Rw",
+      "primary_type": "pizza_restaurant",
+      "specials_pages": [],
+      "types": [
+        "pizza_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://ordervalintinapizza.com/"
     },
     {
       "address": "8926 Bolsa Ave, Westminster, CA 92683, USA",
@@ -163242,6 +168937,77 @@
       "website_url": "https://locations.wabagrill.com/ll/us/ca/santa-ana/3750-w-mcfadden-ave/"
     },
     {
+      "address": "7048 Katella Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=14283885062010560314&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ]
+      },
+      "latitude": 33.8021078,
+      "longitude": -118.00994070000002,
+      "name": "WaBa Grill",
+      "phone": "(714) 893-4777",
+      "place_id": "ChIJNVPGKykp3YAROt-l3ciNOsY",
+      "primary_type": "asian_fusion_restaurant",
+      "specials_pages": [],
+      "types": [
+        "asian_fusion_restaurant",
+        "fusion_restaurant",
+        "asian_restaurant",
+        "fast_food_restaurant",
+        "vegetarian_restaurant",
+        "meal_takeaway",
+        "korean_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://locations.wabagrill.com/ll/us/ca/stanton/7048-katella-ave/"
+    },
+    {
       "address": "9811 Chapman Ave, Garden Grove, CA 92841, USA",
       "business_status": "OPERATIONAL",
       "city": "Garden Grove",
@@ -164868,6 +170634,73 @@
         "establishment"
       ],
       "website_url": "https://locations.wendys.com/united-states/ca/garden-grove/10040-chapman-ave?utm_source=Yext&utm_medium=Google_My_Business&utm_campaign=Local_Search"
+    },
+    {
+      "address": "11430 Beach Blvd, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=1435650216689196074&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "01:00",
+            "open": "07:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "01:00",
+            "open": "07:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "01:00",
+            "open": "07:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "01:00",
+            "open": "07:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "01:00",
+            "open": "07:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "01:00",
+            "open": "07:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "01:00",
+            "open": "07:30"
+          }
+        ]
+      },
+      "latitude": 33.796224099999996,
+      "longitude": -117.9924575,
+      "name": "Wendy's",
+      "phone": "(657) 733-4263",
+      "place_id": "ChIJZ_yO23Mp3YARKtx4A0R07BM",
+      "primary_type": "fast_food_restaurant",
+      "specials_pages": [],
+      "types": [
+        "fast_food_restaurant",
+        "hamburger_restaurant",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://locations.wendys.com/united-states/ca/stanton/11430-beach-blvd?utm_source=Yext&utm_medium=Google_My_Business&utm_campaign=Local_Search"
     },
     {
       "address": "16082 Goldenwest St, Huntington Beach, CA 92647, USA",
@@ -171573,6 +177406,29 @@
         "establishment"
       ],
       "website_url": "http://anvietfood.com/"
+    },
+    {
+      "address": "8595 Katella Ave, Stanton, CA 90680, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Stanton",
+      "google_maps_url": "https://maps.google.com/?cid=11425222835135526806&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.803355499999995,
+      "longitude": -117.9826272,
+      "name": "\u0628\u0644\u0628\u0644 \u0633\u0639\u062f\u0648\u0646",
+      "phone": "",
+      "place_id": "ChIJ1deuGwAp3YARljfvl6KLjp4",
+      "primary_type": "bakery",
+      "specials_pages": [],
+      "types": [
+        "bakery",
+        "food_store",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
     },
     {
       "address": "1421 W MacArthur Blvd G, Santa Ana, CA 92704, USA",
