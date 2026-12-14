@@ -94,18 +94,18 @@
     "last_scanned_cities": [
       "Stanton"
     ],
-    "last_source_scan_at": "2026-12-13T05:42:55Z",
+    "last_source_scan_at": "2026-12-14T05:16:52Z",
     "map_cells": 556,
     "official_websites": 1967,
     "operational_count": 2672,
     "queued_cities": [],
     "restaurant_count": 2792,
     "source_sites_checked": 12,
-    "specials_pages_found": 445,
+    "specials_pages_found": 451,
     "successful_map_cells": 49
   },
   "discovery_version": 4,
-  "generated_at": "2026-12-13T05:42:55Z",
+  "generated_at": "2026-12-14T05:16:52Z",
   "refresh_after": "2026-12-17T21:35:10Z",
   "restaurants": [
     {
@@ -42363,7 +42363,22 @@
       "phone": "(714) 886-2141",
       "place_id": "ChIJdy_ELCsp3YARZmAGlc34ymU",
       "primary_type": "korean_restaurant",
-      "specials_pages": [],
+      "specials_checked_at": "2026-12-14T05:16:36Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "medium",
+          "discovered_via": "page_text",
+          "label": "Website specials",
+          "url": "https://dondamrestaurant.com/?utm_source=google&utm_medium=maps&utm_campaign=website"
+        },
+        {
+          "confidence": "medium",
+          "discovered_via": "site_link",
+          "label": "Specials",
+          "url": "https://dondamrestaurant.com/c/dondam-special/"
+        }
+      ],
       "types": [
         "korean_restaurant",
         "korean_barbecue_restaurant",
@@ -43249,7 +43264,16 @@
       "phone": "(714) 636-5907",
       "place_id": "ChIJ5waXC9Yp3YARYXBvYixWJNg",
       "primary_type": "mexican_restaurant",
-      "specials_pages": [],
+      "specials_checked_at": "2026-12-14T05:16:36Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "high",
+          "discovered_via": "known_path",
+          "label": "Dailyspecials",
+          "url": "https://dosamigosrb.com/dailyspecials"
+        }
+      ],
       "types": [
         "mexican_restaurant",
         "restaurant",
@@ -44166,7 +44190,34 @@
       "phone": "(657) 258-5080",
       "place_id": "ChIJtxrb173Z3IAR8ADdVpKDv50",
       "primary_type": "coffee_shop",
-      "specials_pages": [],
+      "specials_checked_at": "2026-12-14T05:16:36Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://www.dunkindonuts.com/menu/categories/6-meal-deal/"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://www.dunkindonuts.com/menu/categories/6-meal-deal/6-meal-deal/"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://www.dunkindonuts.com/menu/categories/8-meal-deal/"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://www.dunkindonuts.com/menu/categories/8-meal-deal/8-meal-deal/"
+        }
+      ],
       "types": [
         "coffee_shop",
         "donut_shop",
@@ -44753,6 +44804,8 @@
       "phone": "(714) 543-2626",
       "place_id": "ChIJsw0Bf8jZ3IARXOHtNoFm2r8",
       "primary_type": "turkish_restaurant",
+      "specials_checked_at": "2026-12-14T05:16:36Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "turkish_restaurant",
@@ -45004,7 +45057,58 @@
       "phone": "(657) 275-3736",
       "place_id": "ChIJk4OHwKTY3IARCtGj8hsopEA",
       "primary_type": "restaurant",
-      "specials_pages": [],
+      "specials_checked_at": "2026-12-14T05:16:36Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "high",
+          "discovered_via": "known_path",
+          "label": "Daily Specials",
+          "url": "https://easylunchboxes.com/daily-specials"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "known_path",
+          "label": "Dailyspecials",
+          "url": "https://easylunchboxes.com/dailyspecials"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "known_path",
+          "label": "Deals",
+          "url": "https://easylunchboxes.com/deals"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "known_path",
+          "label": "Happy Hour",
+          "url": "https://easylunchboxes.com/happy-hour"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "known_path",
+          "label": "Promotions",
+          "url": "https://easylunchboxes.com/promotions"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "known_path",
+          "label": "Specials",
+          "url": "https://easylunchboxes.com/specials"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "known_path",
+          "label": "Weekday Lunch",
+          "url": "https://easylunchboxes.com/weekday-lunch"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "known_path",
+          "label": "Weekday Specials",
+          "url": "https://easylunchboxes.com/weekday-specials"
+        }
+      ],
       "types": [
         "restaurant",
         "food",
@@ -46186,6 +46290,8 @@
       "phone": "(714) 467-2272",
       "place_id": "ChIJ54wUUyDZ3IARgHVV4CMEP5I",
       "primary_type": "mexican_restaurant",
+      "specials_checked_at": "2026-12-14T05:16:36Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "mexican_restaurant",
@@ -46373,7 +46479,16 @@
       "phone": "(714) 884-4510",
       "place_id": "ChIJj65Dw7HZ3IARpM3M4v7Susw",
       "primary_type": "mexican_restaurant",
-      "specials_pages": [],
+      "specials_checked_at": "2026-12-14T05:16:36Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "medium",
+          "discovered_via": "page_text",
+          "label": "Website specials",
+          "url": "https://iloveelcalamar.com/"
+        }
+      ],
       "types": [
         "mexican_restaurant",
         "seafood_restaurant",
@@ -46574,6 +46689,8 @@
       "phone": "(714) 480-0271",
       "place_id": "ChIJ4ab5jRrZ3IARA_5zVjMmpDI",
       "primary_type": "seafood_restaurant",
+      "specials_checked_at": "2026-12-14T05:16:36Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "seafood_restaurant",
@@ -46705,7 +46822,16 @@
       "phone": "(714) 834-1999",
       "place_id": "ChIJ-4JxU6LZ3IARyT5mGYa7U2I",
       "primary_type": "mexican_restaurant",
-      "specials_pages": [],
+      "specials_checked_at": "2026-12-14T05:16:36Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "medium",
+          "discovered_via": "site_link",
+          "label": "Specials",
+          "url": "https://elcentenariogrillandseafood.com/specials"
+        }
+      ],
       "types": [
         "mexican_restaurant",
         "restaurant",
@@ -46967,6 +47093,8 @@
       "phone": "(714) 971-1232",
       "place_id": "ChIJKXwr5RXY3IARVpRttZ1cFxM",
       "primary_type": "mexican_restaurant",
+      "specials_checked_at": "2026-12-14T05:16:36Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "mexican_restaurant",
@@ -47082,6 +47210,8 @@
       "phone": "(714) 206-2668",
       "place_id": "ChIJHxWXfuzY3IAR6TKkyFkRcSo",
       "primary_type": "mexican_restaurant",
+      "specials_checked_at": "2026-12-14T05:16:36Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "mexican_restaurant",
@@ -47210,6 +47340,8 @@
       "phone": "(949) 378-8482",
       "place_id": "ChIJAeIuOxHZ3IARySIpi72KgaA",
       "primary_type": "colombian_restaurant",
+      "specials_checked_at": "2026-12-14T05:16:36Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "colombian_restaurant",
