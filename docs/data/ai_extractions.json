@@ -1,6 +1,6 @@
 {
   "extraction_version": 6,
-  "generated_at": "2026-12-15T11:43:58Z",
+  "generated_at": "2026-12-16T07:15:33Z",
   "model": "gemini-3.5-flash-lite",
   "pages": [
     {
@@ -1385,7 +1385,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "2624f3c39f6f413613a2d027153905f56051702d2a47eb3f9c056fa2c45a832b",
+      "content_hash": "f7a4404fd5dc3de0c5c0217fc0daffa841319b6f06d45140e29c01a5bb58f8e7",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -1516,7 +1516,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "2624f3c39f6f413613a2d027153905f56051702d2a47eb3f9c056fa2c45a832b",
+      "content_hash": "f7a4404fd5dc3de0c5c0217fc0daffa841319b6f06d45140e29c01a5bb58f8e7",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -1778,39 +1778,18 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "cae15b4ee1c06caa2f8fd9c28d3278e8a1e57af6eba22a0a392ce8137d4197f4",
-      "deals": [
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [],
-          "applies_month_days": [],
-          "categories": [
-            "drink"
-          ],
-          "details": [
-            "$2 Off All Craft Margaritas"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "$2 Off All Craft Margaritas"
-          ],
-          "summary": "$2 Off All Craft Margaritas",
-          "time_window": null,
-          "valid_through": null
-        }
-      ],
-      "extracted_at": "2026-10-01T19:51:19Z",
-      "extraction_version": 5,
+      "content_hash": "641362eafe5eb23d4b5581bae22276c4d1cae7e8ae066f8c3bc554fc0a9d8eb5",
+      "deals": [],
+      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "4be65c5953bd7dc8e89e",
-      "model": "gemini-3.5-flash-lite",
       "page": {
         "confidence": "high",
         "discovered_via": "site_link",
         "label": "Happy Hour Menu",
         "url": "https://avilasnewportbeach.com/menus/"
       },
-      "rejected_candidates": [],
       "restaurant": {
         "address": "2800 Newport Blvd, Newport Beach, CA 92663, USA",
         "business_status": "OPERATIONAL",
@@ -1866,7 +1845,7 @@
         "phone": "(949) 675-6855",
         "place_id": "ChIJC6yCmAEg3YARy68eBGfbl-w",
         "primary_type": "mexican_restaurant",
-        "specials_checked_at": "2026-10-01T19:46:02Z",
+        "specials_checked_at": "2026-12-05T21:59:03Z",
         "specials_discovery_version": 4,
         "specials_pages": [
           {
@@ -1891,7 +1870,7 @@
         ],
         "website_url": "http://www.avilasnewportbeach.com/"
       },
-      "status": "ok"
+      "status": "extract_failed"
     },
     {
       "content_hash": "a93420cee8caf815932bf5c4496ca78c6d0052c3e3433cfd8ebf377743a05f1e",
@@ -8380,7 +8359,7 @@
       "status": "fetch_failed"
     },
     {
-      "content_hash": "eb0bd22f1114a0dcfb1d673d927b23fe89d55c4152bf4d72eeced272e42cbe5f",
+      "content_hash": "8e734476eee0d449b94164e3e4e68f7d239a7f387feef6530cd3e553313274df",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -8500,7 +8479,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "8aa94eb240b7b7acaeb7e2ee3559971461e653cd3192a80ae6e625b28c7e738a",
+      "content_hash": "e556cec9b127fb49add78e99137939dbe35ecb4c52361e7c8bf2b125bcc93979",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -8620,7 +8599,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "bf0ab3d893ae26bd9efa9a8a99a5e560e55e7b8a55745431e1a8f2dec1925708",
+      "content_hash": "52c46b00871c1bb5e79ea806e261d18eb2390b3bba680d085b8d50ae7a9d3065",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -8740,7 +8719,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "a88d5d1f30ca931a29f9df95a1e849b62afe1a09b40b66fc5f3f35ce86286115",
+      "content_hash": "dea7d2258c22cf225d53a757583fc2adbceff7a7802fff5a35f4ea7924ed82e7",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -8860,7 +8839,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "0c7da2f222fc957357908fd05515d46647f8b562c4bf71cda93a476ac1d27b1a",
+      "content_hash": "31dbd85243f65d0d5fa8227c1706ab38c6b848d851cfd93195fe4d27d222edef",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -8980,7 +8959,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "8ba2a0d1427e13057bc1ac5555f3f52a064c0fc4ff2f1cacbe6ce2b087ff8d58",
+      "content_hash": "161f9609f6c275a63b5f92162f56839bd996eab39a74eebfb239c75ec5d983d8",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -33083,245 +33062,18 @@
       "visual_status": "verified"
     },
     {
-      "content_hash": "ab6a2b14fc59e81a338423cbcb058ca83d8e493fe0156f109192892f3d9dbcce",
-      "deals": [
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "Includes one slice, salad, and drink",
-            "Price is $8.50",
-            "Sales tax included"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "#1) One Slice, Salad & Drink*",
-            "$8.50"
-          ],
-          "summary": "Lunch Special #1: One Slice, Salad & Drink for $8.50",
-          "time_window": null,
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "Includes 2 slices and drink",
-            "Price is $8.50",
-            "Sales tax included"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "#1A) 2 Slices & Drink*",
-            "$8.50"
-          ],
-          "summary": "Lunch Special #1A: 2 Slices & Drink for $8.50",
-          "time_window": null,
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "Includes sandwich, chips, and drink",
-            "Price is $9.50",
-            "Sales tax included"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "#2) Sandwich, Chips & Drink",
-            "$9.50"
-          ],
-          "summary": "Lunch Special #2: Sandwich, Chips & Drink for $9.50",
-          "time_window": null,
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "Includes mini pizza with 2 toppings and 2 drinks",
-            "Price is $12.00",
-            "Sales tax included"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "#3) Mini Pizza with 2 Toppings & 2 Drink",
-            "$12.00"
-          ],
-          "summary": "Lunch Special #3: Mini Pizza with 2 Toppings & 2 Drinks for $12.00",
-          "time_window": null,
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "Choice of Antipasto, Turkey, Chef or Vegetarian salad",
-            "Includes drink",
-            "Price is $8.75",
-            "Sales tax included"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "#4) Deluxe Salad & Drink",
-            "(Antipasto, Turkey, Chef or Vegetarian)",
-            "$8.75"
-          ],
-          "summary": "Lunch Special #4: Deluxe Salad & Drink for $8.75",
-          "time_window": null,
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "Choice of Chicken Caesar, Oriental Chicken or BBQ Chicken salad",
-            "Includes drink",
-            "Price is $9.75",
-            "Sales tax included"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "#4A) Deluxe Chicken Salad & Drink",
-            "$9.75"
-          ],
-          "summary": "Lunch Special #4A: Deluxe Chicken Salad & Drink for $9.75",
-          "time_window": null,
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "Includes dinner salad, garlic bread, and drink",
-            "Price is $7.00",
-            "Sales tax included"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "#5) Dinner Salad, Garlic Bread & Drink",
-            "$7.00"
-          ],
-          "summary": "Lunch Special #5: Dinner Salad, Garlic Bread & Drink for $7.00",
-          "time_window": null,
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "Choice of meat or marinara sauce",
-            "Includes spaghetti, garlic bread, and drink",
-            "Price is $9.50",
-            "Sales tax included"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "#6) Spaghetti, Garlic Bread & Drink",
-            "$9.50"
-          ],
-          "summary": "Lunch Special #6: Spaghetti, Garlic Bread & Drink for $9.50",
-          "time_window": null,
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "Includes 2 slices, salad, and drink",
-            "Price is $10.00",
-            "Sales tax included"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "#7) 2 Slices, Salad & Drink*",
-            "$10.00"
-          ],
-          "summary": "Lunch Special #7: 2 Slices, Salad & Drink for $10.00",
-          "time_window": null,
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "Includes 8 buffalo wings with ranch or bleu cheese and a drink",
-            "Price is $10.00",
-            "Sales tax included"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "#8) 8 Buffalo Wings & Drink",
-            "$10.00"
-          ],
-          "summary": "Lunch Special #8: 8 Buffalo Wings & Drink for $10.00",
-          "time_window": null,
-          "valid_through": null
-        }
-      ],
-      "extracted_at": "2026-10-22T18:52:37Z",
-      "extraction_version": 5,
+      "content_hash": "",
+      "deals": [],
+      "error": "RuntimeError: HTTP Error 404: Not Found",
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "a0d6e4b43b162d9593b7",
-      "model": "gemini-3.5-flash-lite",
       "page": {
         "confidence": "high",
         "discovered_via": "site_link",
         "label": "Lunch Specials",
         "url": "https://www.bestpizzafountainvalleyca.com/pizza-restaurant-menu"
       },
-      "rejected_candidates": [],
       "restaurant": {
         "address": "10130 Warner Ave H, Fountain Valley, CA 92708, USA",
         "business_status": "OPERATIONAL",
@@ -33377,7 +33129,7 @@
         "phone": "(714) 968-6128",
         "place_id": "ChIJyXtqsxMn3YARsJeV7G9nVQw",
         "primary_type": "pizza_restaurant",
-        "specials_checked_at": "2026-10-16T02:23:43Z",
+        "specials_checked_at": "2026-11-20T21:56:10Z",
         "specials_discovery_version": 4,
         "specials_pages": [
           {
@@ -33401,10 +33153,10 @@
         ],
         "types": [
           "pizza_restaurant",
-          "sports_bar",
-          "italian_restaurant",
-          "bar",
           "family_restaurant",
+          "italian_restaurant",
+          "sports_bar",
+          "bar",
           "european_restaurant",
           "restaurant",
           "point_of_interest",
@@ -33413,293 +33165,21 @@
         ],
         "website_url": "https://www.bestpizzafountainvalleyca.com/"
       },
-      "status": "ok"
+      "status": "fetch_failed"
     },
     {
-      "content_hash": "a01f69eb9ee6facc9de61abdeefe8bf0871cf2945427a4aa347901a8b8cba218",
-      "deals": [
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "Includes one slice, salad, and drink",
-            "Price: $11.00",
-            "Plus tax",
-            "Ask for details"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "#1) One Slice, Salad & Drink*",
-            "$11.00"
-          ],
-          "summary": "Lunch Special #1: One Slice, Salad & Drink for $11.00",
-          "time_window": null,
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "Includes 2 slices and drink",
-            "Price: $10.75",
-            "Plus tax",
-            "Ask for details"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "#1A) 2 Slices & Drink*",
-            "$10.75"
-          ],
-          "summary": "Lunch Special #1A: 2 Slices & Drink for $10.75",
-          "time_window": null,
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "Includes sandwich, chips, and drink",
-            "Price: $12.00",
-            "Plus tax"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "#2) Sandwich, Chips & Drink",
-            "$12.00"
-          ],
-          "summary": "Lunch Special #2: Sandwich, Chips & Drink for $12.00",
-          "time_window": null,
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "Includes mini pizza with 2 toppings and 2 drinks",
-            "Price: $14.00",
-            "Plus tax"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "#3) Mini Pizza with 2 Toppings & 2 Drink",
-            "$14.00"
-          ],
-          "summary": "Lunch Special #3: Mini Pizza with 2 Toppings & 2 Drinks for $14.00",
-          "time_window": null,
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "Choice of Antipasto, Turkey, Chef, or Vegetarian salad",
-            "Includes drink",
-            "Price: $10.75",
-            "Plus tax"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "#4) Deluxe Salad & Drink",
-            "(Antipasto, Turkey, Chef or Vegetarian)",
-            "$10.75"
-          ],
-          "summary": "Lunch Special #4: Deluxe Salad & Drink for $10.75",
-          "time_window": null,
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "Includes dinner salad, garlic bread, and drink",
-            "Price: $8.50",
-            "Plus tax"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "#5) Dinner Salad, Garlic Bread & Drink",
-            "$8.50"
-          ],
-          "summary": "Lunch Special #5: Dinner Salad, Garlic Bread & Drink for $8.50",
-          "time_window": null,
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "Choice of meat or marinara sauce",
-            "Includes garlic bread and drink",
-            "Price: $11.50",
-            "Plus tax"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "#6) Spaghetti, Garlic Bread & Drink",
-            "(Meat or Marinara Sauce)",
-            "$11.50"
-          ],
-          "summary": "Lunch Special #6: Spaghetti, Garlic Bread & Drink for $11.50",
-          "time_window": null,
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "Includes 2 slices, salad, and drink",
-            "Price: $12.00",
-            "Plus tax",
-            "Ask for details"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "#7) 2 Slices, Salad & Drink*",
-            "$12.00"
-          ],
-          "summary": "Lunch Special #7: 2 Slices, Salad & Drink for $12.00",
-          "time_window": null,
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "Choice of ranch or bleu cheese",
-            "Includes drink",
-            "Price: $13.00",
-            "Plus tax"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "#8) 8 Buffalo Wings & Drink",
-            "(Ranch or Bleu Cheese)",
-            "$13.00"
-          ],
-          "summary": "Lunch Special #8: 8 Buffalo Wings & Drink for $13.00",
-          "time_window": null,
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday"
-          ],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "$1.00 off all pints (16 oz), all big mugs (25 oz), all glasses of vino, and 1 lb wings",
-            "Dine in only",
-            "Not valid with any other offer"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "Happy Hour",
-            "Monday Thru Friday",
-            "3pm to 6pm",
-            "$1.00 off",
-            "All Pints (16 oz)"
-          ],
-          "summary": "Happy Hour: $1.00 off pints, big mugs, vino, and 1 lb wings",
-          "time_window": "3pm to 6pm",
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday"
-          ],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "$2.00 off all 1/2 pitchers (32 oz) and combo platters",
-            "Dine in only",
-            "Not valid with any other offer"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "Happy Hour",
-            "Monday Thru Friday",
-            "3pm to 6pm",
-            "$2.00 off",
-            "ALL 1/2 PITCHERS (32 oz)"
-          ],
-          "summary": "Happy Hour: $2.00 off 1/2 pitchers and combo platters",
-          "time_window": "3pm to 6pm",
-          "valid_through": null
-        }
-      ],
-      "extracted_at": "2026-10-22T18:52:51Z",
-      "extraction_version": 5,
+      "content_hash": "",
+      "deals": [],
+      "error": "RuntimeError: HTTP Error 404: Not Found",
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "1f50426f98033f11c9e1",
-      "model": "gemini-3.5-flash-lite",
       "page": {
         "confidence": "high",
         "discovered_via": "site_link",
         "label": "Happy Hour",
         "url": "https://www.bestpizzafountainvalleyca.com/pizza-restaurant-specials"
       },
-      "rejected_candidates": [],
       "restaurant": {
         "address": "10130 Warner Ave H, Fountain Valley, CA 92708, USA",
         "business_status": "OPERATIONAL",
@@ -33755,7 +33235,7 @@
         "phone": "(714) 968-6128",
         "place_id": "ChIJyXtqsxMn3YARsJeV7G9nVQw",
         "primary_type": "pizza_restaurant",
-        "specials_checked_at": "2026-10-16T02:23:43Z",
+        "specials_checked_at": "2026-11-20T21:56:10Z",
         "specials_discovery_version": 4,
         "specials_pages": [
           {
@@ -33779,10 +33259,10 @@
         ],
         "types": [
           "pizza_restaurant",
-          "sports_bar",
-          "italian_restaurant",
-          "bar",
           "family_restaurant",
+          "italian_restaurant",
+          "sports_bar",
+          "bar",
           "european_restaurant",
           "restaurant",
           "point_of_interest",
@@ -33791,7 +33271,7 @@
         ],
         "website_url": "https://www.bestpizzafountainvalleyca.com/"
       },
-      "status": "ok"
+      "status": "fetch_failed"
     },
     {
       "content_hash": "eaf4743fd888c8756ca0d31f9c89464f7da259d447de32b9b21cea70b2cd3424",
@@ -77830,6 +77310,278 @@
     },
     {
       "content_hash": "7782238b5a363e826969d79cff49fce362fb172b6142b6993c73d78bd3966b8e",
+      "deals": [],
+      "extraction_version": 5,
+      "key": "cda7ca75fb3300b90f11",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "site_link",
+        "label": "Specials",
+        "url": "http://www.wienerschnitzel.com/coupons/"
+      },
+      "restaurant": {
+        "address": "10192 W Garden Grove Blvd, Garden Grove, CA 92840, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=3808824406339491982&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7738115,
+        "longitude": -117.9547732,
+        "name": "Wienerschnitzel",
+        "phone": "(714) 537-3720",
+        "place_id": "ChIJjcCYpHYo3YARjhi0F56p2zQ",
+        "primary_type": "fast_food_restaurant",
+        "specials_checked_at": "2026-10-08T20:04:26Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "http://www.wienerschnitzel.com/coupons/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
+          }
+        ],
+        "types": [
+          "fast_food_restaurant",
+          "hot_dog_restaurant",
+          "american_restaurant",
+          "ice_cream_shop",
+          "dessert_shop",
+          "confectionery",
+          "food_store",
+          "store",
+          "restaurant",
+          "point_of_interest",
+          "food",
+          "establishment"
+        ],
+        "website_url": "http://www.wienerschnitzel.com/location/125-garden-grove-brookhurst-garden-grove-10192-garden-grove-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "7782238b5a363e826969d79cff49fce362fb172b6142b6993c73d78bd3966b8e",
+      "deals": [],
+      "extraction_version": 5,
+      "key": "22703a7d9ff81741c97d",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "site_link",
+        "label": "Specials",
+        "url": "http://www.wienerschnitzel.com/coupons/"
+      },
+      "restaurant": {
+        "address": "13852 Harbor Blvd, Garden Grove, CA 92843, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=8523630382093019077&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7618599,
+        "longitude": -117.9200647,
+        "name": "Wienerschnitzel",
+        "phone": "(714) 554-8640",
+        "place_id": "ChIJSRvI6AvY3IARxadhIawESnY",
+        "primary_type": "fast_food_restaurant",
+        "specials_checked_at": "2026-10-08T20:04:26Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "http://www.wienerschnitzel.com/coupons/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
+          }
+        ],
+        "types": [
+          "fast_food_restaurant",
+          "hot_dog_restaurant",
+          "american_restaurant",
+          "ice_cream_shop",
+          "dessert_shop",
+          "confectionery",
+          "food_store",
+          "store",
+          "restaurant",
+          "point_of_interest",
+          "food",
+          "establishment"
+        ],
+        "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "7782238b5a363e826969d79cff49fce362fb172b6142b6993c73d78bd3966b8e",
       "deals": [
         {
           "ai_confidence": 0.95,
@@ -78189,393 +77941,6 @@
     },
     {
       "content_hash": "7782238b5a363e826969d79cff49fce362fb172b6142b6993c73d78bd3966b8e",
-      "deals": [],
-      "extraction_version": 5,
-      "key": "22703a7d9ff81741c97d",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "site_link",
-        "label": "Specials",
-        "url": "http://www.wienerschnitzel.com/coupons/"
-      },
-      "restaurant": {
-        "address": "13852 Harbor Blvd, Garden Grove, CA 92843, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=8523630382093019077&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ]
-        },
-        "latitude": 33.7618599,
-        "longitude": -117.9200647,
-        "name": "Wienerschnitzel",
-        "phone": "(714) 554-8640",
-        "place_id": "ChIJSRvI6AvY3IARxadhIawESnY",
-        "primary_type": "fast_food_restaurant",
-        "specials_checked_at": "2026-10-08T20:04:26Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "http://www.wienerschnitzel.com/coupons/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
-          }
-        ],
-        "types": [
-          "fast_food_restaurant",
-          "hot_dog_restaurant",
-          "american_restaurant",
-          "ice_cream_shop",
-          "dessert_shop",
-          "confectionery",
-          "food_store",
-          "store",
-          "restaurant",
-          "point_of_interest",
-          "food",
-          "establishment"
-        ],
-        "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
-      },
-      "status": "pending"
-    },
-    {
-      "content_hash": "7782238b5a363e826969d79cff49fce362fb172b6142b6993c73d78bd3966b8e",
-      "deals": [],
-      "extraction_version": 5,
-      "key": "cda7ca75fb3300b90f11",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "site_link",
-        "label": "Specials",
-        "url": "http://www.wienerschnitzel.com/coupons/"
-      },
-      "restaurant": {
-        "address": "10192 W Garden Grove Blvd, Garden Grove, CA 92840, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=3808824406339491982&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ]
-        },
-        "latitude": 33.7738115,
-        "longitude": -117.9547732,
-        "name": "Wienerschnitzel",
-        "phone": "(714) 537-3720",
-        "place_id": "ChIJjcCYpHYo3YARjhi0F56p2zQ",
-        "primary_type": "fast_food_restaurant",
-        "specials_checked_at": "2026-10-08T20:04:26Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "http://www.wienerschnitzel.com/coupons/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
-          }
-        ],
-        "types": [
-          "fast_food_restaurant",
-          "hot_dog_restaurant",
-          "american_restaurant",
-          "ice_cream_shop",
-          "dessert_shop",
-          "confectionery",
-          "food_store",
-          "store",
-          "restaurant",
-          "point_of_interest",
-          "food",
-          "establishment"
-        ],
-        "website_url": "http://www.wienerschnitzel.com/location/125-garden-grove-brookhurst-garden-grove-10192-garden-grove-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
-      },
-      "status": "pending"
-    },
-    {
-      "content_hash": "7782238b5a363e826969d79cff49fce362fb172b6142b6993c73d78bd3966b8e",
-      "deals": [],
-      "extracted_at": "2026-09-10T04:22:32Z",
-      "key": "a3ff1d2a0f58f65098fd",
-      "model": "gemini-3.5-flash-lite",
-      "page": {
-        "confidence": "high",
-        "label": "Specials",
-        "url": "http://www.wienerschnitzel.com/coupons/"
-      },
-      "rejected_candidates": [
-        "$3 Pretzel Bun Chili Dog Coupon",
-        "$5 Corn Dog, Small Fries & Small Soda",
-        "$6 Two Chili Dogs & Chili Cheese Fries",
-        "$6 Two Sundaes Coupon",
-        "$5 Two Chili Dogs & Medium Fries",
-        "$6 Regular Size Two Classic Chili Cheese Fries",
-        "$6 Corn Dog, Chili Dog & Chili Cheese Fries",
-        "$7 Chili Cheese Dog, Chili Cheese Fries & Small Soda",
-        "$8 Deluxe Cheeseburger, Small Fries & Small Soda",
-        "$2 Off Any Chili Cheese Fries",
-        "$16 Four Chili Dogs & Two Chili Cheese Fries",
-        "$20 Ten Chili Cheese Dogs"
-      ],
-      "restaurant": {
-        "address": "19101 Brookhurst St, Huntington Beach, CA 92646, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Huntington Beach",
-        "google_maps_url": "https://maps.google.com/?cid=11958001623765042767&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ]
-        },
-        "latitude": 33.6851471,
-        "longitude": -117.9546044,
-        "name": "Wienerschnitzel",
-        "phone": "(714) 962-9431",
-        "place_id": "ChIJ8Sx_hMwg3YART0YP4B5b86U",
-        "primary_type": "fast_food_restaurant",
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "label": "Specials",
-            "url": "http://www.wienerschnitzel.com/coupons/"
-          },
-          {
-            "confidence": "high",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
-          },
-          {
-            "confidence": "high",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
-          }
-        ],
-        "types": [
-          "fast_food_restaurant",
-          "ice_cream_shop",
-          "dessert_shop",
-          "hot_dog_restaurant",
-          "american_restaurant",
-          "confectionery",
-          "food_store",
-          "store",
-          "restaurant",
-          "food",
-          "point_of_interest",
-          "establishment"
-        ],
-        "website_url": "http://www.wienerschnitzel.com/location/283-brookhurst-garfield-huntington-beach-19101-brookhurst-huntington-beach-ca-92646/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
-      },
-      "status": "no_deals"
-    },
-    {
-      "content_hash": "7782238b5a363e826969d79cff49fce362fb172b6142b6993c73d78bd3966b8e",
       "deals": [
         {
           "ai_confidence": 0.95,
@@ -78907,6 +78272,121 @@
         "website_url": "http://www.wienerschnitzel.com/location/239-beach-blvd-talbert-huntington-beach-18012-beach-blvd-huntington-beach-ca-92646/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
       },
       "status": "ok"
+    },
+    {
+      "content_hash": "7782238b5a363e826969d79cff49fce362fb172b6142b6993c73d78bd3966b8e",
+      "deals": [],
+      "extracted_at": "2026-09-10T04:22:32Z",
+      "key": "a3ff1d2a0f58f65098fd",
+      "model": "gemini-3.5-flash-lite",
+      "page": {
+        "confidence": "high",
+        "label": "Specials",
+        "url": "http://www.wienerschnitzel.com/coupons/"
+      },
+      "rejected_candidates": [
+        "$3 Pretzel Bun Chili Dog Coupon",
+        "$5 Corn Dog, Small Fries & Small Soda",
+        "$6 Two Chili Dogs & Chili Cheese Fries",
+        "$6 Two Sundaes Coupon",
+        "$5 Two Chili Dogs & Medium Fries",
+        "$6 Regular Size Two Classic Chili Cheese Fries",
+        "$6 Corn Dog, Chili Dog & Chili Cheese Fries",
+        "$7 Chili Cheese Dog, Chili Cheese Fries & Small Soda",
+        "$8 Deluxe Cheeseburger, Small Fries & Small Soda",
+        "$2 Off Any Chili Cheese Fries",
+        "$16 Four Chili Dogs & Two Chili Cheese Fries",
+        "$20 Ten Chili Cheese Dogs"
+      ],
+      "restaurant": {
+        "address": "19101 Brookhurst St, Huntington Beach, CA 92646, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Huntington Beach",
+        "google_maps_url": "https://maps.google.com/?cid=11958001623765042767&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.6851471,
+        "longitude": -117.9546044,
+        "name": "Wienerschnitzel",
+        "phone": "(714) 962-9431",
+        "place_id": "ChIJ8Sx_hMwg3YART0YP4B5b86U",
+        "primary_type": "fast_food_restaurant",
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "label": "Specials",
+            "url": "http://www.wienerschnitzel.com/coupons/"
+          },
+          {
+            "confidence": "high",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
+          },
+          {
+            "confidence": "high",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
+          }
+        ],
+        "types": [
+          "fast_food_restaurant",
+          "ice_cream_shop",
+          "dessert_shop",
+          "hot_dog_restaurant",
+          "american_restaurant",
+          "confectionery",
+          "food_store",
+          "store",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "http://www.wienerschnitzel.com/location/283-brookhurst-garfield-huntington-beach-19101-brookhurst-huntington-beach-ca-92646/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
+      },
+      "status": "no_deals"
     },
     {
       "content_hash": "7782238b5a363e826969d79cff49fce362fb172b6142b6993c73d78bd3966b8e",
@@ -80609,142 +80089,6 @@
       "content_hash": "cee065429487d19b0abcec053c23c8449451a81351a55a69463b50cf73a42609",
       "deals": [],
       "extraction_version": 5,
-      "key": "a98339af736a42d14cd1",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "site_link",
-        "label": "Specials",
-        "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
-      },
-      "restaurant": {
-        "address": "10192 W Garden Grove Blvd, Garden Grove, CA 92840, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=3808824406339491982&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ]
-        },
-        "latitude": 33.7738115,
-        "longitude": -117.9547732,
-        "name": "Wienerschnitzel",
-        "phone": "(714) 537-3720",
-        "place_id": "ChIJjcCYpHYo3YARjhi0F56p2zQ",
-        "primary_type": "fast_food_restaurant",
-        "specials_checked_at": "2026-10-08T20:04:26Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "http://www.wienerschnitzel.com/coupons/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
-          }
-        ],
-        "types": [
-          "fast_food_restaurant",
-          "hot_dog_restaurant",
-          "american_restaurant",
-          "ice_cream_shop",
-          "dessert_shop",
-          "confectionery",
-          "food_store",
-          "store",
-          "restaurant",
-          "point_of_interest",
-          "food",
-          "establishment"
-        ],
-        "website_url": "http://www.wienerschnitzel.com/location/125-garden-grove-brookhurst-garden-grove-10192-garden-grove-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
-      },
-      "status": "pending"
-    },
-    {
-      "content_hash": "cee065429487d19b0abcec053c23c8449451a81351a55a69463b50cf73a42609",
-      "deals": [],
-      "extraction_version": 5,
       "key": "843a6697ebc0d807fb73",
       "page": {
         "confidence": "high",
@@ -80874,6 +80218,142 @@
           "establishment"
         ],
         "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "cee065429487d19b0abcec053c23c8449451a81351a55a69463b50cf73a42609",
+      "deals": [],
+      "extraction_version": 5,
+      "key": "a98339af736a42d14cd1",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "site_link",
+        "label": "Specials",
+        "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
+      },
+      "restaurant": {
+        "address": "10192 W Garden Grove Blvd, Garden Grove, CA 92840, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=3808824406339491982&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7738115,
+        "longitude": -117.9547732,
+        "name": "Wienerschnitzel",
+        "phone": "(714) 537-3720",
+        "place_id": "ChIJjcCYpHYo3YARjhi0F56p2zQ",
+        "primary_type": "fast_food_restaurant",
+        "specials_checked_at": "2026-10-08T20:04:26Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "http://www.wienerschnitzel.com/coupons/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
+          }
+        ],
+        "types": [
+          "fast_food_restaurant",
+          "hot_dog_restaurant",
+          "american_restaurant",
+          "ice_cream_shop",
+          "dessert_shop",
+          "confectionery",
+          "food_store",
+          "store",
+          "restaurant",
+          "point_of_interest",
+          "food",
+          "establishment"
+        ],
+        "website_url": "http://www.wienerschnitzel.com/location/125-garden-grove-brookhurst-garden-grove-10192-garden-grove-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
       },
       "status": "pending"
     },
@@ -82736,142 +82216,6 @@
       "content_hash": "2478e3bd0e0bd3c49fd4e5b7659c9ad42ae89156dd890b2005b01c7e6c7b17f5",
       "deals": [],
       "extraction_version": 5,
-      "key": "86c0d2154aaaa099b294",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "site_link",
-        "label": "Specials",
-        "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
-      },
-      "restaurant": {
-        "address": "13852 Harbor Blvd, Garden Grove, CA 92843, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=8523630382093019077&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ]
-        },
-        "latitude": 33.7618599,
-        "longitude": -117.9200647,
-        "name": "Wienerschnitzel",
-        "phone": "(714) 554-8640",
-        "place_id": "ChIJSRvI6AvY3IARxadhIawESnY",
-        "primary_type": "fast_food_restaurant",
-        "specials_checked_at": "2026-10-08T20:04:26Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "http://www.wienerschnitzel.com/coupons/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
-          }
-        ],
-        "types": [
-          "fast_food_restaurant",
-          "hot_dog_restaurant",
-          "american_restaurant",
-          "ice_cream_shop",
-          "dessert_shop",
-          "confectionery",
-          "food_store",
-          "store",
-          "restaurant",
-          "point_of_interest",
-          "food",
-          "establishment"
-        ],
-        "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
-      },
-      "status": "pending"
-    },
-    {
-      "content_hash": "2478e3bd0e0bd3c49fd4e5b7659c9ad42ae89156dd890b2005b01c7e6c7b17f5",
-      "deals": [],
-      "extraction_version": 5,
       "key": "a6112f02eea5ee7611f1",
       "page": {
         "confidence": "high",
@@ -83001,6 +82345,142 @@
           "establishment"
         ],
         "website_url": "http://www.wienerschnitzel.com/location/125-garden-grove-brookhurst-garden-grove-10192-garden-grove-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "2478e3bd0e0bd3c49fd4e5b7659c9ad42ae89156dd890b2005b01c7e6c7b17f5",
+      "deals": [],
+      "extraction_version": 5,
+      "key": "86c0d2154aaaa099b294",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "site_link",
+        "label": "Specials",
+        "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
+      },
+      "restaurant": {
+        "address": "13852 Harbor Blvd, Garden Grove, CA 92843, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=8523630382093019077&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7618599,
+        "longitude": -117.9200647,
+        "name": "Wienerschnitzel",
+        "phone": "(714) 554-8640",
+        "place_id": "ChIJSRvI6AvY3IARxadhIawESnY",
+        "primary_type": "fast_food_restaurant",
+        "specials_checked_at": "2026-10-08T20:04:26Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "http://www.wienerschnitzel.com/coupons/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
+          }
+        ],
+        "types": [
+          "fast_food_restaurant",
+          "hot_dog_restaurant",
+          "american_restaurant",
+          "ice_cream_shop",
+          "dessert_shop",
+          "confectionery",
+          "food_store",
+          "store",
+          "restaurant",
+          "point_of_interest",
+          "food",
+          "establishment"
+        ],
+        "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
       },
       "status": "pending"
     },
@@ -83416,142 +82896,6 @@
       "content_hash": "88d6800498bc31dcd059ab209aef40f55637fc97525086c64c5174cfc644701c",
       "deals": [],
       "extraction_version": 5,
-      "key": "b717355267785cee8c3c",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "site_link",
-        "label": "Specials",
-        "url": "https://www.wienerschnitzel.com/coupon/8-two-chili-dogs-two-corn-dogs-and-chili-cheese-fries-540/"
-      },
-      "restaurant": {
-        "address": "10192 W Garden Grove Blvd, Garden Grove, CA 92840, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=3808824406339491982&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ]
-        },
-        "latitude": 33.7738115,
-        "longitude": -117.9547732,
-        "name": "Wienerschnitzel",
-        "phone": "(714) 537-3720",
-        "place_id": "ChIJjcCYpHYo3YARjhi0F56p2zQ",
-        "primary_type": "fast_food_restaurant",
-        "specials_checked_at": "2026-11-12T21:33:48Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "http://www.wienerschnitzel.com/coupons/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/8-two-chili-dogs-two-corn-dogs-and-chili-cheese-fries-540/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
-          }
-        ],
-        "types": [
-          "fast_food_restaurant",
-          "hot_dog_restaurant",
-          "american_restaurant",
-          "ice_cream_shop",
-          "dessert_shop",
-          "confectionery",
-          "restaurant",
-          "point_of_interest",
-          "food_store",
-          "store",
-          "food",
-          "establishment"
-        ],
-        "website_url": "http://www.wienerschnitzel.com/location/125-garden-grove-brookhurst-garden-grove-10192-garden-grove-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
-      },
-      "status": "pending"
-    },
-    {
-      "content_hash": "88d6800498bc31dcd059ab209aef40f55637fc97525086c64c5174cfc644701c",
-      "deals": [],
-      "extraction_version": 5,
       "key": "9fecf5de7f6dbe4b1a3f",
       "page": {
         "confidence": "high",
@@ -83681,6 +83025,142 @@
           "establishment"
         ],
         "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "88d6800498bc31dcd059ab209aef40f55637fc97525086c64c5174cfc644701c",
+      "deals": [],
+      "extraction_version": 5,
+      "key": "b717355267785cee8c3c",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "site_link",
+        "label": "Specials",
+        "url": "https://www.wienerschnitzel.com/coupon/8-two-chili-dogs-two-corn-dogs-and-chili-cheese-fries-540/"
+      },
+      "restaurant": {
+        "address": "10192 W Garden Grove Blvd, Garden Grove, CA 92840, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=3808824406339491982&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7738115,
+        "longitude": -117.9547732,
+        "name": "Wienerschnitzel",
+        "phone": "(714) 537-3720",
+        "place_id": "ChIJjcCYpHYo3YARjhi0F56p2zQ",
+        "primary_type": "fast_food_restaurant",
+        "specials_checked_at": "2026-11-12T21:33:48Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "http://www.wienerschnitzel.com/coupons/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/8-two-chili-dogs-two-corn-dogs-and-chili-cheese-fries-540/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
+          }
+        ],
+        "types": [
+          "fast_food_restaurant",
+          "hot_dog_restaurant",
+          "american_restaurant",
+          "ice_cream_shop",
+          "dessert_shop",
+          "confectionery",
+          "restaurant",
+          "point_of_interest",
+          "food_store",
+          "store",
+          "food",
+          "establishment"
+        ],
+        "website_url": "http://www.wienerschnitzel.com/location/125-garden-grove-brookhurst-garden-grove-10192-garden-grove-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
       },
       "status": "pending"
     },
@@ -90125,6 +89605,96 @@
     {
       "content_hash": "38efd17d7907f06471dd368225871847343d4c9ef4444d655e2d36e6dbc7e8cc",
       "deals": [],
+      "extraction_version": 5,
+      "key": "bc4ef67bc2cd287b1428",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "page_text",
+        "label": "Website specials",
+        "url": "http://bearflagfishco.com/"
+      },
+      "restaurant": {
+        "address": "7972 E Pacific Coast Hwy, Newport Beach, CA 92657, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Newport Beach",
+        "google_maps_url": "https://maps.google.com/?cid=15163305597411888638&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "21:00",
+              "open": "11:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "21:00",
+              "open": "11:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "21:00",
+              "open": "11:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "21:00",
+              "open": "11:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "21:00",
+              "open": "11:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "21:00",
+              "open": "11:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "21:00",
+              "open": "11:00"
+            }
+          ]
+        },
+        "latitude": 33.5698252,
+        "longitude": -117.8324166,
+        "name": "Bear Flag Fish Co.",
+        "phone": "(949) 715-8899",
+        "place_id": "ChIJDUgLI0vh3IAR_o1tKhribtI",
+        "primary_type": "seafood_restaurant",
+        "specials_checked_at": "2026-10-01T19:46:02Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "http://bearflagfishco.com/"
+          }
+        ],
+        "types": [
+          "seafood_restaurant",
+          "market",
+          "wholesaler",
+          "restaurant",
+          "food",
+          "service",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "http://bearflagfishco.com/"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "38efd17d7907f06471dd368225871847343d4c9ef4444d655e2d36e6dbc7e8cc",
+      "deals": [],
       "extracted_at": "2026-09-30T19:41:41Z",
       "extraction_version": 5,
       "fetch_mode": "static",
@@ -90213,96 +89783,6 @@
         "website_url": "http://bearflagfishco.com/"
       },
       "status": "no_deals"
-    },
-    {
-      "content_hash": "38efd17d7907f06471dd368225871847343d4c9ef4444d655e2d36e6dbc7e8cc",
-      "deals": [],
-      "extraction_version": 5,
-      "key": "bc4ef67bc2cd287b1428",
-      "page": {
-        "confidence": "medium",
-        "discovered_via": "page_text",
-        "label": "Website specials",
-        "url": "http://bearflagfishco.com/"
-      },
-      "restaurant": {
-        "address": "7972 E Pacific Coast Hwy, Newport Beach, CA 92657, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Newport Beach",
-        "google_maps_url": "https://maps.google.com/?cid=15163305597411888638&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ]
-        },
-        "latitude": 33.5698252,
-        "longitude": -117.8324166,
-        "name": "Bear Flag Fish Co.",
-        "phone": "(949) 715-8899",
-        "place_id": "ChIJDUgLI0vh3IAR_o1tKhribtI",
-        "primary_type": "seafood_restaurant",
-        "specials_checked_at": "2026-10-01T19:46:02Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "medium",
-            "discovered_via": "page_text",
-            "label": "Website specials",
-            "url": "http://bearflagfishco.com/"
-          }
-        ],
-        "types": [
-          "seafood_restaurant",
-          "market",
-          "wholesaler",
-          "restaurant",
-          "food",
-          "service",
-          "point_of_interest",
-          "establishment"
-        ],
-        "website_url": "http://bearflagfishco.com/"
-      },
-      "status": "pending"
     },
     {
       "content_hash": "c928dd0d13f872bbf30a0a2c45ff199c82067a401200fb2e4c354d4c16929399",
@@ -99238,6 +98718,173 @@
       "status": "ok"
     },
     {
+      "content_hash": "c619c0d33c8667ef38eb2376c7d35d07477646fea7e2f3d4ba23ee4681eeae76",
+      "deals": [],
+      "extraction_version": 6,
+      "key": "cb4c659077504f7144d4",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "page_text",
+        "label": "Website specials",
+        "url": "https://location.epicwings.com/us/ca/santa-ana/santa-ana"
+      },
+      "restaurant": {
+        "address": "1313 W 17th St Unit E, Santa Ana, CA 92706, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Santa Ana",
+        "google_maps_url": "https://maps.google.com/?cid=5645051753290259391&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "22:00",
+              "open": "10:30"
+            }
+          ],
+          "monday": [
+            {
+              "close": "21:00",
+              "open": "10:30"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "22:00",
+              "open": "10:30"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "21:00",
+              "open": "10:30"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "21:00",
+              "open": "10:30"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "21:00",
+              "open": "10:30"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "21:00",
+              "open": "10:30"
+            }
+          ]
+        },
+        "latitude": 33.760349,
+        "longitude": -117.8862381,
+        "name": "Epic Wings",
+        "phone": "",
+        "place_id": "ChIJUUOv34DZ3IARv9uPLalAV04",
+        "primary_type": "restaurant",
+        "specials_checked_at": "2026-12-16T07:07:52Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "https://location.epicwings.com/us/ca/santa-ana/santa-ana"
+          }
+        ],
+        "types": [
+          "restaurant",
+          "chicken_wings_restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "https://location.epicwings.com/us/ca/santa-ana/santa-ana"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "de71f8c711d6570f2b02f6dfd1e73ef0ccaa0b85e4605724f0465bbc48e7a581",
+      "deals": [],
+      "extraction_version": 6,
+      "key": "7cf55587585a40ef8fb1",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "page_text",
+        "label": "Website specials",
+        "url": "https://everytable.com/"
+      },
+      "restaurant": {
+        "address": "1702 N Bristol St, Santa Ana, CA 92706, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Santa Ana",
+        "google_maps_url": "https://maps.google.com/?cid=4187101903777686009&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "19:00",
+              "open": "08:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "19:00",
+              "open": "08:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "19:00",
+              "open": "08:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "19:00",
+              "open": "08:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "19:00",
+              "open": "08:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "19:00",
+              "open": "08:00"
+            }
+          ]
+        },
+        "latitude": 33.7606463,
+        "longitude": -117.8854438,
+        "name": "Everytable",
+        "phone": "(323) 366-7801",
+        "place_id": "ChIJAXOwSfjZ3IAR-eEHTf-SGzo",
+        "primary_type": "restaurant",
+        "specials_checked_at": "2026-12-16T07:07:52Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "https://everytable.com/"
+          }
+        ],
+        "types": [
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "https://everytable.com/"
+      },
+      "status": "pending"
+    },
+    {
       "content_hash": "94ff31098edd9d692f79b42b6066db501d8bf9efbe7609e2806a5af692a43e3d",
       "deals": [],
       "extraction_version": 5,
@@ -106283,8 +105930,8 @@
     {
       "content_hash": "",
       "deals": [],
-      "error": "RuntimeError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
-      "extraction_version": 5,
+      "error": "RuntimeError: HTTP Error 404: Not Found",
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "afe02a94e075f6831818",
       "page": {
@@ -106348,7 +105995,7 @@
         "phone": "(714) 968-6128",
         "place_id": "ChIJyXtqsxMn3YARsJeV7G9nVQw",
         "primary_type": "pizza_restaurant",
-        "specials_checked_at": "2026-10-16T02:23:43Z",
+        "specials_checked_at": "2026-11-20T21:56:10Z",
         "specials_discovery_version": 4,
         "specials_pages": [
           {
@@ -106372,10 +106019,10 @@
         ],
         "types": [
           "pizza_restaurant",
-          "sports_bar",
-          "italian_restaurant",
-          "bar",
           "family_restaurant",
+          "italian_restaurant",
+          "sports_bar",
+          "bar",
           "european_restaurant",
           "restaurant",
           "point_of_interest",
@@ -113400,97 +113047,6 @@
       "error": "No promotion text found",
       "extraction_version": 6,
       "fetch_mode": "static",
-      "key": "fa127fac1bbe427c6279",
-      "page": {
-        "confidence": "medium",
-        "discovered_via": "page_text",
-        "label": "Website specials",
-        "url": "http://originaltommys.com/"
-      },
-      "restaurant": {
-        "address": "9024 Recreation Cir, Fountain Valley, CA 92708, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Fountain Valley",
-        "google_maps_url": "https://maps.google.com/?cid=14975526925663692327&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "01:00",
-              "open": "09:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "00:00",
-              "open": "09:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "01:00",
-              "open": "09:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "00:00",
-              "open": "09:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "00:00",
-              "open": "09:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "00:00",
-              "open": "09:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "00:00",
-              "open": "09:00"
-            }
-          ]
-        },
-        "latitude": 33.7164983,
-        "longitude": -117.97118859999999,
-        "name": "Original Tommy's",
-        "phone": "(714) 842-6141",
-        "place_id": "ChIJ46nghgIn3YARJ2Z7KGXC088",
-        "primary_type": "hamburger_restaurant",
-        "specials_checked_at": "2026-11-20T21:56:10Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "medium",
-            "discovered_via": "page_text",
-            "label": "Website specials",
-            "url": "http://originaltommys.com/"
-          }
-        ],
-        "types": [
-          "hamburger_restaurant",
-          "fast_food_restaurant",
-          "american_restaurant",
-          "restaurant",
-          "food",
-          "point_of_interest",
-          "establishment"
-        ],
-        "website_url": "http://originaltommys.com/"
-      },
-      "status": "fetch_failed"
-    },
-    {
-      "content_hash": "",
-      "deals": [],
-      "error": "No promotion text found",
-      "extraction_version": 6,
-      "fetch_mode": "static",
       "key": "a222cd104ee37f23c30a",
       "page": {
         "confidence": "medium",
@@ -113554,6 +113110,97 @@
         "place_id": "ChIJ3xCIeKgo3YARuyKG9sl_rwA",
         "primary_type": "hamburger_restaurant",
         "specials_checked_at": "2026-11-26T23:14:40Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "http://originaltommys.com/"
+          }
+        ],
+        "types": [
+          "hamburger_restaurant",
+          "fast_food_restaurant",
+          "american_restaurant",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "http://originaltommys.com/"
+      },
+      "status": "fetch_failed"
+    },
+    {
+      "content_hash": "",
+      "deals": [],
+      "error": "No promotion text found",
+      "extraction_version": 6,
+      "fetch_mode": "static",
+      "key": "fa127fac1bbe427c6279",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "page_text",
+        "label": "Website specials",
+        "url": "http://originaltommys.com/"
+      },
+      "restaurant": {
+        "address": "9024 Recreation Cir, Fountain Valley, CA 92708, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Fountain Valley",
+        "google_maps_url": "https://maps.google.com/?cid=14975526925663692327&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "01:00",
+              "open": "09:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "00:00",
+              "open": "09:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "01:00",
+              "open": "09:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "00:00",
+              "open": "09:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "00:00",
+              "open": "09:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "00:00",
+              "open": "09:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "00:00",
+              "open": "09:00"
+            }
+          ]
+        },
+        "latitude": 33.7164983,
+        "longitude": -117.97118859999999,
+        "name": "Original Tommy's",
+        "phone": "(714) 842-6141",
+        "place_id": "ChIJ46nghgIn3YARJ2Z7KGXC088",
+        "primary_type": "hamburger_restaurant",
+        "specials_checked_at": "2026-11-20T21:56:10Z",
         "specials_discovery_version": 4,
         "specials_pages": [
           {
@@ -130997,88 +130644,6 @@
     {
       "city": "Newport Beach",
       "location": {
-        "address": "2800 Newport Blvd, Newport Beach, CA 92663, USA",
-        "business_status": "OPERATIONAL",
-        "google_maps_url": "https://maps.google.com/?cid=17048336149931536331&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "22:00",
-              "open": "10:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "21:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ]
-        },
-        "latitude": 33.613059199999995,
-        "longitude": -117.92887669999999,
-        "phone": "(949) 675-6855",
-        "place_id": "ChIJC6yCmAEg3YARy68eBGfbl-w"
-      },
-      "name": "Avila's El Ranchito",
-      "notes": "AI-extracted from an official restaurant page; source evidence checked",
-      "options": {
-        "ai_extracted": true,
-        "static_deals": [
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [],
-            "applies_month_days": [],
-            "categories": [
-              "drink"
-            ],
-            "details": [
-              "$2 Off All Craft Margaritas"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "$2 Off All Craft Margaritas"
-            ],
-            "summary": "$2 Off All Craft Margaritas",
-            "time_window": null,
-            "valid_through": null
-          }
-        ]
-      },
-      "url": "https://avilasnewportbeach.com/menus/"
-    },
-    {
-      "city": "Newport Beach",
-      "location": {
         "address": "1221 West Coast Hwy, Newport Beach, CA 92663, USA",
         "business_status": "OPERATIONAL",
         "google_maps_url": "https://maps.google.com/?cid=12943030230391374001&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
@@ -135549,627 +135114,6 @@
         ]
       },
       "url": "https://komeyasushiandgrill.square.site/product/lunch-special/222"
-    },
-    {
-      "city": "Fountain Valley",
-      "location": {
-        "address": "10130 Warner Ave H, Fountain Valley, CA 92708, USA",
-        "business_status": "OPERATIONAL",
-        "google_maps_url": "https://maps.google.com/?cid=888730231883798448&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "23:00",
-              "open": "11:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "21:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ]
-        },
-        "latitude": 33.7156149,
-        "longitude": -117.95222170000001,
-        "phone": "(714) 968-6128",
-        "place_id": "ChIJyXtqsxMn3YARsJeV7G9nVQw"
-      },
-      "name": "Lamppost Pizza",
-      "notes": "AI-extracted from an official restaurant page; source evidence checked",
-      "options": {
-        "ai_extracted": true,
-        "static_deals": [
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "Includes one slice, salad, and drink",
-              "Price is $8.50",
-              "Sales tax included"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "#1) One Slice, Salad & Drink*",
-              "$8.50"
-            ],
-            "summary": "Lunch Special #1: One Slice, Salad & Drink for $8.50",
-            "time_window": null,
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "Includes 2 slices and drink",
-              "Price is $8.50",
-              "Sales tax included"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "#1A) 2 Slices & Drink*",
-              "$8.50"
-            ],
-            "summary": "Lunch Special #1A: 2 Slices & Drink for $8.50",
-            "time_window": null,
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "Includes sandwich, chips, and drink",
-              "Price is $9.50",
-              "Sales tax included"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "#2) Sandwich, Chips & Drink",
-              "$9.50"
-            ],
-            "summary": "Lunch Special #2: Sandwich, Chips & Drink for $9.50",
-            "time_window": null,
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "Includes mini pizza with 2 toppings and 2 drinks",
-              "Price is $12.00",
-              "Sales tax included"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "#3) Mini Pizza with 2 Toppings & 2 Drink",
-              "$12.00"
-            ],
-            "summary": "Lunch Special #3: Mini Pizza with 2 Toppings & 2 Drinks for $12.00",
-            "time_window": null,
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "Choice of Antipasto, Turkey, Chef or Vegetarian salad",
-              "Includes drink",
-              "Price is $8.75",
-              "Sales tax included"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "#4) Deluxe Salad & Drink",
-              "(Antipasto, Turkey, Chef or Vegetarian)",
-              "$8.75"
-            ],
-            "summary": "Lunch Special #4: Deluxe Salad & Drink for $8.75",
-            "time_window": null,
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "Choice of Chicken Caesar, Oriental Chicken or BBQ Chicken salad",
-              "Includes drink",
-              "Price is $9.75",
-              "Sales tax included"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "#4A) Deluxe Chicken Salad & Drink",
-              "$9.75"
-            ],
-            "summary": "Lunch Special #4A: Deluxe Chicken Salad & Drink for $9.75",
-            "time_window": null,
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "Includes dinner salad, garlic bread, and drink",
-              "Price is $7.00",
-              "Sales tax included"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "#5) Dinner Salad, Garlic Bread & Drink",
-              "$7.00"
-            ],
-            "summary": "Lunch Special #5: Dinner Salad, Garlic Bread & Drink for $7.00",
-            "time_window": null,
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "Choice of meat or marinara sauce",
-              "Includes spaghetti, garlic bread, and drink",
-              "Price is $9.50",
-              "Sales tax included"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "#6) Spaghetti, Garlic Bread & Drink",
-              "$9.50"
-            ],
-            "summary": "Lunch Special #6: Spaghetti, Garlic Bread & Drink for $9.50",
-            "time_window": null,
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "Includes 2 slices, salad, and drink",
-              "Price is $10.00",
-              "Sales tax included"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "#7) 2 Slices, Salad & Drink*",
-              "$10.00"
-            ],
-            "summary": "Lunch Special #7: 2 Slices, Salad & Drink for $10.00",
-            "time_window": null,
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "Includes 8 buffalo wings with ranch or bleu cheese and a drink",
-              "Price is $10.00",
-              "Sales tax included"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "#8) 8 Buffalo Wings & Drink",
-              "$10.00"
-            ],
-            "summary": "Lunch Special #8: 8 Buffalo Wings & Drink for $10.00",
-            "time_window": null,
-            "valid_through": null
-          }
-        ]
-      },
-      "url": "https://www.bestpizzafountainvalleyca.com/pizza-restaurant-menu"
-    },
-    {
-      "city": "Fountain Valley",
-      "location": {
-        "address": "10130 Warner Ave H, Fountain Valley, CA 92708, USA",
-        "business_status": "OPERATIONAL",
-        "google_maps_url": "https://maps.google.com/?cid=888730231883798448&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "23:00",
-              "open": "11:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "21:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ]
-        },
-        "latitude": 33.7156149,
-        "longitude": -117.95222170000001,
-        "phone": "(714) 968-6128",
-        "place_id": "ChIJyXtqsxMn3YARsJeV7G9nVQw"
-      },
-      "name": "Lamppost Pizza",
-      "notes": "AI-extracted from an official restaurant page; source evidence checked",
-      "options": {
-        "ai_extracted": true,
-        "static_deals": [
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "Includes one slice, salad, and drink",
-              "Price: $11.00",
-              "Plus tax",
-              "Ask for details"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "#1) One Slice, Salad & Drink*",
-              "$11.00"
-            ],
-            "summary": "Lunch Special #1: One Slice, Salad & Drink for $11.00",
-            "time_window": null,
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "Includes 2 slices and drink",
-              "Price: $10.75",
-              "Plus tax",
-              "Ask for details"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "#1A) 2 Slices & Drink*",
-              "$10.75"
-            ],
-            "summary": "Lunch Special #1A: 2 Slices & Drink for $10.75",
-            "time_window": null,
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "Includes sandwich, chips, and drink",
-              "Price: $12.00",
-              "Plus tax"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "#2) Sandwich, Chips & Drink",
-              "$12.00"
-            ],
-            "summary": "Lunch Special #2: Sandwich, Chips & Drink for $12.00",
-            "time_window": null,
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "Includes mini pizza with 2 toppings and 2 drinks",
-              "Price: $14.00",
-              "Plus tax"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "#3) Mini Pizza with 2 Toppings & 2 Drink",
-              "$14.00"
-            ],
-            "summary": "Lunch Special #3: Mini Pizza with 2 Toppings & 2 Drinks for $14.00",
-            "time_window": null,
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "Choice of Antipasto, Turkey, Chef, or Vegetarian salad",
-              "Includes drink",
-              "Price: $10.75",
-              "Plus tax"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "#4) Deluxe Salad & Drink",
-              "(Antipasto, Turkey, Chef or Vegetarian)",
-              "$10.75"
-            ],
-            "summary": "Lunch Special #4: Deluxe Salad & Drink for $10.75",
-            "time_window": null,
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "Includes dinner salad, garlic bread, and drink",
-              "Price: $8.50",
-              "Plus tax"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "#5) Dinner Salad, Garlic Bread & Drink",
-              "$8.50"
-            ],
-            "summary": "Lunch Special #5: Dinner Salad, Garlic Bread & Drink for $8.50",
-            "time_window": null,
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "Choice of meat or marinara sauce",
-              "Includes garlic bread and drink",
-              "Price: $11.50",
-              "Plus tax"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "#6) Spaghetti, Garlic Bread & Drink",
-              "(Meat or Marinara Sauce)",
-              "$11.50"
-            ],
-            "summary": "Lunch Special #6: Spaghetti, Garlic Bread & Drink for $11.50",
-            "time_window": null,
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "Includes 2 slices, salad, and drink",
-              "Price: $12.00",
-              "Plus tax",
-              "Ask for details"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "#7) 2 Slices, Salad & Drink*",
-              "$12.00"
-            ],
-            "summary": "Lunch Special #7: 2 Slices, Salad & Drink for $12.00",
-            "time_window": null,
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "Choice of ranch or bleu cheese",
-              "Includes drink",
-              "Price: $13.00",
-              "Plus tax"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "#8) 8 Buffalo Wings & Drink",
-              "(Ranch or Bleu Cheese)",
-              "$13.00"
-            ],
-            "summary": "Lunch Special #8: 8 Buffalo Wings & Drink for $13.00",
-            "time_window": null,
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "$1.00 off all pints (16 oz), all big mugs (25 oz), all glasses of vino, and 1 lb wings",
-              "Dine in only",
-              "Not valid with any other offer"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "Happy Hour",
-              "Monday Thru Friday",
-              "3pm to 6pm",
-              "$1.00 off",
-              "All Pints (16 oz)"
-            ],
-            "summary": "Happy Hour: $1.00 off pints, big mugs, vino, and 1 lb wings",
-            "time_window": "3pm to 6pm",
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "$2.00 off all 1/2 pitchers (32 oz) and combo platters",
-              "Dine in only",
-              "Not valid with any other offer"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "Happy Hour",
-              "Monday Thru Friday",
-              "3pm to 6pm",
-              "$2.00 off",
-              "ALL 1/2 PITCHERS (32 oz)"
-            ],
-            "summary": "Happy Hour: $2.00 off 1/2 pitchers and combo platters",
-            "time_window": "3pm to 6pm",
-            "valid_through": null
-          }
-        ]
-      },
-      "url": "https://www.bestpizzafountainvalleyca.com/pizza-restaurant-specials"
     },
     {
       "city": "Newport Beach",
@@ -152542,19 +151486,19 @@
     }
   ],
   "summary": {
-    "candidate_pages": 1041,
-    "failed_pages": 233,
-    "pending_pages": 209,
-    "processed_pages": 599,
-    "published_deals": 432,
-    "published_sources": 185,
+    "candidate_pages": 1043,
+    "failed_pages": 236,
+    "pending_pages": 211,
+    "processed_pages": 596,
+    "published_deals": 410,
+    "published_sources": 182,
     "render_attempts": 8,
     "rendered_pages": 3,
     "reported_pages": 0,
     "visual_assets_checked": 10,
     "visual_attempts": 4,
     "visual_cache_hits": 0,
-    "visual_candidates": 258,
+    "visual_candidates": 266,
     "visual_deals": 38,
     "visual_pages": 16
   }
