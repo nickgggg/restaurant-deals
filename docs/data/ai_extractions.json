@@ -1,6 +1,6 @@
 {
   "extraction_version": 6,
-  "generated_at": "2026-12-16T22:24:01Z",
+  "generated_at": "2026-12-17T19:30:02Z",
   "model": "gemini-3.5-flash-lite",
   "pages": [
     {
@@ -1157,9 +1157,9 @@
       "visual_status": "no_deals"
     },
     {
-      "content_hash": "56700f0b51dba8d807053ef47dbe7d99c322699573b986892930a4372d670105",
+      "content_hash": "",
       "deals": [],
-      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+      "error": "RuntimeError: <urlopen error timed out>",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "72407795aecfb58840ea",
@@ -1251,10 +1251,10 @@
         ],
         "website_url": "https://astrabean.com/"
       },
-      "status": "extract_failed"
+      "status": "fetch_failed"
     },
     {
-      "content_hash": "0d9d05f3cf2701cd48c6adb4e41afb05e510293cacd03ae267c52e2e8f0280d0",
+      "content_hash": "c51d0c9a59d44aee826287f69ba44b1d99b1ef32d3976ba1172a324211dcb50d",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -1647,7 +1647,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "0d9d05f3cf2701cd48c6adb4e41afb05e510293cacd03ae267c52e2e8f0280d0",
+      "content_hash": "c51d0c9a59d44aee826287f69ba44b1d99b1ef32d3976ba1172a324211dcb50d",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -3047,9 +3047,9 @@
       "status": "no_deals"
     },
     {
-      "content_hash": "a8ca512cb4afdc13fee298f02aa5f2c93358fb141fdbc5e96f976cb469409aed",
+      "content_hash": "",
       "deals": [],
-      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+      "error": "No promotion text found",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "61f8cc083f29a9103739",
@@ -3173,12 +3173,12 @@
         ],
         "website_url": "http://www.sharkeez.net/newport-beach/"
       },
-      "status": "extract_failed"
+      "status": "fetch_failed"
     },
     {
-      "content_hash": "57c928e32335deb099f04580e92d203982dc11e6bf98726cea70f237d4bd39b9",
+      "content_hash": "",
       "deals": [],
-      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+      "error": "No promotion text found",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "55a4b2b97ca9de45ca16",
@@ -3302,12 +3302,12 @@
         ],
         "website_url": "http://www.sharkeez.net/newport-beach/"
       },
-      "status": "extract_failed"
+      "status": "fetch_failed"
     },
     {
-      "content_hash": "69fb3b3d1ce71e178fe162c675d5934bdc53006ad114251c11968d839bb12e36",
+      "content_hash": "",
       "deals": [],
-      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+      "error": "No promotion text found",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "6fd618955c95ee54f353",
@@ -3431,12 +3431,12 @@
         ],
         "website_url": "http://www.sharkeez.net/newport-beach/"
       },
-      "status": "extract_failed"
+      "status": "fetch_failed"
     },
     {
-      "content_hash": "d7907ee59f1676bde04cb57de95c4ad61934bc8e197f3c3a0e456fe8a171896c",
+      "content_hash": "",
       "deals": [],
-      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+      "error": "No promotion text found",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "c936bf044bee7124259c",
@@ -3560,12 +3560,12 @@
         ],
         "website_url": "http://www.sharkeez.net/newport-beach/"
       },
-      "status": "extract_failed"
+      "status": "fetch_failed"
     },
     {
-      "content_hash": "c95d8a190d99dec1c24a217a258d230b2665e5818ae47f8043c5fb7411673f9d",
+      "content_hash": "",
       "deals": [],
-      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+      "error": "No promotion text found",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "9dbcc93ac1881d393191",
@@ -3689,12 +3689,12 @@
         ],
         "website_url": "http://www.sharkeez.net/newport-beach/"
       },
-      "status": "extract_failed"
+      "status": "fetch_failed"
     },
     {
-      "content_hash": "4326b7c7c96f22d313d88e70651238504fd5f4abedee5c02ebec90f224a1cff1",
+      "content_hash": "",
       "deals": [],
-      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+      "error": "No promotion text found",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "68fc732cbf8f35f5ba96",
@@ -3818,7 +3818,7 @@
         ],
         "website_url": "http://www.sharkeez.net/newport-beach/"
       },
-      "status": "extract_failed"
+      "status": "fetch_failed"
     },
     {
       "content_hash": "",
@@ -3963,20 +3963,18 @@
       "visual_status": "no_deals"
     },
     {
-      "content_hash": "f36600a1ae974a5076013dfa89ed685ec2522d86f8d80a8a800682b8864d7d87",
+      "content_hash": "",
       "deals": [],
-      "extracted_at": "2026-12-06T22:03:51Z",
-      "extraction_version": 5,
+      "error": "No promotion text found",
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "2903cb4aeca64178047c",
-      "model": "gemini-3.5-flash-lite",
       "page": {
         "confidence": "high",
         "discovered_via": "site_link",
         "label": "Daily Specials",
         "url": "https://www.baripastaandpizza.com/daily-coupons/"
       },
-      "rejected_candidates": [],
       "restaurant": {
         "address": "1640 E 1st St #A, Santa Ana, CA 92701, USA",
         "business_status": "OPERATIONAL",
@@ -4059,7 +4057,7 @@
         ],
         "website_url": "https://www.baripastaandpizza.com/"
       },
-      "status": "no_deals"
+      "status": "fetch_failed"
     },
     {
       "content_hash": "979a2cd78eb19e680f0dac095a6205e1bebfbc811ae5ccf554720d05708402fe",
@@ -6658,9 +6656,9 @@
       "status": "ok"
     },
     {
-      "content_hash": "6c35b08c37d3f4e3f2a08037551be655641d0299ed2284de37a495c8183f1897",
+      "content_hash": "",
       "deals": [],
-      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+      "error": "No promotion text found",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "9673eb703c1dabd90822",
@@ -6794,12 +6792,12 @@
         ],
         "website_url": "https://dineatbuca.com/locations/anaheim/?utm_campaign=local&utm_source=gbp&utm_medium=organic&utm_content=anaheim"
       },
-      "status": "extract_failed"
+      "status": "fetch_failed"
     },
     {
-      "content_hash": "52147a404989e710002864cb6235bec2a8d05d44a28e6038cf997a52883c2244",
+      "content_hash": "",
       "deals": [],
-      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+      "error": "No promotion text found",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "9654c29e2e8d84898591",
@@ -6933,7 +6931,7 @@
         ],
         "website_url": "https://dineatbuca.com/locations/anaheim/?utm_campaign=local&utm_source=gbp&utm_medium=organic&utm_content=anaheim"
       },
-      "status": "extract_failed"
+      "status": "fetch_failed"
     },
     {
       "content_hash": "",
@@ -8359,7 +8357,7 @@
       "status": "fetch_failed"
     },
     {
-      "content_hash": "7a9d55b03598fe3f7d37afeed3d6c3e6a209d9142b70fbcda41d408148eedbd5",
+      "content_hash": "5e88d753db07c740a283b28620a9a910de9d39fa72e4f8a8cb1eb78a4f4b2522",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -8479,7 +8477,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "a62176c657487b5fa42843a07dcc9e4746bee4279856e9d750b0b417c38abee2",
+      "content_hash": "6f29d4d22da419faf249374c194fb6c0cc282aa5c6c2999a908a248192ee6206",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -8599,7 +8597,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "e58ae360ec733ea7be7cacbd20afeed089179c69cb9a4321e125d7753610ebeb",
+      "content_hash": "96afc2905ebfd83f70630b0222bfc33d45a056e4dbd571618ffd1c4defa63c39",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -8719,7 +8717,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "d12e8fe5dfa5dd3f1cd86f6eab43bb4557c3afbc3bc8584706e54f57e30806bc",
+      "content_hash": "d29e14f4eb5987bafd932e491b9fd50482c0feefc94adf299b44fc63430774b1",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -8839,7 +8837,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "b383c9b8cecb25e9da83e7efdb9b3c585a1ebbda5773cb5bce150abfc2d8d834",
+      "content_hash": "0529df876941921589de3e0b5a014b10d40d198c7d5bbd9dc494902cf864aa51",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -8959,7 +8957,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "1a949b5186814e8f495fc2b81e03a3bc50f2e27b926b14097b56630763b1be0c",
+      "content_hash": "48dcecd7cafb10b4437b36a374fe2f296d3b3906d47505af4d181b1706830141",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -9079,7 +9077,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "976088ca558c98ca1293091976e1de80c2ea6e0493dbc2a7fd7132fca7929e93",
+      "content_hash": "5e55fb38f6b5d7a572ca8ee88d57cbbad7b2044bb1875847840ee3b986e27385",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -9199,7 +9197,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "49707fa005bca2ecc70be756efdfb17340cbfe5936154dd0f1bded769287742f",
+      "content_hash": "81e5ffbe3321bcd5e8cea7f5b3d11e0ecdac7ffc67f41e93aa56d0ab5e455f6b",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -9319,7 +9317,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "84d5226db948e2dd4041ad338ec6f0c4c8b238bc7ed7bba37f2e0349b2778acd",
+      "content_hash": "f4d4c9ecae3aeea8b336213efd4c913261be25b906cb5c55c61999055dd9229a",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -9450,7 +9448,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "026089ae23031bf821614cfb50959f8e44cf7312702f57ba42eeebb03bc56009",
+      "content_hash": "e25fb968ad30c75d3100336173c35801984a3bbd359d1539cd511e3bbdbdc016",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -9581,7 +9579,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "ca9e77a071e472ad4222a151031311e2d0dfe0a17b882c98afc3c7e490f3a435",
+      "content_hash": "042fa9d550c74b1cfddfde5ca6e692097a5b187c762a63db495b2f695d4ee4f7",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -9712,7 +9710,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "e2df45c98cbea9b16e38b92735b1753d6d5da882fa72d1999dc85ddf2b27c87e",
+      "content_hash": "94a084c7ba71e49574c5058e72670e1b69adcb78e29a1e57b5e4ac074eccbe82",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -9843,7 +9841,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "a98c872d033b4bcbbbc3da3f2c1d2d03da888bf2d6250ed2fc4f30ba9105fe98",
+      "content_hash": "c89e44ce8cf103dcf86746896b283ced749ea829a4dfbaa243b496a754a9afcc",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -9974,7 +9972,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "c98aabbed291c7d3fde239724051fc8d79d7a3b02f62d3731590330163da0eb9",
+      "content_hash": "7c50517963888d48207227b5eac96635e098de57377f3822964dbc4556559edd",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -10105,7 +10103,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "9eb4846a1a77385bd8e89c73f97fe62f973d9eced5b7f86a28745e3f52cb6e93",
+      "content_hash": "28337b18fd41f3933272028ea77dadcfb74f36e032132282f3a46360cae20241",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -14855,55 +14853,18 @@
       "status": "pending"
     },
     {
-      "content_hash": "b0bd57a55dd035efcf880fbb59cab47fe69d9fcac97ff4145ad78df7c3344209",
-      "deals": [
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday"
-          ],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "Casa Margarita: $10",
-            "La Crema Chardonnay: $9",
-            "Alias Cabernet Sauvignon: $9",
-            "Elote Corn Riblets: $10",
-            "Onda Nachos: $9 (protein add-ons available)",
-            "Dine-in and bar area only"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "Monday through Friday, 4:00 to 6:00 pm",
-            "Casa Margarita \u2013 $10",
-            "La Crema Chardonnay \u2013 $9",
-            "Alias Cabernet Sauvignon \u2013 $9",
-            "Elote Corn Riblets \u2013 $10"
-          ],
-          "summary": "Onda Hour Happy Hour: Weekday drinks and bites from $9 to $10",
-          "time_window": "Mon-Fri, 4:00pm-6pm:00 pm",
-          "valid_through": null
-        }
-      ],
-      "extracted_at": "2026-11-26T23:19:54Z",
-      "extraction_version": 5,
+      "content_hash": "",
+      "deals": [],
+      "error": "No promotion text found",
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "461741170d0c888a66b4",
-      "model": "gemini-3.5-flash-lite",
       "page": {
         "confidence": "high",
         "discovered_via": "site_link",
         "label": "Happy Hour",
         "url": "https://casadeondarestaurant.com/happy-hour/"
       },
-      "rejected_candidates": [],
       "restaurant": {
         "address": "1870 Harbor Blvd Second Level, Costa Mesa, CA 92627, USA",
         "business_status": "OPERATIONAL",
@@ -15009,7 +14970,7 @@
         ],
         "website_url": "https://casadeondarestaurant.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp_listing"
       },
-      "status": "ok"
+      "status": "fetch_failed"
     },
     {
       "content_hash": "",
@@ -21444,9 +21405,11 @@
       "status": "fetch_failed"
     },
     {
-      "content_hash": "5ff502f7aa39e8d4c91ed75f47508a5371e8ae7c1bb1757c7b3ebd64ec0c3f47",
+      "content_hash": "",
       "deals": [],
+      "error": "No promotion text found",
       "extraction_version": 6,
+      "fetch_mode": "static",
       "key": "a301e5866b757de833c9",
       "page": {
         "confidence": "high",
@@ -21530,7 +21493,7 @@
         ],
         "website_url": "http://daryasouthcoastplaza.com/"
       },
-      "status": "pending"
+      "status": "fetch_failed"
     },
     {
       "content_hash": "94586581c235fa9e6ddeba3c570e21221aa517f794b93ca192e2767b46887c32",
@@ -23253,6 +23216,120 @@
       "status": "extract_failed"
     },
     {
+      "content_hash": "e3f1b5137b06a810c9d4ed610c26458c99e8055da6cb4a2b7d19ade47d34464d",
+      "deals": [],
+      "extraction_version": 6,
+      "key": "9124a94bede5fe9b9429",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "sitemap",
+        "label": "Specials",
+        "url": "https://www.dunkindonuts.com/menu/categories/6-meal-deal/"
+      },
+      "restaurant": {
+        "address": "1302 17th St Ste A, Santa Ana, CA 92705, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Santa Ana",
+        "google_maps_url": "https://maps.google.com/?cid=11366948649052209392&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "21:00",
+              "open": "06:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "21:00",
+              "open": "05:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "21:00",
+              "open": "06:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "21:00",
+              "open": "06:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "21:00",
+              "open": "05:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "21:00",
+              "open": "05:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "21:00",
+              "open": "05:00"
+            }
+          ]
+        },
+        "latitude": 33.7595774,
+        "longitude": -117.85135349999999,
+        "name": "Dunkin'",
+        "phone": "(657) 258-5080",
+        "place_id": "ChIJtxrb173Z3IAR8ADdVpKDv50",
+        "primary_type": "coffee_shop",
+        "specials_checked_at": "2026-12-14T05:16:36Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.dunkindonuts.com/menu/categories/6-meal-deal/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.dunkindonuts.com/menu/categories/6-meal-deal/6-meal-deal/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.dunkindonuts.com/menu/categories/8-meal-deal/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.dunkindonuts.com/menu/categories/8-meal-deal/8-meal-deal/"
+          }
+        ],
+        "types": [
+          "coffee_shop",
+          "donut_shop",
+          "breakfast_restaurant",
+          "bagel_shop",
+          "fast_food_restaurant",
+          "cafe",
+          "bakery",
+          "meal_takeaway",
+          "food_store",
+          "restaurant",
+          "food",
+          "store",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "https://www.dunkindonuts.com/locations/us/ca/santa-ana/1302-17th-st/store-358585/?utm_source=google&utm_medium=local&utm_campaign=localmaps&utm_content=358585&y_source=1_MTI4MjU1NzUtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+      },
+      "status": "pending"
+    },
+    {
       "content_hash": "c8bd8d8ac1f05a7f90ae62ab648fbd7bef938a03d5afc6d4d5676ec54e022580",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
@@ -23369,72 +23446,76 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "e3f1b5137b06a810c9d4ed610c26458c99e8055da6cb4a2b7d19ade47d34464d",
+      "content_hash": "7f729b838623588a0d76a5fd85908475c5bf5d3c34fb7e6844623f2ccaa846d6",
       "deals": [],
-      "extraction_version": 6,
-      "key": "9124a94bede5fe9b9429",
+      "extracted_at": "2026-10-08T20:10:43Z",
+      "extraction_version": 5,
+      "fetch_mode": "visual",
+      "key": "c2f86cef1983960bbc4c",
+      "model": "gemini-3.5-flash-lite",
       "page": {
         "confidence": "high",
         "discovered_via": "sitemap",
         "label": "Specials",
-        "url": "https://www.dunkindonuts.com/menu/categories/6-meal-deal/"
+        "url": "https://www.dunkindonuts.com/menu/categories/6-meal-deal/6-meal-deal/"
       },
+      "rejected_candidates": [],
       "restaurant": {
-        "address": "1302 17th St Ste A, Santa Ana, CA 92705, USA",
+        "address": "12681 Harbor Blvd, Great Wolf Lodge, Garden Grove, CA 92840, USA",
         "business_status": "OPERATIONAL",
-        "city": "Santa Ana",
-        "google_maps_url": "https://maps.google.com/?cid=11366948649052209392&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=7865632920733910638&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
         "hours": {
           "friday": [
             {
-              "close": "21:00",
-              "open": "06:00"
+              "close": "20:00",
+              "open": "06:30"
             }
           ],
           "monday": [
             {
-              "close": "21:00",
-              "open": "05:00"
+              "close": "20:00",
+              "open": "06:30"
             }
           ],
           "saturday": [
             {
-              "close": "21:00",
-              "open": "06:00"
+              "close": "20:00",
+              "open": "06:30"
             }
           ],
           "sunday": [
             {
-              "close": "21:00",
-              "open": "06:00"
+              "close": "20:00",
+              "open": "06:30"
             }
           ],
           "thursday": [
             {
-              "close": "21:00",
-              "open": "05:00"
+              "close": "20:00",
+              "open": "06:30"
             }
           ],
           "tuesday": [
             {
-              "close": "21:00",
-              "open": "05:00"
+              "close": "20:00",
+              "open": "06:30"
             }
           ],
           "wednesday": [
             {
-              "close": "21:00",
-              "open": "05:00"
+              "close": "20:00",
+              "open": "06:30"
             }
           ]
         },
-        "latitude": 33.7595774,
-        "longitude": -117.85135349999999,
+        "latitude": 33.779341599999995,
+        "longitude": -117.9161506,
         "name": "Dunkin'",
-        "phone": "(657) 258-5080",
-        "place_id": "ChIJtxrb173Z3IAR8ADdVpKDv50",
+        "phone": "(657) 667-5048",
+        "place_id": "ChIJ2WcIhwLY3IARbob2rXdXKG0",
         "primary_type": "coffee_shop",
-        "specials_checked_at": "2026-12-14T05:16:36Z",
+        "specials_checked_at": "2026-10-08T20:04:26Z",
         "specials_discovery_version": 4,
         "specials_pages": [
           {
@@ -23464,23 +23545,46 @@
         ],
         "types": [
           "coffee_shop",
-          "donut_shop",
-          "breakfast_restaurant",
-          "bagel_shop",
           "fast_food_restaurant",
+          "donut_shop",
+          "bagel_shop",
+          "breakfast_restaurant",
           "cafe",
-          "bakery",
           "meal_takeaway",
+          "bakery",
           "food_store",
-          "restaurant",
-          "food",
           "store",
+          "restaurant",
           "point_of_interest",
+          "food",
           "establishment"
         ],
-        "website_url": "https://www.dunkindonuts.com/locations/us/ca/santa-ana/1302-17th-st/store-358585/?utm_source=google&utm_medium=local&utm_campaign=localmaps&utm_content=358585&y_source=1_MTI4MjU1NzUtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+        "website_url": "https://www.dunkindonuts.com/locations/us/ca/garden-grove/12681-harbor-blvd/store-353851/?utm_source=google&utm_medium=local&utm_campaign=localmaps&utm_content=353851&y_source=1_MTIxMDk2OTItNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
       },
-      "status": "pending"
+      "status": "no_deals",
+      "visual_assets": [
+        {
+          "byte_size": 525758,
+          "content_hash": "f2bfcfba68c57f000ee71109e9a18ea73a98f8eb27f106095f9c611236bd89fb",
+          "mime_type": "application/pdf",
+          "url": "https://assets.ctfassets.net/ubkcphxhphh0/3qEP8wMU2IFmLsLyEeWLuc/7bdae361f785d1611d25c4d859f8c721/DD_W7_nutrition_guide.pdf"
+        },
+        {
+          "byte_size": 139949,
+          "content_hash": "ab1e22ef0662e6536c465809f6e4bf80b772370d6337f2bfe424857952c86f41",
+          "mime_type": "image/gif",
+          "url": "https://www.dunkindonuts.com/brands/inspire/heart.gif"
+        },
+        {
+          "byte_size": 21876,
+          "content_hash": "4cc49dd23cfac62c4e22bc3c3f0d39a805d914efbe1810ae304d28a4e53c1ec4",
+          "mime_type": "image/png",
+          "url": "https://www.dunkindonuts.com/brands/dun/apple-touch-icon.png"
+        }
+      ],
+      "visual_checked_at": "2026-10-08T20:10:43Z",
+      "visual_hash": "e338d5e03ef32d9ef752dd888c5cdc90a949c48e72dbd63327213c13fb3ac9fa",
+      "visual_status": "no_deals"
     },
     {
       "content_hash": "7f729b838623588a0d76a5fd85908475c5bf5d3c34fb7e6844623f2ccaa846d6",
@@ -23762,147 +23866,6 @@
       ],
       "visual_checked_at": "2026-11-18T22:19:45Z",
       "visual_hash": "73ca1940b03e91738b722ccc73e7c43896faece01e8d05fe3d1e67df4ed454f6",
-      "visual_status": "no_deals"
-    },
-    {
-      "content_hash": "7f729b838623588a0d76a5fd85908475c5bf5d3c34fb7e6844623f2ccaa846d6",
-      "deals": [],
-      "extracted_at": "2026-10-08T20:10:43Z",
-      "extraction_version": 5,
-      "fetch_mode": "visual",
-      "key": "c2f86cef1983960bbc4c",
-      "model": "gemini-3.5-flash-lite",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "sitemap",
-        "label": "Specials",
-        "url": "https://www.dunkindonuts.com/menu/categories/6-meal-deal/6-meal-deal/"
-      },
-      "rejected_candidates": [],
-      "restaurant": {
-        "address": "12681 Harbor Blvd, Great Wolf Lodge, Garden Grove, CA 92840, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=7865632920733910638&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "20:00",
-              "open": "06:30"
-            }
-          ],
-          "monday": [
-            {
-              "close": "20:00",
-              "open": "06:30"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "20:00",
-              "open": "06:30"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "20:00",
-              "open": "06:30"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "20:00",
-              "open": "06:30"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "20:00",
-              "open": "06:30"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "20:00",
-              "open": "06:30"
-            }
-          ]
-        },
-        "latitude": 33.779341599999995,
-        "longitude": -117.9161506,
-        "name": "Dunkin'",
-        "phone": "(657) 667-5048",
-        "place_id": "ChIJ2WcIhwLY3IARbob2rXdXKG0",
-        "primary_type": "coffee_shop",
-        "specials_checked_at": "2026-10-08T20:04:26Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.dunkindonuts.com/menu/categories/6-meal-deal/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.dunkindonuts.com/menu/categories/6-meal-deal/6-meal-deal/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.dunkindonuts.com/menu/categories/8-meal-deal/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.dunkindonuts.com/menu/categories/8-meal-deal/8-meal-deal/"
-          }
-        ],
-        "types": [
-          "coffee_shop",
-          "fast_food_restaurant",
-          "donut_shop",
-          "bagel_shop",
-          "breakfast_restaurant",
-          "cafe",
-          "meal_takeaway",
-          "bakery",
-          "food_store",
-          "store",
-          "restaurant",
-          "point_of_interest",
-          "food",
-          "establishment"
-        ],
-        "website_url": "https://www.dunkindonuts.com/locations/us/ca/garden-grove/12681-harbor-blvd/store-353851/?utm_source=google&utm_medium=local&utm_campaign=localmaps&utm_content=353851&y_source=1_MTIxMDk2OTItNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
-      },
-      "status": "no_deals",
-      "visual_assets": [
-        {
-          "byte_size": 525758,
-          "content_hash": "f2bfcfba68c57f000ee71109e9a18ea73a98f8eb27f106095f9c611236bd89fb",
-          "mime_type": "application/pdf",
-          "url": "https://assets.ctfassets.net/ubkcphxhphh0/3qEP8wMU2IFmLsLyEeWLuc/7bdae361f785d1611d25c4d859f8c721/DD_W7_nutrition_guide.pdf"
-        },
-        {
-          "byte_size": 139949,
-          "content_hash": "ab1e22ef0662e6536c465809f6e4bf80b772370d6337f2bfe424857952c86f41",
-          "mime_type": "image/gif",
-          "url": "https://www.dunkindonuts.com/brands/inspire/heart.gif"
-        },
-        {
-          "byte_size": 21876,
-          "content_hash": "4cc49dd23cfac62c4e22bc3c3f0d39a805d914efbe1810ae304d28a4e53c1ec4",
-          "mime_type": "image/png",
-          "url": "https://www.dunkindonuts.com/brands/dun/apple-touch-icon.png"
-        }
-      ],
-      "visual_checked_at": "2026-10-08T20:10:43Z",
-      "visual_hash": "e338d5e03ef32d9ef752dd888c5cdc90a949c48e72dbd63327213c13fb3ac9fa",
       "visual_status": "no_deals"
     },
     {
@@ -24903,6 +24866,141 @@
     {
       "content_hash": "c8d989c95bf58f1b250cd958df9d7ce0a39e31d0f778d3fca699ab3c08eb3cb8",
       "deals": [],
+      "extracted_at": "2026-12-03T16:50:26Z",
+      "extraction_version": 5,
+      "fetch_mode": "visual",
+      "key": "f0034b90a0a6038d8820",
+      "model": "gemini-3.5-flash-lite",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "sitemap",
+        "label": "Specials",
+        "url": "https://www.dunkindonuts.com/menu/categories/8-meal-deal/8-meal-deal/"
+      },
+      "rejected_candidates": [],
+      "restaurant": {
+        "address": "15482 Goldenwest St, Westminster, CA 92683, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Westminster",
+        "google_maps_url": "https://maps.google.com/?cid=2589284666897063801&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "21:00",
+              "open": "05:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "21:00",
+              "open": "05:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "21:00",
+              "open": "05:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "21:00",
+              "open": "05:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "21:00",
+              "open": "05:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "21:00",
+              "open": "05:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "21:00",
+              "open": "05:00"
+            }
+          ]
+        },
+        "latitude": 33.737574699999996,
+        "longitude": -118.0065681,
+        "name": "Dunkin'",
+        "phone": "(714) 891-8601",
+        "place_id": "ChIJRXMCoRIm3YARed_DmK_87iM",
+        "primary_type": "coffee_shop",
+        "specials_checked_at": "2026-11-26T23:14:40Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.dunkindonuts.com/menu/categories/6-meal-deal/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.dunkindonuts.com/menu/categories/6-meal-deal/6-meal-deal/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.dunkindonuts.com/menu/categories/8-meal-deal/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.dunkindonuts.com/menu/categories/8-meal-deal/8-meal-deal/"
+          }
+        ],
+        "types": [
+          "coffee_shop",
+          "donut_shop",
+          "breakfast_restaurant",
+          "bagel_shop",
+          "fast_food_restaurant",
+          "cafe",
+          "bakery",
+          "meal_takeaway",
+          "food_store",
+          "restaurant",
+          "food",
+          "store",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "https://www.dunkindonuts.com/locations/us/ca/westminster/15482-goldenwest-st/store-352586/?utm_source=google&utm_medium=local&utm_campaign=localmaps&utm_content=352586&y_source=1_MTIxMDk3NTQtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+      },
+      "status": "no_deals",
+      "visual_assets": [
+        {
+          "byte_size": 139949,
+          "content_hash": "ab1e22ef0662e6536c465809f6e4bf80b772370d6337f2bfe424857952c86f41",
+          "mime_type": "image/gif",
+          "url": "https://www.dunkindonuts.com/brands/inspire/heart.gif"
+        },
+        {
+          "byte_size": 21876,
+          "content_hash": "4cc49dd23cfac62c4e22bc3c3f0d39a805d914efbe1810ae304d28a4e53c1ec4",
+          "mime_type": "image/png",
+          "url": "https://www.dunkindonuts.com/brands/dun/apple-touch-icon.png"
+        }
+      ],
+      "visual_checked_at": "2026-12-03T16:50:26Z",
+      "visual_hash": "3e5efb93c9c79234d8d5856fed03017ff86301f4bb142ad8b55f24d65a1f2352",
+      "visual_status": "no_deals"
+    },
+    {
+      "content_hash": "c8d989c95bf58f1b250cd958df9d7ce0a39e31d0f778d3fca699ab3c08eb3cb8",
+      "deals": [],
       "extracted_at": "2026-11-26T23:18:23Z",
       "extraction_version": 5,
       "fetch_mode": "visual",
@@ -25039,141 +25137,6 @@
       ],
       "visual_checked_at": "2026-11-26T23:18:23Z",
       "visual_hash": "73ca1940b03e91738b722ccc73e7c43896faece01e8d05fe3d1e67df4ed454f6",
-      "visual_status": "no_deals"
-    },
-    {
-      "content_hash": "c8d989c95bf58f1b250cd958df9d7ce0a39e31d0f778d3fca699ab3c08eb3cb8",
-      "deals": [],
-      "extracted_at": "2026-12-03T16:50:26Z",
-      "extraction_version": 5,
-      "fetch_mode": "visual",
-      "key": "f0034b90a0a6038d8820",
-      "model": "gemini-3.5-flash-lite",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "sitemap",
-        "label": "Specials",
-        "url": "https://www.dunkindonuts.com/menu/categories/8-meal-deal/8-meal-deal/"
-      },
-      "rejected_candidates": [],
-      "restaurant": {
-        "address": "15482 Goldenwest St, Westminster, CA 92683, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Westminster",
-        "google_maps_url": "https://maps.google.com/?cid=2589284666897063801&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "21:00",
-              "open": "05:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "21:00",
-              "open": "05:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "21:00",
-              "open": "05:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "21:00",
-              "open": "05:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "21:00",
-              "open": "05:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "21:00",
-              "open": "05:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "21:00",
-              "open": "05:00"
-            }
-          ]
-        },
-        "latitude": 33.737574699999996,
-        "longitude": -118.0065681,
-        "name": "Dunkin'",
-        "phone": "(714) 891-8601",
-        "place_id": "ChIJRXMCoRIm3YARed_DmK_87iM",
-        "primary_type": "coffee_shop",
-        "specials_checked_at": "2026-11-26T23:14:40Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.dunkindonuts.com/menu/categories/6-meal-deal/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.dunkindonuts.com/menu/categories/6-meal-deal/6-meal-deal/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.dunkindonuts.com/menu/categories/8-meal-deal/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.dunkindonuts.com/menu/categories/8-meal-deal/8-meal-deal/"
-          }
-        ],
-        "types": [
-          "coffee_shop",
-          "donut_shop",
-          "breakfast_restaurant",
-          "bagel_shop",
-          "fast_food_restaurant",
-          "cafe",
-          "bakery",
-          "meal_takeaway",
-          "food_store",
-          "restaurant",
-          "food",
-          "store",
-          "point_of_interest",
-          "establishment"
-        ],
-        "website_url": "https://www.dunkindonuts.com/locations/us/ca/westminster/15482-goldenwest-st/store-352586/?utm_source=google&utm_medium=local&utm_campaign=localmaps&utm_content=352586&y_source=1_MTIxMDk3NTQtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
-      },
-      "status": "no_deals",
-      "visual_assets": [
-        {
-          "byte_size": 139949,
-          "content_hash": "ab1e22ef0662e6536c465809f6e4bf80b772370d6337f2bfe424857952c86f41",
-          "mime_type": "image/gif",
-          "url": "https://www.dunkindonuts.com/brands/inspire/heart.gif"
-        },
-        {
-          "byte_size": 21876,
-          "content_hash": "4cc49dd23cfac62c4e22bc3c3f0d39a805d914efbe1810ae304d28a4e53c1ec4",
-          "mime_type": "image/png",
-          "url": "https://www.dunkindonuts.com/brands/dun/apple-touch-icon.png"
-        }
-      ],
-      "visual_checked_at": "2026-12-03T16:50:26Z",
-      "visual_hash": "3e5efb93c9c79234d8d5856fed03017ff86301f4bb142ad8b55f24d65a1f2352",
       "visual_status": "no_deals"
     },
     {
@@ -33929,49 +33892,18 @@
       "visual_status": "no_deals"
     },
     {
-      "content_hash": "89ebcaf55a173bc1c2ed36dd2610c290e8573ac861025772e0142c6317696e2f",
-      "deals": [
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday",
-            "saturday",
-            "sunday"
-          ],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "Options: Bacon or Ham or Hotdog Links or Chorizo"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "EVERYDAY*: Breakfast Burrito",
-            "*From 6am to 11am: Includes a FREE 16oz drink or coffee."
-          ],
-          "summary": "Breakfast Burrito with Free 16oz Drink or Coffee",
-          "time_window": "06:00 - 11:00",
-          "valid_through": null
-        }
-      ],
-      "extracted_at": "2026-11-29T21:58:04Z",
-      "extraction_version": 5,
+      "content_hash": "",
+      "deals": [],
+      "error": "No promotion text found",
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "7703c9f37c7a956054e2",
-      "model": "gemini-3.5-flash-lite",
       "page": {
         "confidence": "high",
         "discovered_via": "site_link",
         "label": "Specials",
         "url": "https://www.jugosacapulco.com/daily-specials/"
       },
-      "rejected_candidates": [],
       "restaurant": {
         "address": "745 W 19th St Ste b, Costa Mesa, CA 92627, USA",
         "business_status": "OPERATIONAL",
@@ -34048,7 +33980,7 @@
         ],
         "website_url": "https://jugosacapulco.com/"
       },
-      "status": "ok"
+      "status": "fetch_failed"
     },
     {
       "content_hash": "2460e3f8b193c7da94433946306508064ef1eb7575e2b22926355b6786b0e2a4",
@@ -34519,20 +34451,18 @@
       "status": "fetch_failed"
     },
     {
-      "content_hash": "eaf4743fd888c8756ca0d31f9c89464f7da259d447de32b9b21cea70b2cd3424",
+      "content_hash": "",
       "deals": [],
-      "extracted_at": "2026-11-19T22:33:58Z",
-      "extraction_version": 5,
+      "error": "No promotion text found",
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "07573cbd7100fa88625c",
-      "model": "gemini-3.5-flash-lite",
       "page": {
         "confidence": "high",
         "discovered_via": "site_link",
         "label": "Happy Hour",
         "url": "https://lighthousenb.com/happyhour/"
       },
-      "rejected_candidates": [],
       "restaurant": {
         "address": "1600 W Balboa Blvd, Newport Beach, CA 92663, USA",
         "business_status": "OPERATIONAL",
@@ -34619,21 +34549,21 @@
         "types": [
           "restaurant",
           "brunch_restaurant",
-          "breakfast_restaurant",
-          "seafood_restaurant",
-          "cafe",
           "fish_and_chips_restaurant",
+          "seafood_restaurant",
+          "breakfast_restaurant",
           "british_restaurant",
+          "cafe",
+          "bar",
           "american_restaurant",
           "european_restaurant",
-          "bar",
           "food",
           "point_of_interest",
           "establishment"
         ],
         "website_url": "http://lighthousenb.com/"
       },
-      "status": "no_deals"
+      "status": "fetch_failed"
     },
     {
       "content_hash": "",
@@ -41715,98 +41645,18 @@
       "visual_status": "no_deals"
     },
     {
-      "content_hash": "b072465b642c6d35335244a906426eefe7f41755ed1b12fb08375db6c1139248",
-      "deals": [
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday",
-            "saturday",
-            "sunday"
-          ],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink",
-            "general"
-          ],
-          "details": [
-            "Offered in the bar area (dine in only)",
-            "Not Available On Holidays"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "Happy Hour 7 Days a Week",
-            "4 PM - 6 PM"
-          ],
-          "summary": "Happy Hour 7 Days a Week",
-          "time_window": "4 PM - 6 PM",
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [
-            "wednesday"
-          ],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink",
-            "general"
-          ],
-          "details": [
-            "Offered in the bar area (dine in only)",
-            "Not Available On Holidays"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "Wed. All Night Happy Hour",
-            "4 PM - Close"
-          ],
-          "summary": "Wed. All Night Happy Hour",
-          "time_window": "4 PM - Close",
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [
-            "thursday"
-          ],
-          "applies_month_days": [],
-          "categories": [
-            "drink"
-          ],
-          "details": [
-            "Louie's Late Night"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "Louie's Late Night!",
-            "50% Off Wines by the Glass",
-            "25% Off Wine Bottles",
-            "Every Thursday after 8 PM"
-          ],
-          "summary": "50% Off Wines by the Glass & 25% Off Wine Bottles",
-          "time_window": "8 PM - close",
-          "valid_through": null
-        }
-      ],
-      "extracted_at": "2026-11-29T21:58:26Z",
-      "extraction_version": 5,
+      "content_hash": "",
+      "deals": [],
+      "error": "No promotion text found",
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "0d225614b485e4caf6ef",
-      "model": "gemini-3.5-flash-lite",
       "page": {
         "confidence": "high",
         "discovered_via": "site_link",
         "label": "Happy Hour Menu",
         "url": "https://louiesnewport.com/menu-happy-hour.html"
       },
-      "rejected_candidates": [],
       "restaurant": {
         "address": "2801 West Coast Hwy, Newport Beach, CA 92663, USA",
         "business_status": "OPERATIONAL",
@@ -41896,7 +41746,7 @@
         ],
         "website_url": "https://louiesnewport.com/"
       },
-      "status": "ok"
+      "status": "fetch_failed"
     },
     {
       "content_hash": "",
@@ -51548,46 +51398,18 @@
       "status": "no_deals"
     },
     {
-      "content_hash": "81e87cbf9c833112d2e1fbb160bce1191d533a795ac9b687092e11fa0ef249f9",
-      "deals": [
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday"
-          ],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "Get $2 off all appetizers and bar drinks."
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "Get $2 off all appetizers and bar drinks Mon thru Fri from 4PM to 6PM."
-          ],
-          "summary": "$2 off all appetizers and bar drinks during Happy Hour",
-          "time_window": "16:00 - 18:00",
-          "valid_through": null
-        }
-      ],
-      "extracted_at": "2026-11-29T21:59:53Z",
-      "extraction_version": 5,
+      "content_hash": "",
+      "deals": [],
+      "error": "No promotion text found",
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "20ac18742737222e4210",
-      "model": "gemini-3.5-flash-lite",
       "page": {
         "confidence": "high",
         "discovered_via": "site_link",
         "label": "Happy Hour",
         "url": "http://www.omalleyssealbeach.com/"
       },
-      "rejected_candidates": [],
       "restaurant": {
         "address": "140 Main St, Seal Beach, CA 90740, USA",
         "business_status": "OPERATIONAL",
@@ -51643,7 +51465,7 @@
         "phone": "(562) 430-0631",
         "place_id": "ChIJ18lDDfsv3YARYxeAwF-bsns",
         "primary_type": "irish_pub",
-        "specials_checked_at": "2026-10-29T19:48:05Z",
+        "specials_checked_at": "2026-12-04T22:08:30Z",
         "specials_discovery_version": 4,
         "specials_pages": [
           {
@@ -51662,17 +51484,17 @@
         "types": [
           "irish_pub",
           "pub",
+          "bar",
           "american_restaurant",
           "european_restaurant",
-          "bar",
           "restaurant",
-          "food",
           "point_of_interest",
+          "food",
           "establishment"
         ],
         "website_url": "http://www.omalleyssealbeach.com/"
       },
-      "status": "ok"
+      "status": "fetch_failed"
     },
     {
       "content_hash": "",
@@ -57852,20 +57674,18 @@
       "status": "ok"
     },
     {
-      "content_hash": "d4aa976f210e8e1e14592a69ed8fc906dd52c4454627246993601bf83528f443",
+      "content_hash": "",
       "deals": [],
-      "extracted_at": "2026-12-08T03:55:46Z",
-      "extraction_version": 5,
+      "error": "No promotion text found",
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "ac4b1a5a15fb63ccee8c",
-      "model": "gemini-3.5-flash-lite",
       "page": {
         "confidence": "high",
         "discovered_via": "known_path",
         "label": "Promotions",
         "url": "https://qrco.de/promotions"
       },
-      "rejected_candidates": [],
       "restaurant": {
         "address": "8162 Talbert Ave #104, Huntington Beach, CA 92646, USA",
         "business_status": "OPERATIONAL",
@@ -57939,7 +57759,7 @@
         ],
         "website_url": "https://qrco.de/bf5RLL"
       },
-      "status": "no_deals"
+      "status": "fetch_failed"
     },
     {
       "content_hash": "2a94b287906bc642ca4fc70754246d94a31d56b80d9db5cde9144c3ea4d11c10",
@@ -62729,103 +62549,18 @@
       "status": "fetch_failed"
     },
     {
-      "content_hash": "4c4fd7fc63ab5e965b2c53a7d25044ec2acb85756edd9076bca6f542aebc07b7",
-      "deals": [
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [
-            "tuesday"
-          ],
-          "applies_month_days": [],
-          "categories": [
-            "food"
-          ],
-          "details": [
-            "Choice of Steak, Chicken, or Pork Chorizo with onions and cilantro on corn tortillas with side of lime and salsa"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "TACO TUESDAY",
-            "$5.00"
-          ],
-          "summary": "Tacos for $5.00",
-          "time_window": null,
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [
-            "wednesday"
-          ],
-          "applies_month_days": [],
-          "categories": [
-            "drink"
-          ],
-          "details": [
-            "Dine-in only"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "WINE WEDNESDAY",
-            "50% off all wine bottles (dine-in only)"
-          ],
-          "summary": "50% off all wine bottles",
-          "time_window": null,
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [],
-          "applies_month_days": [],
-          "categories": [
-            "food"
-          ],
-          "details": [
-            "5 oz. filet mignon, mashed potatoes, seasonal veggies, choice of peppercorn or garlic butter sauce"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "FILLET SPECIAL",
-            "$35.00"
-          ],
-          "summary": "Fillet Special for $35.00",
-          "time_window": null,
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [
-            "thursday"
-          ],
-          "applies_month_days": [],
-          "categories": [
-            "drink"
-          ],
-          "details": [
-            "Dine-in only"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "THIRSTY THURSDAY",
-            "50% off all beer (dine-in only)"
-          ],
-          "summary": "50% off all beer",
-          "time_window": null,
-          "valid_through": null
-        }
-      ],
-      "extracted_at": "2026-12-06T22:06:17Z",
-      "extraction_version": 5,
+      "content_hash": "",
+      "deals": [],
+      "error": "No promotion text found",
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "7d436ac2aeb8cd59a8d0",
-      "model": "gemini-3.5-flash-lite",
       "page": {
         "confidence": "high",
         "discovered_via": "site_link",
         "label": "Daily Specials",
         "url": "https://redtablerestaurants.com/daily-specials/"
       },
-      "rejected_candidates": [],
       "restaurant": {
         "address": "16821 Algonquin St, Huntington Beach, CA 92649, USA",
         "business_status": "OPERATIONAL",
@@ -62923,59 +62658,21 @@
         ],
         "website_url": "https://redtablerestaurants.com/"
       },
-      "status": "ok"
+      "status": "fetch_failed"
     },
     {
-      "content_hash": "1b5d43173defb402a70fb88bc8c7a8c8848f13a820fda8afa429beef16fd07cf",
-      "deals": [
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday",
-            "saturday",
-            "sunday"
-          ],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "Red Table Fries $8.00",
-            "Cajun Fries $8.00",
-            "Truffle Fries $9.00",
-            "Simple Slider $10.00",
-            "Meatball Slider $9.00",
-            "Poke Poquito $13.00",
-            "Cup Tomato Bisque $7.00",
-            "Chicken Lettuce Cups $12.00"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "Happy Hour",
-            "( 4 - 6 pm daily )"
-          ],
-          "summary": "Happy Hour: Discounted bites and drinks ($7-$13, $2 off beers)",
-          "time_window": "( 4 - 6 pm daily )",
-          "valid_through": null
-        }
-      ],
-      "extracted_at": "2026-12-06T22:06:25Z",
-      "extraction_version": 5,
+      "content_hash": "",
+      "deals": [],
+      "error": "No promotion text found",
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "472eae71b3859f0d3f0c",
-      "model": "gemini-3.5-flash-lite",
       "page": {
         "confidence": "high",
         "discovered_via": "site_link",
         "label": "Happy Hour",
         "url": "https://redtablerestaurants.com/happy-hour/"
       },
-      "rejected_candidates": [],
       "restaurant": {
         "address": "16821 Algonquin St, Huntington Beach, CA 92649, USA",
         "business_status": "OPERATIONAL",
@@ -63073,7 +62770,7 @@
         ],
         "website_url": "https://redtablerestaurants.com/"
       },
-      "status": "ok"
+      "status": "fetch_failed"
     },
     {
       "content_hash": "",
@@ -80487,142 +80184,6 @@
       "content_hash": "0702eb0b0f7ed6ce6ef21efeecc1bc7b27bf7ade11c95d12aa2fcf93fed22826",
       "deals": [],
       "extraction_version": 5,
-      "key": "342be0fc3058aa7e7803",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "site_link",
-        "label": "Specials",
-        "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
-      },
-      "restaurant": {
-        "address": "13852 Harbor Blvd, Garden Grove, CA 92843, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=8523630382093019077&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ]
-        },
-        "latitude": 33.7618599,
-        "longitude": -117.9200647,
-        "name": "Wienerschnitzel",
-        "phone": "(714) 554-8640",
-        "place_id": "ChIJSRvI6AvY3IARxadhIawESnY",
-        "primary_type": "fast_food_restaurant",
-        "specials_checked_at": "2026-10-08T20:04:26Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "http://www.wienerschnitzel.com/coupons/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
-          }
-        ],
-        "types": [
-          "fast_food_restaurant",
-          "hot_dog_restaurant",
-          "american_restaurant",
-          "ice_cream_shop",
-          "dessert_shop",
-          "confectionery",
-          "food_store",
-          "store",
-          "restaurant",
-          "point_of_interest",
-          "food",
-          "establishment"
-        ],
-        "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
-      },
-      "status": "pending"
-    },
-    {
-      "content_hash": "0702eb0b0f7ed6ce6ef21efeecc1bc7b27bf7ade11c95d12aa2fcf93fed22826",
-      "deals": [],
-      "extraction_version": 5,
       "key": "3c60c3413c5b195e9d76",
       "page": {
         "confidence": "high",
@@ -80752,6 +80313,142 @@
           "establishment"
         ],
         "website_url": "http://www.wienerschnitzel.com/location/125-garden-grove-brookhurst-garden-grove-10192-garden-grove-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "0702eb0b0f7ed6ce6ef21efeecc1bc7b27bf7ade11c95d12aa2fcf93fed22826",
+      "deals": [],
+      "extraction_version": 5,
+      "key": "342be0fc3058aa7e7803",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "site_link",
+        "label": "Specials",
+        "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
+      },
+      "restaurant": {
+        "address": "13852 Harbor Blvd, Garden Grove, CA 92843, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=8523630382093019077&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7618599,
+        "longitude": -117.9200647,
+        "name": "Wienerschnitzel",
+        "phone": "(714) 554-8640",
+        "place_id": "ChIJSRvI6AvY3IARxadhIawESnY",
+        "primary_type": "fast_food_restaurant",
+        "specials_checked_at": "2026-10-08T20:04:26Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "http://www.wienerschnitzel.com/coupons/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
+          }
+        ],
+        "types": [
+          "fast_food_restaurant",
+          "hot_dog_restaurant",
+          "american_restaurant",
+          "ice_cream_shop",
+          "dessert_shop",
+          "confectionery",
+          "food_store",
+          "store",
+          "restaurant",
+          "point_of_interest",
+          "food",
+          "establishment"
+        ],
+        "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
       },
       "status": "pending"
     },
@@ -82595,142 +82292,6 @@
       "content_hash": "70cecea4285994b27e1f031c3a8288fb704114bf84af427eeb30ae89664963f3",
       "deals": [],
       "extraction_version": 5,
-      "key": "30428f688ba694cb76e4",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "site_link",
-        "label": "Specials",
-        "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
-      },
-      "restaurant": {
-        "address": "13852 Harbor Blvd, Garden Grove, CA 92843, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=8523630382093019077&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ]
-        },
-        "latitude": 33.7618599,
-        "longitude": -117.9200647,
-        "name": "Wienerschnitzel",
-        "phone": "(714) 554-8640",
-        "place_id": "ChIJSRvI6AvY3IARxadhIawESnY",
-        "primary_type": "fast_food_restaurant",
-        "specials_checked_at": "2026-10-08T20:04:26Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "http://www.wienerschnitzel.com/coupons/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
-          }
-        ],
-        "types": [
-          "fast_food_restaurant",
-          "hot_dog_restaurant",
-          "american_restaurant",
-          "ice_cream_shop",
-          "dessert_shop",
-          "confectionery",
-          "food_store",
-          "store",
-          "restaurant",
-          "point_of_interest",
-          "food",
-          "establishment"
-        ],
-        "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
-      },
-      "status": "pending"
-    },
-    {
-      "content_hash": "70cecea4285994b27e1f031c3a8288fb704114bf84af427eeb30ae89664963f3",
-      "deals": [],
-      "extraction_version": 5,
       "key": "381a50aa017148a92de2",
       "page": {
         "confidence": "high",
@@ -82860,6 +82421,142 @@
           "establishment"
         ],
         "website_url": "http://www.wienerschnitzel.com/location/125-garden-grove-brookhurst-garden-grove-10192-garden-grove-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "70cecea4285994b27e1f031c3a8288fb704114bf84af427eeb30ae89664963f3",
+      "deals": [],
+      "extraction_version": 5,
+      "key": "30428f688ba694cb76e4",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "site_link",
+        "label": "Specials",
+        "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
+      },
+      "restaurant": {
+        "address": "13852 Harbor Blvd, Garden Grove, CA 92843, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=8523630382093019077&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7618599,
+        "longitude": -117.9200647,
+        "name": "Wienerschnitzel",
+        "phone": "(714) 554-8640",
+        "place_id": "ChIJSRvI6AvY3IARxadhIawESnY",
+        "primary_type": "fast_food_restaurant",
+        "specials_checked_at": "2026-10-08T20:04:26Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "http://www.wienerschnitzel.com/coupons/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
+          }
+        ],
+        "types": [
+          "fast_food_restaurant",
+          "hot_dog_restaurant",
+          "american_restaurant",
+          "ice_cream_shop",
+          "dessert_shop",
+          "confectionery",
+          "food_store",
+          "store",
+          "restaurant",
+          "point_of_interest",
+          "food",
+          "establishment"
+        ],
+        "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
       },
       "status": "pending"
     },
@@ -87420,7 +87117,7 @@
       "content_hash": "",
       "deals": [],
       "error": "No promotion text found",
-      "extraction_version": 5,
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "c73335cebcd7814b3064",
       "page": {
@@ -87528,7 +87225,7 @@
       "content_hash": "",
       "deals": [],
       "error": "No promotion text found",
-      "extraction_version": 5,
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "66e3a57eb496a22f85e3",
       "page": {
@@ -87636,7 +87333,7 @@
       "content_hash": "",
       "deals": [],
       "error": "No promotion text found",
-      "extraction_version": 5,
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "cb59e62fa49f33a8c394",
       "page": {
@@ -90385,9 +90082,11 @@
       "status": "pending"
     },
     {
-      "content_hash": "a3b6da22a52e33106f837fd964e6ff0eea71fbb828a696167a9321c0f483ab22",
+      "content_hash": "",
       "deals": [],
-      "extraction_version": 5,
+      "error": "No promotion text found",
+      "extraction_version": 6,
+      "fetch_mode": "static",
       "key": "bae87f87085fc09c0c5d",
       "page": {
         "confidence": "medium",
@@ -90477,13 +90176,13 @@
         ],
         "website_url": "https://www.baripastaandpizza.com/"
       },
-      "status": "pending"
+      "status": "fetch_failed"
     },
     {
       "content_hash": "",
       "deals": [],
       "error": "No promotion text found",
-      "extraction_version": 5,
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "008aa5bd85978e26efee",
       "page": {
@@ -93410,7 +93109,7 @@
       "content_hash": "",
       "deals": [],
       "error": "No promotion text found",
-      "extraction_version": 5,
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "70fa1e7f2e5a2d1e04a7",
       "page": {
@@ -93496,20 +93195,18 @@
       "status": "fetch_failed"
     },
     {
-      "content_hash": "dfbc48396fbb8dd4f7cb0647ad57a4bdf28ae73439eb24787193ba559afddedc",
+      "content_hash": "",
       "deals": [],
-      "extracted_at": "2026-12-01T04:59:03Z",
-      "extraction_version": 5,
-      "fetch_mode": "visual",
+      "error": "No promotion text found",
+      "extraction_version": 6,
+      "fetch_mode": "static",
       "key": "0ae7dc1109f06b3bc823",
-      "model": "gemini-3.5-flash-lite",
       "page": {
         "confidence": "medium",
         "discovered_via": "site_link",
         "label": "Fill out our request form",
         "url": "https://www.cappyscafe.com/large-parties-or-special-events-request/"
       },
-      "rejected_candidates": [],
       "restaurant": {
         "address": "5930 West Coast Hwy, Newport Beach, CA 92663, USA",
         "business_status": "OPERATIONAL",
@@ -93578,8 +93275,8 @@
         "types": [
           "breakfast_restaurant",
           "diner",
-          "american_restaurant",
           "family_restaurant",
+          "american_restaurant",
           "restaurant",
           "food",
           "point_of_interest",
@@ -93587,30 +93284,7 @@
         ],
         "website_url": "https://www.cappyscafe.com/"
       },
-      "status": "no_deals",
-      "visual_assets": [
-        {
-          "byte_size": 3409,
-          "content_hash": "48a470bab702f492534520dbe014758aef0f520a4575f38ecf496b9ab72171e4",
-          "mime_type": "image/png",
-          "url": "https://www.cappyscafe.com/wp-content/uploads/2021/08/Cappys_Logo_Blue-300x94.png"
-        },
-        {
-          "byte_size": 61534,
-          "content_hash": "752aab41c52d73495d8c18b5fd90a69bb6700b37649361e2e9857958ed5fa366",
-          "mime_type": "image/webp",
-          "url": "https://www.cappyscafe.com/wp-content/uploads/2021/08/Cappys_Logo_Blue.png"
-        },
-        {
-          "byte_size": 15282,
-          "content_hash": "6d331423b1ad956b531ce4ce0e8c0732b36d4c44eaf42bce78506e8cb1f506e9",
-          "mime_type": "image/png",
-          "url": "https://www.cappyscafe.com/wp-content/uploads/2021/08/Cappys_Logo_White-1024x322.png"
-        }
-      ],
-      "visual_checked_at": "2026-12-01T04:59:03Z",
-      "visual_hash": "f3791e99256e4ca4888b007e6b25094b7d1faa12d1183d4b812aa1f7638d3e3b",
-      "visual_status": "no_deals"
+      "status": "fetch_failed"
     },
     {
       "content_hash": "b9fce990c86015013d3f8f9f090495f55cbab7189f0fab11bcd8108262f139a4",
@@ -93955,7 +93629,7 @@
       "content_hash": "",
       "deals": [],
       "error": "No promotion text found",
-      "extraction_version": 5,
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "7dcae0c7685f22875f41",
       "page": {
@@ -94019,7 +93693,7 @@
         "phone": "(949) 612-2349",
         "place_id": "ChIJzyWFaRXf3IAReL82ygFIFmM",
         "primary_type": "mexican_restaurant",
-        "specials_checked_at": "2026-10-16T18:18:41Z",
+        "specials_checked_at": "2026-11-21T20:38:45Z",
         "specials_discovery_version": 4,
         "specials_pages": [
           {
@@ -94063,8 +93737,8 @@
           "mexican_restaurant",
           "event_venue",
           "restaurant",
-          "point_of_interest",
           "food",
+          "point_of_interest",
           "establishment"
         ],
         "website_url": "https://casadeondarestaurant.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp_listing"
@@ -95481,49 +95155,18 @@
       "status": "pending"
     },
     {
-      "content_hash": "90fcd610a26daad9854f2ee005f3ac91f1e7a912e9424c2837f771dcc679c22c",
-      "deals": [
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [],
-          "applies_month_days": [],
-          "categories": [
-            "food"
-          ],
-          "details": [
-            "Two Beef Koobideh (4 Skewers)",
-            "Two Boneless Chicken Kabob",
-            "Includes basmati saffron rice and charbroiled tomato and garden salad",
-            "Lunch or Dinner",
-            "Take out Only",
-            "One Coupon Per Order",
-            "Not Valid with any other offer or discount",
-            "No Cash Value"
-          ],
-          "source_evidence": [
-            "Family-Style Take Out $75.99",
-            "Two Beef Koobideh (4 Skewers)",
-            "Two Boneless Chicken Kabob",
-            "With basmati saffron rice and charbroiled tomato and garden salad.",
-            "Lunch or Dinner. Take out Only."
-          ],
-          "summary": "Family-Style Take Out Special for $75.99",
-          "time_window": null,
-          "valid_through": null
-        }
-      ],
-      "extracted_at": "2026-11-18T22:19:30Z",
-      "extraction_version": 5,
-      "fetch_mode": "visual",
+      "content_hash": "",
+      "deals": [],
+      "error": "No promotion text found",
+      "extraction_version": 6,
+      "fetch_mode": "static",
       "key": "a855d56e0a192c94f253",
-      "model": "gemini-3.5-flash-lite",
       "page": {
         "confidence": "medium",
         "discovered_via": "site_link",
         "label": "Specials",
         "url": "https://darbarigrill.com/specials/"
       },
-      "rejected_candidates": [],
       "restaurant": {
         "address": "1866 Newport Blvd, Costa Mesa, CA 92627, USA",
         "business_status": "OPERATIONAL",
@@ -95579,7 +95222,7 @@
         "phone": "(949) 650-8080",
         "place_id": "ChIJDws44o7f3IARx0-fjDfFY2M",
         "primary_type": "persian_restaurant",
-        "specials_checked_at": "2026-10-16T18:18:41Z",
+        "specials_checked_at": "2026-11-21T20:38:45Z",
         "specials_discovery_version": 4,
         "specials_pages": [
           {
@@ -95593,41 +95236,20 @@
           "persian_restaurant",
           "kebab_shop",
           "restaurant",
-          "point_of_interest",
           "food",
+          "point_of_interest",
           "establishment"
         ],
         "website_url": "https://darbarigrill.com/"
       },
-      "status": "ok",
-      "visual_assets": [
-        {
-          "byte_size": 294124,
-          "content_hash": "6256ce9a5ee963efc13cb091624fa873def63272f9643efb46eab05bbb53b99e",
-          "mime_type": "image/jpeg",
-          "url": "https://darbarigrill.com/wp-content/uploads/2025/05/Darbari-Take-out-Special-for-web.jpg"
-        },
-        {
-          "byte_size": 8179,
-          "content_hash": "9e81eeda8e88b6ca86bdef9fa37301f0892d5a90e179751f98ad355622b5fb9e",
-          "mime_type": "image/jpeg",
-          "url": "https://darbarigrill.com/wp-content/uploads/2022/07/background-2-150x150.jpg"
-        },
-        {
-          "byte_size": 1835370,
-          "content_hash": "adc48378f767b36c9e2fa96c862617126cb3db00ccdf05b0bbe3f53eae2a1e4d",
-          "mime_type": "image/jpeg",
-          "url": "https://darbarigrill.com/wp-content/uploads/2022/07/background-2.jpg"
-        }
-      ],
-      "visual_checked_at": "2026-11-18T22:19:30Z",
-      "visual_hash": "7ae45f40278333af290644d45e29a1ea952ae289cb07dbce5f5ec5e7c709ade7",
-      "visual_status": "verified"
+      "status": "fetch_failed"
     },
     {
-      "content_hash": "f1d19ba508204e004eab742a790019a89fa6f9ee1058a2c7a5183b7eeea9dc80",
+      "content_hash": "",
       "deals": [],
+      "error": "No promotion text found",
       "extraction_version": 6,
+      "fetch_mode": "static",
       "key": "68d9c218afd6a412f02f",
       "page": {
         "confidence": "medium",
@@ -95711,7 +95333,7 @@
         ],
         "website_url": "http://daryasouthcoastplaza.com/"
       },
-      "status": "pending"
+      "status": "fetch_failed"
     },
     {
       "content_hash": "b44ba60808fb300c778f6640dff62cd7bdb13a2f3458c910cfbf648c6b2ce630",
@@ -98467,9 +98089,11 @@
       "status": "pending"
     },
     {
-      "content_hash": "fbf1489ab1cdaffcd3b1203353c3bb38ac66760df7807d35aa49b124335875fc",
+      "content_hash": "",
       "deals": [],
+      "error": "RuntimeError: <urlopen error [Errno 101] Network is unreachable>",
       "extraction_version": 6,
+      "fetch_mode": "static",
       "key": "3f8528223b6912f539b7",
       "page": {
         "confidence": "medium",
@@ -98551,7 +98175,7 @@
         ],
         "website_url": "https://elcentenariogrillandseafood.com/menu"
       },
-      "status": "pending"
+      "status": "fetch_failed"
     },
     {
       "content_hash": "c124d87ac191fb4036d4ec7afd418330b50be16f11290a0b72e4f565b9f2dc64",
@@ -101416,20 +101040,18 @@
       "status": "no_deals"
     },
     {
-      "content_hash": "c30441d7ef173bca46387ae40eb65071f200d137bfaebf2adce6642c2a8356b6",
+      "content_hash": "",
       "deals": [],
-      "extracted_at": "2026-11-19T22:30:12Z",
-      "extraction_version": 5,
-      "fetch_mode": "visual",
+      "error": "No promotion text found",
+      "extraction_version": 6,
+      "fetch_mode": "static",
       "key": "1acff0307e113e67f254",
-      "model": "gemini-3.5-flash-lite",
       "page": {
         "confidence": "medium",
         "discovered_via": "page_text",
         "label": "Website specials",
         "url": "http://thegreatmaple.com/"
       },
-      "rejected_candidates": [],
       "restaurant": {
         "address": "1133 Newport Center Dr, Newport Beach, CA 92660, USA",
         "business_status": "OPERATIONAL",
@@ -101506,30 +101128,51 @@
         ],
         "website_url": "http://thegreatmaple.com/"
       },
-      "status": "no_deals",
-      "visual_assets": [
-        {
-          "byte_size": 227491,
-          "content_hash": "5c59c9449ae681a79678a2ee557b44632db9e65edfdaea768a60882cc7c9a57d",
-          "mime_type": "application/pdf",
-          "url": "http://thegreatmaple.com/wp-content/uploads/2025/01/Accessible_Great-Maple_Allergen-Guide_01.25.pdf"
-        },
-        {
-          "byte_size": 42525,
-          "content_hash": "30f44f6043ce49cb9eb5e8724fd54d44034f694567aec34cef6226ba22d88359",
-          "mime_type": "image/jpeg",
-          "url": "http://thegreatmaple.com/wp-content/uploads/2022/08/background-home-1-e1660550277755.jpg"
-        },
-        {
-          "byte_size": 43576,
-          "content_hash": "40e6c78500b2ccb34b11016f5997320c14fff23fb2bd500ab5d3ea0161bccdf9",
-          "mime_type": "image/jpeg",
-          "url": "http://thegreatmaple.com/wp-content/uploads/2022/08/background-home-e1660550199177.jpg"
-        }
-      ],
-      "visual_checked_at": "2026-11-19T22:30:12Z",
-      "visual_hash": "ccb6117d8838375c23fe90125586768a272f418448c7e50ce1b609fc902f9f6b",
-      "visual_status": "no_deals"
+      "status": "fetch_failed"
+    },
+    {
+      "content_hash": "3a3ee4056251686e7cd04588dd41dda966d57a6ecc5dba5774b35b60d83cd38e",
+      "deals": [],
+      "extraction_version": 6,
+      "key": "851561d42ceed9345d20",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "page_text",
+        "label": "Website specials",
+        "url": "https://www.greenflowerdispensarymenu.com/"
+      },
+      "restaurant": {
+        "address": "400 N Broadway, Santa Ana, CA 92701, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Santa Ana",
+        "google_maps_url": "https://maps.google.com/?cid=1715321346566221003&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {},
+        "latitude": 33.7482682,
+        "longitude": -117.86990490000001,
+        "name": "Green Joy Licensed Plasma Dispensary",
+        "phone": "",
+        "place_id": "ChIJy_8Rc07Z3IARy2y5Ma0Lzhc",
+        "primary_type": "bistro",
+        "specials_checked_at": "2026-12-17T19:15:26Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "https://www.greenflowerdispensarymenu.com/"
+          }
+        ],
+        "types": [
+          "bistro",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "https://www.greenflowerdispensarymenu.com/"
+      },
+      "status": "pending"
     },
     {
       "content_hash": "",
@@ -102264,6 +101907,97 @@
     {
       "content_hash": "",
       "deals": [],
+      "error": "No promotion text found",
+      "extraction_version": 6,
+      "fetch_mode": "static",
+      "key": "d4ff7b36c87fc114a9e9",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "page_text",
+        "label": "Website specials",
+        "url": "https://order.habitburger.com/store/338/category"
+      },
+      "restaurant": {
+        "address": "2640 S Bristol St, Santa Ana, CA 92704, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Santa Ana",
+        "google_maps_url": "https://maps.google.com/?cid=11671245683642999688&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "21:30",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "21:30",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "21:30",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "21:30",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "21:30",
+              "open": "10:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "21:30",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "21:30",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.711496499999996,
+        "longitude": -117.88573699999998,
+        "name": "Habit Burger & Grill",
+        "phone": "(657) 228-0010",
+        "place_id": "ChIJP9GnRWvZ3IARiCPawxyY-KE",
+        "primary_type": "hamburger_restaurant",
+        "specials_checked_at": "2026-12-17T19:15:26Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "https://order.habitburger.com/store/338/category"
+          }
+        ],
+        "types": [
+          "hamburger_restaurant",
+          "fast_food_restaurant",
+          "american_restaurant",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "https://order.habitburger.com/store/338/category"
+      },
+      "status": "fetch_failed"
+    },
+    {
+      "content_hash": "",
+      "deals": [],
       "extracted_at": "2026-11-10T21:00:51Z",
       "extraction_version": 5,
       "fetch_mode": "visual",
@@ -102378,6 +102112,188 @@
       "visual_status": "no_deals"
     },
     {
+      "content_hash": "",
+      "deals": [],
+      "error": "No promotion text found",
+      "extraction_version": 6,
+      "fetch_mode": "static",
+      "key": "5f0b0a0f2676b2388acb",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "page_text",
+        "label": "Website specials",
+        "url": "https://order.habitburger.com/store/a3e6f1ee-c4dc-e811-822e-02eaf1e04748/categories"
+      },
+      "restaurant": {
+        "address": "2777 N Main St C-1, Santa Ana, CA 92705, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Santa Ana",
+        "google_maps_url": "https://maps.google.com/?cid=15740312706490495872&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "21:00",
+              "open": "10:30"
+            }
+          ],
+          "monday": [
+            {
+              "close": "21:00",
+              "open": "10:30"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "21:00",
+              "open": "10:30"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "21:00",
+              "open": "10:30"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "21:00",
+              "open": "10:30"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "21:00",
+              "open": "10:30"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "21:00",
+              "open": "10:30"
+            }
+          ]
+        },
+        "latitude": 33.7735474,
+        "longitude": -117.86684400000001,
+        "name": "Habit Burger & Grill",
+        "phone": "(714) 550-1201",
+        "place_id": "ChIJB-QskMjZ3IARgPPuwwLTcNo",
+        "primary_type": "hamburger_restaurant",
+        "specials_checked_at": "2026-12-17T19:15:26Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "https://order.habitburger.com/store/a3e6f1ee-c4dc-e811-822e-02eaf1e04748/categories"
+          }
+        ],
+        "types": [
+          "hamburger_restaurant",
+          "fast_food_restaurant",
+          "meal_takeaway",
+          "american_restaurant",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "https://order.habitburger.com/store/a3e6f1ee-c4dc-e811-822e-02eaf1e04748/categories"
+      },
+      "status": "fetch_failed"
+    },
+    {
+      "content_hash": "84483f9f36b0c34af18388b2b8862d627a31d2d3373e6a54ed03ddf845d7e0c9",
+      "deals": [],
+      "extraction_version": 6,
+      "key": "5a3a4d3a1ce785ba87ee",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "site_link",
+        "label": "Specials",
+        "url": "https://haciendahibachi.com/"
+      },
+      "restaurant": {
+        "address": "154-198 W Pomona St, Santa Ana, CA 92707, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Santa Ana",
+        "google_maps_url": "https://maps.google.com/?cid=1297419842855062153&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "23:00",
+              "open": "16:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "22:00",
+              "open": "16:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "23:00",
+              "open": "16:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "22:00",
+              "open": "15:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "22:00",
+              "open": "16:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "22:00",
+              "open": "16:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "22:00",
+              "open": "16:00"
+            }
+          ]
+        },
+        "latitude": 33.725285899999996,
+        "longitude": -117.86833569999999,
+        "name": "Hacienda Hibachi Food Truck",
+        "phone": "(657) 252-8450",
+        "place_id": "ChIJGwJSZdDZ3IARiUrrGXlcARI",
+        "primary_type": "japanese_restaurant",
+        "specials_checked_at": "2026-12-17T19:15:26Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://haciendahibachi.com/"
+          }
+        ],
+        "types": [
+          "japanese_restaurant",
+          "catering_service",
+          "food_delivery",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "service",
+          "establishment"
+        ],
+        "website_url": "https://haciendahibachi.com/"
+      },
+      "status": "pending"
+    },
+    {
       "content_hash": "9a6a291bcec1694ab3c5cf9a016b4c5e00a7fed9ce1228f6db5d49c20747e9f9",
       "deals": [],
       "extraction_version": 5,
@@ -102474,10 +102390,100 @@
       "status": "pending"
     },
     {
+      "content_hash": "dff74a9e40ebee4c52792c9802e0ce7e2579937b2f589b5ed89dffb904034976",
+      "deals": [],
+      "extraction_version": 6,
+      "key": "02fa7b18a6755346a94c",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "page_text",
+        "label": "Website specials",
+        "url": "http://harryscafekatella.com/"
+      },
+      "restaurant": {
+        "address": "8461 Katella Ave, Stanton, CA 90680, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Stanton",
+        "google_maps_url": "https://maps.google.com/?cid=16206974022142304996&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "23:00",
+              "open": "05:30"
+            }
+          ],
+          "monday": [
+            {
+              "close": "23:00",
+              "open": "05:30"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "23:00",
+              "open": "05:30"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "23:00",
+              "open": "05:30"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "23:00",
+              "open": "05:30"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "23:00",
+              "open": "05:30"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "23:00",
+              "open": "05:30"
+            }
+          ]
+        },
+        "latitude": 33.803349499999996,
+        "longitude": -117.98482349999999,
+        "name": "Harry's Cafe",
+        "phone": "(714) 828-6967",
+        "place_id": "ChIJHz4WoOIo3YAR5KLGQQG96uA",
+        "primary_type": "restaurant",
+        "specials_checked_at": "2026-12-17T19:15:26Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "http://harryscafekatella.com/"
+          }
+        ],
+        "types": [
+          "restaurant",
+          "brunch_restaurant",
+          "breakfast_restaurant",
+          "diner",
+          "cafe",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "http://harryscafekatella.com/"
+      },
+      "status": "pending"
+    },
+    {
       "content_hash": "",
       "deals": [],
       "error": "No promotion text found",
-      "extraction_version": 5,
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "2ab2145e288da258c57c",
       "page": {
@@ -102834,6 +102840,98 @@
     {
       "content_hash": "",
       "deals": [],
+      "error": "No promotion text found",
+      "extraction_version": 6,
+      "fetch_mode": "static",
+      "key": "3022f70a27235294cea5",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "page_text",
+        "label": "Website specials",
+        "url": "https://www.hereandthere.coffee/"
+      },
+      "restaurant": {
+        "address": "12885 Beach Blvd Ste 26, Stanton, CA 90680, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Stanton",
+        "google_maps_url": "https://maps.google.com/?cid=9415135349808717355&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "18:00",
+              "open": "07:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "18:00",
+              "open": "07:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "18:00",
+              "open": "07:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "18:00",
+              "open": "07:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "18:00",
+              "open": "07:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "18:00",
+              "open": "07:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "18:00",
+              "open": "07:00"
+            }
+          ]
+        },
+        "latitude": 33.774978,
+        "longitude": -117.9943627,
+        "name": "Here&There Coffee",
+        "phone": "(714) 372-1154",
+        "place_id": "ChIJATmmUXcp3YARK16SlbdHqYI",
+        "primary_type": "coffee_shop",
+        "specials_checked_at": "2026-12-17T19:15:26Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "https://www.hereandthere.coffee/"
+          }
+        ],
+        "types": [
+          "coffee_shop",
+          "cafe",
+          "bakery",
+          "food_store",
+          "food",
+          "point_of_interest",
+          "store",
+          "establishment"
+        ],
+        "website_url": "https://www.hereandthere.coffee/"
+      },
+      "status": "fetch_failed"
+    },
+    {
+      "content_hash": "",
+      "deals": [],
       "error": "RuntimeError: [Errno 104] Connection reset by peer",
       "extraction_version": 5,
       "fetch_mode": "static",
@@ -103047,6 +103145,121 @@
     {
       "content_hash": "",
       "deals": [],
+      "extracted_at": "2026-11-16T23:31:43Z",
+      "extraction_version": 5,
+      "fetch_mode": "visual",
+      "key": "a7f05d2d01c7ffab9a07",
+      "model": "gemini-3.5-flash-lite",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "page_text",
+        "label": "Website specials",
+        "url": "http://www.holemole.com/"
+      },
+      "rejected_candidates": [],
+      "restaurant": {
+        "address": "17491 Beach Blvd, Huntington Beach, CA 92647, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Huntington Beach",
+        "google_maps_url": "https://maps.google.com/?cid=5041947249053250982&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ]
+        },
+        "latitude": 33.7086721,
+        "longitude": -117.98949580000001,
+        "name": "Hol\u00e9 Mol\u00e9",
+        "phone": "(714) 841-3474",
+        "place_id": "ChIJiY_04-0m3YARprUTRE-Y-EU",
+        "primary_type": "mexican_restaurant",
+        "specials_checked_at": "2026-10-15T18:35:41Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "http://www.holemole.com/"
+          }
+        ],
+        "types": [
+          "mexican_restaurant",
+          "fast_food_restaurant",
+          "restaurant",
+          "point_of_interest",
+          "food",
+          "establishment"
+        ],
+        "website_url": "http://www.holemole.com/"
+      },
+      "status": "no_deals",
+      "visual_assets": [
+        {
+          "byte_size": 402401,
+          "content_hash": "acabb6c8412836056e847d672605df8ffe083372073b071658de409ae4b5195b",
+          "mime_type": "image/png",
+          "url": "https://holemole.com/wp-content/uploads/2025/03/burrito.png"
+        },
+        {
+          "byte_size": 468628,
+          "content_hash": "8c86f666fdc690f489713fa2b9e0869ab1c8c83dedee20c2af154d8152d46bcf",
+          "mime_type": "image/png",
+          "url": "https://holemole.com/wp-content/uploads/2025/03/holeMole-cevitch.png"
+        },
+        {
+          "byte_size": 1216420,
+          "content_hash": "856ecd34f72362e5f1117bfd6465cca1179e36a6797f6bc5895acba8d24938cb",
+          "mime_type": "image/png",
+          "url": "https://holemole.com/wp-content/uploads/2025/03/holeMole_TacoBox-937x1024.png"
+        }
+      ],
+      "visual_checked_at": "2026-11-16T23:31:43Z",
+      "visual_hash": "4a87cadb4eb863a46e27753fce83ae0328a05ee7ca3f4342de4997d5e69356ef",
+      "visual_status": "no_deals"
+    },
+    {
+      "content_hash": "",
+      "deals": [],
       "extracted_at": "2026-11-21T20:42:58Z",
       "extraction_version": 5,
       "fetch_mode": "visual",
@@ -103157,121 +103370,6 @@
         }
       ],
       "visual_checked_at": "2026-11-21T20:42:58Z",
-      "visual_hash": "4a87cadb4eb863a46e27753fce83ae0328a05ee7ca3f4342de4997d5e69356ef",
-      "visual_status": "no_deals"
-    },
-    {
-      "content_hash": "",
-      "deals": [],
-      "extracted_at": "2026-11-16T23:31:43Z",
-      "extraction_version": 5,
-      "fetch_mode": "visual",
-      "key": "a7f05d2d01c7ffab9a07",
-      "model": "gemini-3.5-flash-lite",
-      "page": {
-        "confidence": "medium",
-        "discovered_via": "page_text",
-        "label": "Website specials",
-        "url": "http://www.holemole.com/"
-      },
-      "rejected_candidates": [],
-      "restaurant": {
-        "address": "17491 Beach Blvd, Huntington Beach, CA 92647, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Huntington Beach",
-        "google_maps_url": "https://maps.google.com/?cid=5041947249053250982&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "22:00",
-              "open": "09:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "22:00",
-              "open": "09:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "22:00",
-              "open": "09:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "22:00",
-              "open": "09:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "22:00",
-              "open": "09:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "22:00",
-              "open": "09:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "22:00",
-              "open": "09:00"
-            }
-          ]
-        },
-        "latitude": 33.7086721,
-        "longitude": -117.98949580000001,
-        "name": "Hol\u00e9 Mol\u00e9",
-        "phone": "(714) 841-3474",
-        "place_id": "ChIJiY_04-0m3YARprUTRE-Y-EU",
-        "primary_type": "mexican_restaurant",
-        "specials_checked_at": "2026-10-15T18:35:41Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "medium",
-            "discovered_via": "page_text",
-            "label": "Website specials",
-            "url": "http://www.holemole.com/"
-          }
-        ],
-        "types": [
-          "mexican_restaurant",
-          "fast_food_restaurant",
-          "restaurant",
-          "point_of_interest",
-          "food",
-          "establishment"
-        ],
-        "website_url": "http://www.holemole.com/"
-      },
-      "status": "no_deals",
-      "visual_assets": [
-        {
-          "byte_size": 402401,
-          "content_hash": "acabb6c8412836056e847d672605df8ffe083372073b071658de409ae4b5195b",
-          "mime_type": "image/png",
-          "url": "https://holemole.com/wp-content/uploads/2025/03/burrito.png"
-        },
-        {
-          "byte_size": 468628,
-          "content_hash": "8c86f666fdc690f489713fa2b9e0869ab1c8c83dedee20c2af154d8152d46bcf",
-          "mime_type": "image/png",
-          "url": "https://holemole.com/wp-content/uploads/2025/03/holeMole-cevitch.png"
-        },
-        {
-          "byte_size": 1216420,
-          "content_hash": "856ecd34f72362e5f1117bfd6465cca1179e36a6797f6bc5895acba8d24938cb",
-          "mime_type": "image/png",
-          "url": "https://holemole.com/wp-content/uploads/2025/03/holeMole_TacoBox-937x1024.png"
-        }
-      ],
-      "visual_checked_at": "2026-11-16T23:31:43Z",
       "visual_hash": "4a87cadb4eb863a46e27753fce83ae0328a05ee7ca3f4342de4997d5e69356ef",
       "visual_status": "no_deals"
     },
@@ -103797,7 +103895,7 @@
       "content_hash": "",
       "deals": [],
       "error": "No promotion text found",
-      "extraction_version": 5,
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "ab5b74865f8748b7416c",
       "page": {
@@ -103876,8 +103974,8 @@
           "cafe",
           "food_store",
           "food",
-          "store",
           "point_of_interest",
+          "store",
           "establishment"
         ],
         "website_url": "https://humanitycoffeenb.com/"
@@ -104995,20 +105093,18 @@
       "status": "ok"
     },
     {
-      "content_hash": "81c5c3ba87cfee023d59944402c3e10835f834f4824eadfb5e97b1b1e4f037f8",
+      "content_hash": "",
       "deals": [],
-      "extracted_at": "2026-11-24T23:39:27Z",
-      "extraction_version": 5,
-      "fetch_mode": "visual",
+      "error": "RuntimeError: <urlopen error timed out>",
+      "extraction_version": 6,
+      "fetch_mode": "static",
       "key": "68af568849ddd597ebcc",
-      "model": "gemini-3.5-flash-lite",
       "page": {
         "confidence": "medium",
         "discovered_via": "site_link",
         "label": "JoJo Special",
         "url": "http://www.jojocakes.net/categories/jojo-special"
       },
-      "rejected_candidates": [],
       "restaurant": {
         "address": "17165 Newhope St #G, Fountain Valley, CA 92708, USA",
         "business_status": "OPERATIONAL",
@@ -105088,46 +105184,21 @@
         ],
         "website_url": "http://www.jojocakes.net/content/about-us"
       },
-      "status": "no_deals",
-      "visual_assets": [
-        {
-          "byte_size": 200773,
-          "content_hash": "977995864b91a277d692434b5f4661622de22ec1b79256078d203b7d429f3949",
-          "mime_type": "image/png",
-          "url": "http://www.jojocakes.net/sites/default/files/images/3400WMaywood92704.png"
-        },
-        {
-          "byte_size": 382260,
-          "content_hash": "f2b3e91286543ed92c54887d5bfcb9d6a04bd16bc93bda499bd35fac18172ed8",
-          "mime_type": "image/jpeg",
-          "url": "http://www.jojocakes.net/sites/default/files/images/jojo-red-heart.jpg"
-        },
-        {
-          "byte_size": 92947,
-          "content_hash": "68b714bae659b186bcc48ece55cc0e0e7489bad58f73632e71336d52a991867d",
-          "mime_type": "image/jpeg",
-          "url": "http://www.jojocakes.net/sites/default/files/images/kitchen.jpg"
-        }
-      ],
-      "visual_checked_at": "2026-11-24T23:39:27Z",
-      "visual_hash": "48bc9e8aab7c329a0978294389a033d75c642b415669840ffd05e698f5447833",
-      "visual_status": "no_deals"
+      "status": "fetch_failed"
     },
     {
-      "content_hash": "c80d239316098875890260d0583199915444f994632f85abfbc7e8551b1757fd",
+      "content_hash": "",
       "deals": [],
-      "extracted_at": "2026-11-25T23:17:03Z",
-      "extraction_version": 5,
-      "fetch_mode": "visual",
+      "error": "RuntimeError: <urlopen error timed out>",
+      "extraction_version": 6,
+      "fetch_mode": "static",
       "key": "151630e98d5f28a84747",
-      "model": "gemini-3.5-flash-lite",
       "page": {
         "confidence": "medium",
         "discovered_via": "page_text",
         "label": "Website specials",
         "url": "http://www.jojocakes.net/content/about-us"
       },
-      "rejected_candidates": [],
       "restaurant": {
         "address": "17165 Newhope St #G, Fountain Valley, CA 92708, USA",
         "business_status": "OPERATIONAL",
@@ -105207,46 +105278,21 @@
         ],
         "website_url": "http://www.jojocakes.net/content/about-us"
       },
-      "status": "no_deals",
-      "visual_assets": [
-        {
-          "byte_size": 200773,
-          "content_hash": "977995864b91a277d692434b5f4661622de22ec1b79256078d203b7d429f3949",
-          "mime_type": "image/png",
-          "url": "http://www.jojocakes.net/sites/default/files/images/3400WMaywood92704.png"
-        },
-        {
-          "byte_size": 382260,
-          "content_hash": "f2b3e91286543ed92c54887d5bfcb9d6a04bd16bc93bda499bd35fac18172ed8",
-          "mime_type": "image/jpeg",
-          "url": "http://www.jojocakes.net/sites/default/files/images/jojo-red-heart.jpg"
-        },
-        {
-          "byte_size": 92947,
-          "content_hash": "68b714bae659b186bcc48ece55cc0e0e7489bad58f73632e71336d52a991867d",
-          "mime_type": "image/jpeg",
-          "url": "http://www.jojocakes.net/sites/default/files/images/kitchen.jpg"
-        }
-      ],
-      "visual_checked_at": "2026-11-25T23:17:03Z",
-      "visual_hash": "48bc9e8aab7c329a0978294389a033d75c642b415669840ffd05e698f5447833",
-      "visual_status": "no_deals"
+      "status": "fetch_failed"
     },
     {
-      "content_hash": "124adc67744e097521f1be7aa98b23f67b2c5dd8982ce4017d7035e9082a5adc",
+      "content_hash": "",
       "deals": [],
-      "extracted_at": "2026-11-29T21:56:18Z",
-      "extraction_version": 5,
-      "fetch_mode": "visual",
+      "error": "No promotion text found",
+      "extraction_version": 6,
+      "fetch_mode": "static",
       "key": "e44277f186fbb593ed82",
-      "model": "gemini-3.5-flash-lite",
       "page": {
         "confidence": "medium",
         "discovered_via": "site_link",
         "label": "SPECIAL ROLLS",
         "url": "https://www.izakayahondaya.com/home/fountian-valley/"
       },
-      "rejected_candidates": [],
       "restaurant": {
         "address": "18450 Brookhurst St, Fountain Valley, CA 92708, USA",
         "business_status": "OPERATIONAL",
@@ -105325,30 +105371,7 @@
         ],
         "website_url": "https://www.izakayahondaya.com/home/fountian-valley/"
       },
-      "status": "no_deals",
-      "visual_assets": [
-        {
-          "byte_size": 1213673,
-          "content_hash": "363c3e75375bde5f00777071692f1f0579f28ba25e50226658967ba24566ffe1",
-          "mime_type": "image/jpeg",
-          "url": "https://www.izakayahondaya.com/wp-content/uploads/2021/05/hondaya_sns.jpg"
-        },
-        {
-          "byte_size": 17936,
-          "content_hash": "89bad2a7d1cb1b967a423caeda947e7a50a21e17f75f89010b3ceb956be6a6fe",
-          "mime_type": "image/png",
-          "url": "https://www.izakayahondaya.com/wp-content/uploads/2021/05/hondaya_toplogo_white.png"
-        },
-        {
-          "byte_size": 12979,
-          "content_hash": "5d5faf0720c9224024ccadbfd20100333a5085217a6b1a3ad3c577a1500a238b",
-          "mime_type": "image/png",
-          "url": "https://www.izakayahondaya.com/wp-content/uploads/2021/06/KAPPO_toplogo_blackbg.png"
-        }
-      ],
-      "visual_checked_at": "2026-11-29T21:56:18Z",
-      "visual_hash": "0e482cc04696eafa47a3b2faa79f95b613670c521f42fcaede53ad790d4a2c9d",
-      "visual_status": "no_deals"
+      "status": "fetch_failed"
     },
     {
       "content_hash": "40797b2faeec40b395e014ef055814950b0ed9a5df5c691b140aa17f5f505a45",
@@ -107997,7 +108020,7 @@
       "content_hash": "",
       "deals": [],
       "error": "No promotion text found",
-      "extraction_version": 5,
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "24445a926816b528695a",
       "page": {
@@ -108092,14 +108115,14 @@
         "types": [
           "restaurant",
           "brunch_restaurant",
-          "breakfast_restaurant",
-          "seafood_restaurant",
-          "cafe",
           "fish_and_chips_restaurant",
+          "seafood_restaurant",
+          "breakfast_restaurant",
           "british_restaurant",
+          "cafe",
+          "bar",
           "american_restaurant",
           "european_restaurant",
-          "bar",
           "food",
           "point_of_interest",
           "establishment"
@@ -108112,7 +108135,7 @@
       "content_hash": "",
       "deals": [],
       "error": "No promotion text found",
-      "extraction_version": 5,
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "c53d937bd012e3892dd7",
       "page": {
@@ -108207,14 +108230,14 @@
         "types": [
           "restaurant",
           "brunch_restaurant",
-          "breakfast_restaurant",
-          "seafood_restaurant",
-          "cafe",
           "fish_and_chips_restaurant",
+          "seafood_restaurant",
+          "breakfast_restaurant",
           "british_restaurant",
+          "cafe",
+          "bar",
           "american_restaurant",
           "european_restaurant",
-          "bar",
           "food",
           "point_of_interest",
           "establishment"
@@ -108838,7 +108861,7 @@
       "content_hash": "",
       "deals": [],
       "error": "No promotion text found",
-      "extraction_version": 5,
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "1d53bd30e88d5def8b14",
       "page": {
@@ -111161,7 +111184,7 @@
       "content_hash": "",
       "deals": [],
       "error": "No promotion text found",
-      "extraction_version": 5,
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "40cf42562924ec180695",
       "page": {
@@ -114409,97 +114432,6 @@
       "error": "No promotion text found",
       "extraction_version": 6,
       "fetch_mode": "static",
-      "key": "fa127fac1bbe427c6279",
-      "page": {
-        "confidence": "medium",
-        "discovered_via": "page_text",
-        "label": "Website specials",
-        "url": "http://originaltommys.com/"
-      },
-      "restaurant": {
-        "address": "9024 Recreation Cir, Fountain Valley, CA 92708, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Fountain Valley",
-        "google_maps_url": "https://maps.google.com/?cid=14975526925663692327&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "01:00",
-              "open": "09:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "00:00",
-              "open": "09:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "01:00",
-              "open": "09:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "00:00",
-              "open": "09:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "00:00",
-              "open": "09:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "00:00",
-              "open": "09:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "00:00",
-              "open": "09:00"
-            }
-          ]
-        },
-        "latitude": 33.7164983,
-        "longitude": -117.97118859999999,
-        "name": "Original Tommy's",
-        "phone": "(714) 842-6141",
-        "place_id": "ChIJ46nghgIn3YARJ2Z7KGXC088",
-        "primary_type": "hamburger_restaurant",
-        "specials_checked_at": "2026-11-20T21:56:10Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "medium",
-            "discovered_via": "page_text",
-            "label": "Website specials",
-            "url": "http://originaltommys.com/"
-          }
-        ],
-        "types": [
-          "hamburger_restaurant",
-          "fast_food_restaurant",
-          "american_restaurant",
-          "restaurant",
-          "food",
-          "point_of_interest",
-          "establishment"
-        ],
-        "website_url": "http://originaltommys.com/"
-      },
-      "status": "fetch_failed"
-    },
-    {
-      "content_hash": "",
-      "deals": [],
-      "error": "No promotion text found",
-      "extraction_version": 6,
-      "fetch_mode": "static",
       "key": "a222cd104ee37f23c30a",
       "page": {
         "confidence": "medium",
@@ -114563,6 +114495,97 @@
         "place_id": "ChIJ3xCIeKgo3YARuyKG9sl_rwA",
         "primary_type": "hamburger_restaurant",
         "specials_checked_at": "2026-11-26T23:14:40Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "http://originaltommys.com/"
+          }
+        ],
+        "types": [
+          "hamburger_restaurant",
+          "fast_food_restaurant",
+          "american_restaurant",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "http://originaltommys.com/"
+      },
+      "status": "fetch_failed"
+    },
+    {
+      "content_hash": "",
+      "deals": [],
+      "error": "No promotion text found",
+      "extraction_version": 6,
+      "fetch_mode": "static",
+      "key": "fa127fac1bbe427c6279",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "page_text",
+        "label": "Website specials",
+        "url": "http://originaltommys.com/"
+      },
+      "restaurant": {
+        "address": "9024 Recreation Cir, Fountain Valley, CA 92708, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Fountain Valley",
+        "google_maps_url": "https://maps.google.com/?cid=14975526925663692327&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "01:00",
+              "open": "09:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "00:00",
+              "open": "09:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "01:00",
+              "open": "09:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "00:00",
+              "open": "09:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "00:00",
+              "open": "09:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "00:00",
+              "open": "09:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "00:00",
+              "open": "09:00"
+            }
+          ]
+        },
+        "latitude": 33.7164983,
+        "longitude": -117.97118859999999,
+        "name": "Original Tommy's",
+        "phone": "(714) 842-6141",
+        "place_id": "ChIJ46nghgIn3YARJ2Z7KGXC088",
+        "primary_type": "hamburger_restaurant",
+        "specials_checked_at": "2026-11-20T21:56:10Z",
         "specials_discovery_version": 4,
         "specials_pages": [
           {
@@ -115082,8 +115105,8 @@
     {
       "content_hash": "",
       "deals": [],
-      "error": "RuntimeError: HTTP Error 522: <none>",
-      "extraction_version": 5,
+      "error": "No promotion text found",
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "1be0155996aeca4afae5",
       "page": {
@@ -115841,7 +115864,7 @@
       "content_hash": "",
       "deals": [],
       "error": "No promotion text found",
-      "extraction_version": 5,
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "91e5280dae07b3803f76",
       "page": {
@@ -115947,7 +115970,7 @@
       "content_hash": "",
       "deals": [],
       "error": "No promotion text found",
-      "extraction_version": 5,
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "0a436d00dc0b587ff807",
       "page": {
@@ -117772,7 +117795,7 @@
       "content_hash": "",
       "deals": [],
       "error": "No promotion text found",
-      "extraction_version": 5,
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "6cdd544095883238057f",
       "page": {
@@ -119336,7 +119359,7 @@
       "content_hash": "",
       "deals": [],
       "error": "No promotion text found",
-      "extraction_version": 5,
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "eda4970085d223d19559",
       "page": {
@@ -119400,7 +119423,7 @@
         "phone": "(714) 846-4700",
         "place_id": "ChIJWZHWWrol3YARxQZTkTprA6I",
         "primary_type": "american_restaurant",
-        "specials_checked_at": "2026-10-15T18:35:41Z",
+        "specials_checked_at": "2026-11-19T22:24:26Z",
         "specials_discovery_version": 4,
         "specials_pages": [
           {
@@ -119431,12 +119454,12 @@
         "types": [
           "american_restaurant",
           "brunch_restaurant",
-          "wine_bar",
-          "gastropub",
           "cocktail_bar",
+          "gastropub",
+          "wine_bar",
+          "bar",
           "restaurant",
           "food",
-          "bar",
           "point_of_interest",
           "establishment"
         ],
@@ -119448,7 +119471,7 @@
       "content_hash": "",
       "deals": [],
       "error": "No promotion text found",
-      "extraction_version": 5,
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "fac3400830abc310c0ba",
       "page": {
@@ -119512,7 +119535,7 @@
         "phone": "(714) 846-4700",
         "place_id": "ChIJWZHWWrol3YARxQZTkTprA6I",
         "primary_type": "american_restaurant",
-        "specials_checked_at": "2026-10-15T18:35:41Z",
+        "specials_checked_at": "2026-11-19T22:24:26Z",
         "specials_discovery_version": 4,
         "specials_pages": [
           {
@@ -119543,12 +119566,12 @@
         "types": [
           "american_restaurant",
           "brunch_restaurant",
-          "wine_bar",
-          "gastropub",
           "cocktail_bar",
+          "gastropub",
+          "wine_bar",
+          "bar",
           "restaurant",
           "food",
-          "bar",
           "point_of_interest",
           "establishment"
         ],
@@ -122756,7 +122779,7 @@
       "content_hash": "",
       "deals": [],
       "error": "No promotion text found",
-      "extraction_version": 5,
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "859850850b8738565a11",
       "page": {
@@ -124299,20 +124322,18 @@
       "status": "no_deals"
     },
     {
-      "content_hash": "a7b6748bab26a7990eea93f02a56c9f462f4716693c394f6d4c7d1c091ba089c",
+      "content_hash": "",
       "deals": [],
-      "extracted_at": "2026-12-02T12:39:01Z",
-      "extraction_version": 5,
-      "fetch_mode": "visual",
+      "error": "No promotion text found",
+      "extraction_version": 6,
+      "fetch_mode": "static",
       "key": "93619113bba7677908b0",
-      "model": "gemini-3.5-flash-lite",
       "page": {
         "confidence": "medium",
         "discovered_via": "page_text",
         "label": "Website specials",
         "url": "http://www.sushionfire.com/"
       },
-      "rejected_candidates": [],
       "restaurant": {
         "address": "301 Main St #103, Huntington Beach, CA 92648, USA",
         "business_status": "OPERATIONAL",
@@ -124388,30 +124409,7 @@
         ],
         "website_url": "http://www.sushionfire.com/"
       },
-      "status": "no_deals",
-      "visual_assets": [
-        {
-          "byte_size": 35320,
-          "content_hash": "0d50f82908aef5a997f35f784b179bfb399bee492df8b51bb4e71f5e2974d7fb",
-          "mime_type": "image/png",
-          "url": "https://www.sushionfire.com/images/cropped-Logo_2-192x192.png"
-        },
-        {
-          "byte_size": 2266,
-          "content_hash": "4aaa1a4d5c6610d61096e2658f2d9ec66baa857260547bbe0f9d4b32264f5d15",
-          "mime_type": "image/png",
-          "url": "https://www.sushionfire.com/images/cropped-Logo_2-32x32.png"
-        },
-        {
-          "byte_size": 5330,
-          "content_hash": "14f4faa07b92d52a7eb18df4530c5d77ecd662bc7ad32b5c3b6b2cd53434f347",
-          "mime_type": "image/png",
-          "url": "https://www.sushionfire.com/images/icon_B.png"
-        }
-      ],
-      "visual_checked_at": "2026-12-02T12:39:01Z",
-      "visual_hash": "600e500bbdde3eada14f2f9d228edb10cca8285eb1c518e5bcc6c01c166870ae",
-      "visual_status": "no_deals"
+      "status": "fetch_failed"
     },
     {
       "content_hash": "0be6373c405c3ba5f67e95dd8bddf065be997e5c499004781e6c1c990067701d",
@@ -126835,7 +126833,7 @@
     {
       "content_hash": "",
       "deals": [],
-      "error": "RuntimeError: The read operation timed out",
+      "error": "No promotion text found",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "81a32c84a2f7d002f4da",
@@ -127021,7 +127019,7 @@
       "content_hash": "",
       "deals": [],
       "error": "No promotion text found",
-      "extraction_version": 5,
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "2f82ff5e8067ecf112ea",
       "page": {
@@ -127236,20 +127234,18 @@
       "status": "ok"
     },
     {
-      "content_hash": "75a3ac0fcc2cf668d71bfc7a08651891f7bc838ab9a86ac161603a162fe8aeec",
+      "content_hash": "",
       "deals": [],
-      "extracted_at": "2026-11-29T21:56:28Z",
-      "extraction_version": 5,
-      "fetch_mode": "visual",
+      "error": "No promotion text found",
+      "extraction_version": 6,
+      "fetch_mode": "static",
       "key": "f48d3292b7f50228e21d",
-      "model": "gemini-3.5-flash-lite",
       "page": {
         "confidence": "medium",
         "discovered_via": "page_text",
         "label": "Website specials",
         "url": "https://thaipepper.net/"
       },
-      "rejected_candidates": [],
       "restaurant": {
         "address": "18023 Beach Blvd, Huntington Beach, CA 92648, USA",
         "business_status": "OPERATIONAL",
@@ -127338,30 +127334,7 @@
         ],
         "website_url": "https://thaipepper.net/"
       },
-      "status": "no_deals",
-      "visual_assets": [
-        {
-          "byte_size": 143085,
-          "content_hash": "18c07aa1054331d1f73650cdaa54f5e53b3bcd46e6d1073f5479e58208057e72",
-          "mime_type": "image/jpeg",
-          "url": "https://thaipepper.net/wp-content/uploads/2023/09/labor.jpg"
-        },
-        {
-          "byte_size": 5226,
-          "content_hash": "f3965d7718ffd0c038f323e09e2717f08ea729e1639c067e529f46c6c2d8bed5",
-          "mime_type": "image/png",
-          "url": "https://thaipepper.net/wp-content/plugins/ultimate-elementor/assets/img/ghost.png"
-        },
-        {
-          "byte_size": 4431,
-          "content_hash": "1eba40ffd2f4d4945ce4f04c69a5aec1706993c0185c4b5d02cc0dac10d6ce1d",
-          "mime_type": "image/png",
-          "url": "https://thaipepper.net/wp-content/plugins/ultimate-elementor/assets/img/gift.png"
-        }
-      ],
-      "visual_checked_at": "2026-11-29T21:56:28Z",
-      "visual_hash": "617f5a52592355c808a026f5dfc00b865df1c1a20e11e3a665305e48bfeda471",
-      "visual_status": "no_deals"
+      "status": "fetch_failed"
     },
     {
       "content_hash": "b368ceb393d4b205cfa649ec3cbe008c125bf55728b06af7da7852d785172a63",
@@ -129768,7 +129741,7 @@
       "content_hash": "",
       "deals": [],
       "error": "No promotion text found",
-      "extraction_version": 5,
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "cab9b5dc1ac0b80b6dbf",
       "page": {
@@ -130129,8 +130102,8 @@
     {
       "content_hash": "",
       "deals": [],
-      "error": "RuntimeError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
-      "extraction_version": 5,
+      "error": "No promotion text found",
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "d75f78e1b582af1e6ec2",
       "page": {
@@ -131336,50 +131309,18 @@
       "status": "pending"
     },
     {
-      "content_hash": "5caba409f5efd7c0ad9b7850f1b9852008ad217af9a26bf2c0fc3b88a5e73808",
-      "deals": [
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday",
-            "saturday",
-            "sunday"
-          ],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "Happy hour bites and sips"
-          ],
-          "source_evidence": [
-            "MONDAY TO SUNDAY",
-            "2:30 PM - 5:00 PM",
-            "HAPPY HOUR",
-            "HAPPY HOUR BITES & SIPS DAILY."
-          ],
-          "summary": "Happy Hour Bites & Sips Daily",
-          "time_window": "2:30 PM - 5:00 PM",
-          "valid_through": null
-        }
-      ],
-      "extracted_at": "2026-11-29T21:56:39Z",
-      "extraction_version": 5,
-      "fetch_mode": "visual",
+      "content_hash": "",
+      "deals": [],
+      "error": "No promotion text found",
+      "extraction_version": 6,
+      "fetch_mode": "static",
       "key": "d6d51934ab343b5e541e",
-      "model": "gemini-3.5-flash-lite",
       "page": {
         "confidence": "medium",
         "discovered_via": "site_link",
         "label": "News & Specials",
         "url": "https://www.wilmaspatio.com/news-specials/"
       },
-      "rejected_candidates": [],
       "restaurant": {
         "address": "203 Marine Ave, Newport Beach, CA 92662, USA",
         "business_status": "OPERATIONAL",
@@ -131456,30 +131397,7 @@
         ],
         "website_url": "http://www.wilmaspatio.com/"
       },
-      "status": "ok",
-      "visual_assets": [
-        {
-          "byte_size": 55331,
-          "content_hash": "0a9589efdc10c6746b20d36efe168165e2573699056e8a43cab44cede5fb9c62",
-          "mime_type": "image/png",
-          "url": "https://www.wilmaspatio.com/wp-content/uploads/2026/01/Yellow-and-White-Simple-Happy-Hour-Instagram-Post-240x300.png"
-        },
-        {
-          "byte_size": 63130,
-          "content_hash": "46731a8f5146b14f3fa909daad5fda06352a0eb741ef2d1ffbdbefd9869b2ec0",
-          "mime_type": "image/png",
-          "url": "https://www.wilmaspatio.com/wp-content/uploads/2026/01/Yellow-and-White-Simple-Happy-Hour-Instagram-Post-uai-258x323.png"
-        },
-        {
-          "byte_size": 1433845,
-          "content_hash": "793ed3f7e3876cf69920288b320e33a0e288d8c9e1e01ae6f4f5bd8b46150484",
-          "mime_type": "image/png",
-          "url": "https://www.wilmaspatio.com/wp-content/uploads/2026/01/Yellow-and-White-Simple-Happy-Hour-Instagram-Post.png"
-        }
-      ],
-      "visual_checked_at": "2026-11-29T21:56:39Z",
-      "visual_hash": "e15b186d508915f8d21c5ce0b525b2324d372bce2bdf307767a98b8d79f16c8a",
-      "visual_status": "verified"
+      "status": "fetch_failed"
     },
     {
       "content_hash": "43aad7f73f96bf3367a299a6c5b08a27a83757e58a42a776b6ca978a14f57715",
@@ -131600,7 +131518,7 @@
       "content_hash": "",
       "deals": [],
       "error": "No promotion text found",
-      "extraction_version": 5,
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "0f29f3b1bd3c14a30c16",
       "page": {
@@ -133471,104 +133389,6 @@
         ]
       },
       "url": "https://www.campusjax.com/weekday-specials"
-    },
-    {
-      "city": "Costa Mesa",
-      "location": {
-        "address": "1870 Harbor Blvd Second Level, Costa Mesa, CA 92627, USA",
-        "business_status": "OPERATIONAL",
-        "google_maps_url": "https://maps.google.com/?cid=7139973431767252856&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "02:00",
-              "open": "11:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "23:00",
-              "open": "11:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "02:00",
-              "open": "10:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "00:00",
-              "open": "11:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "00:00",
-              "open": "11:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "00:00",
-              "open": "11:00"
-            }
-          ]
-        },
-        "latitude": 33.6425997,
-        "longitude": -117.9181264,
-        "phone": "(949) 612-2349",
-        "place_id": "ChIJzyWFaRXf3IAReL82ygFIFmM"
-      },
-      "name": "Casa de Onda",
-      "notes": "AI-extracted from an official restaurant page; source evidence checked",
-      "options": {
-        "ai_extracted": true,
-        "static_deals": [
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "Casa Margarita: $10",
-              "La Crema Chardonnay: $9",
-              "Alias Cabernet Sauvignon: $9",
-              "Elote Corn Riblets: $10",
-              "Onda Nachos: $9 (protein add-ons available)",
-              "Dine-in and bar area only"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "Monday through Friday, 4:00 to 6:00 pm",
-              "Casa Margarita \u2013 $10",
-              "La Crema Chardonnay \u2013 $9",
-              "Alias Cabernet Sauvignon \u2013 $9",
-              "Elote Corn Riblets \u2013 $10"
-            ],
-            "summary": "Onda Hour Happy Hour: Weekday drinks and bites from $9 to $10",
-            "time_window": "Mon-Fri, 4:00pm-6pm:00 pm",
-            "valid_through": null
-          }
-        ]
-      },
-      "url": "https://casadeondarestaurant.com/happy-hour/"
     },
     {
       "city": "Costa Mesa",
@@ -136212,98 +136032,6 @@
       "url": "https://www.islandsrestaurants.com/menu/happy-hour/"
     },
     {
-      "city": "Costa Mesa",
-      "location": {
-        "address": "745 W 19th St Ste b, Costa Mesa, CA 92627, USA",
-        "business_status": "OPERATIONAL",
-        "google_maps_url": "https://maps.google.com/?cid=14684051447708196191&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "21:00",
-              "open": "05:30"
-            }
-          ],
-          "monday": [
-            {
-              "close": "21:00",
-              "open": "05:30"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "21:00",
-              "open": "05:30"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "21:00",
-              "open": "05:30"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "21:00",
-              "open": "05:30"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "21:00",
-              "open": "05:30"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "21:00",
-              "open": "05:30"
-            }
-          ]
-        },
-        "latitude": 33.6431383,
-        "longitude": -117.9297037,
-        "phone": "(949) 722-8513",
-        "place_id": "ChIJZQBi6Xkg3YARXx01BP46yMs"
-      },
-      "name": "Jugos Acapulco",
-      "notes": "AI-extracted from an official restaurant page; source evidence checked",
-      "options": {
-        "ai_extracted": true,
-        "static_deals": [
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday",
-              "saturday",
-              "sunday"
-            ],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "Options: Bacon or Ham or Hotdog Links or Chorizo"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "EVERYDAY*: Breakfast Burrito",
-              "*From 6am to 11am: Includes a FREE 16oz drink or coffee."
-            ],
-            "summary": "Breakfast Burrito with Free 16oz Drink or Coffee",
-            "time_window": "06:00 - 11:00",
-            "valid_through": null
-          }
-        ]
-      },
-      "url": "https://www.jugosacapulco.com/daily-specials/"
-    },
-    {
       "city": "Newport Beach",
       "location": {
         "address": "803 Dove St, Newport Beach, CA 92660, USA",
@@ -136733,147 +136461,6 @@
         ]
       },
       "url": "https://lighthousenb.com/wp-content/uploads/2024/06/LH-Happy-Hour-JUNE2024.pdf"
-    },
-    {
-      "city": "Newport Beach",
-      "location": {
-        "address": "2801 West Coast Hwy, Newport Beach, CA 92663, USA",
-        "business_status": "OPERATIONAL",
-        "google_maps_url": "https://maps.google.com/?cid=3089260228579932592&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "21:30",
-              "open": "16:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "21:00",
-              "open": "16:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "21:30",
-              "open": "11:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "21:00",
-              "open": "16:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "21:00",
-              "open": "16:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "21:00",
-              "open": "16:00"
-            }
-          ]
-        },
-        "latitude": 33.6199808,
-        "longitude": -117.925045,
-        "phone": "(949) 720-1800",
-        "place_id": "ChIJVVXlgAcg3YARsLk_b89B3yo"
-      },
-      "name": "Louie's By The Bay",
-      "notes": "AI-extracted from an official restaurant page; source evidence checked",
-      "options": {
-        "ai_extracted": true,
-        "static_deals": [
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday",
-              "saturday",
-              "sunday"
-            ],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink",
-              "general"
-            ],
-            "details": [
-              "Offered in the bar area (dine in only)",
-              "Not Available On Holidays"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "Happy Hour 7 Days a Week",
-              "4 PM - 6 PM"
-            ],
-            "summary": "Happy Hour 7 Days a Week",
-            "time_window": "4 PM - 6 PM",
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [
-              "wednesday"
-            ],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink",
-              "general"
-            ],
-            "details": [
-              "Offered in the bar area (dine in only)",
-              "Not Available On Holidays"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "Wed. All Night Happy Hour",
-              "4 PM - Close"
-            ],
-            "summary": "Wed. All Night Happy Hour",
-            "time_window": "4 PM - Close",
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [
-              "thursday"
-            ],
-            "applies_month_days": [],
-            "categories": [
-              "drink"
-            ],
-            "details": [
-              "Louie's Late Night"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "Louie's Late Night!",
-              "50% Off Wines by the Glass",
-              "25% Off Wine Bottles",
-              "Every Thursday after 8 PM"
-            ],
-            "summary": "50% Off Wines by the Glass & 25% Off Wine Bottles",
-            "time_window": "8 PM - close",
-            "valid_through": null
-          }
-        ]
-      },
-      "url": "https://louiesnewport.com/menu-happy-hour.html"
     },
     {
       "city": "Newport Beach",
@@ -138547,95 +138134,6 @@
         ]
       },
       "url": "https://www.newport-landing.com/menus/happy-hour/"
-    },
-    {
-      "city": "Seal Beach",
-      "location": {
-        "address": "140 Main St, Seal Beach, CA 90740, USA",
-        "business_status": "OPERATIONAL",
-        "google_maps_url": "https://maps.google.com/?cid=8913357448073451363&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "00:00",
-              "open": "12:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "22:00",
-              "open": "12:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "00:00",
-              "open": "09:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "23:00",
-              "open": "09:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "22:00",
-              "open": "12:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "22:00",
-              "open": "12:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "22:00",
-              "open": "12:00"
-            }
-          ]
-        },
-        "latitude": 33.7409861,
-        "longitude": -118.1047766,
-        "phone": "(562) 430-0631",
-        "place_id": "ChIJ18lDDfsv3YARYxeAwF-bsns"
-      },
-      "name": "O'Malley's On Main",
-      "notes": "AI-extracted from an official restaurant page; source evidence checked",
-      "options": {
-        "ai_extracted": true,
-        "static_deals": [
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "Get $2 off all appetizers and bar drinks."
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "Get $2 off all appetizers and bar drinks Mon thru Fri from 4PM to 6PM."
-            ],
-            "summary": "$2 off all appetizers and bar drinks during Happy Hour",
-            "time_window": "16:00 - 18:00",
-            "valid_through": null
-          }
-        ]
-      },
-      "url": "http://www.omalleyssealbeach.com/"
     },
     {
       "city": "Seal Beach",
@@ -141964,251 +141462,6 @@
         ]
       },
       "url": "https://www.pizzadorohb.com/lunch-specials"
-    },
-    {
-      "city": "Huntington Beach",
-      "location": {
-        "address": "16821 Algonquin St, Huntington Beach, CA 92649, USA",
-        "business_status": "OPERATIONAL",
-        "google_maps_url": "https://maps.google.com/?cid=11674292558364870341&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "21:00",
-              "open": "16:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "21:00",
-              "open": "16:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "21:00",
-              "open": "16:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "21:00",
-              "open": "10:30"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "21:00",
-              "open": "16:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "21:00",
-              "open": "16:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "21:00",
-              "open": "16:00"
-            }
-          ]
-        },
-        "latitude": 33.7175194,
-        "longitude": -118.05144999999999,
-        "phone": "(714) 846-4700",
-        "place_id": "ChIJWZHWWrol3YARxQZTkTprA6I"
-      },
-      "name": "Red Table Restaurant",
-      "notes": "AI-extracted from an official restaurant page; source evidence checked",
-      "options": {
-        "ai_extracted": true,
-        "static_deals": [
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [
-              "tuesday"
-            ],
-            "applies_month_days": [],
-            "categories": [
-              "food"
-            ],
-            "details": [
-              "Choice of Steak, Chicken, or Pork Chorizo with onions and cilantro on corn tortillas with side of lime and salsa"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "TACO TUESDAY",
-              "$5.00"
-            ],
-            "summary": "Tacos for $5.00",
-            "time_window": null,
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [
-              "wednesday"
-            ],
-            "applies_month_days": [],
-            "categories": [
-              "drink"
-            ],
-            "details": [
-              "Dine-in only"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "WINE WEDNESDAY",
-              "50% off all wine bottles (dine-in only)"
-            ],
-            "summary": "50% off all wine bottles",
-            "time_window": null,
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [],
-            "applies_month_days": [],
-            "categories": [
-              "food"
-            ],
-            "details": [
-              "5 oz. filet mignon, mashed potatoes, seasonal veggies, choice of peppercorn or garlic butter sauce"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "FILLET SPECIAL",
-              "$35.00"
-            ],
-            "summary": "Fillet Special for $35.00",
-            "time_window": null,
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [
-              "thursday"
-            ],
-            "applies_month_days": [],
-            "categories": [
-              "drink"
-            ],
-            "details": [
-              "Dine-in only"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "THIRSTY THURSDAY",
-              "50% off all beer (dine-in only)"
-            ],
-            "summary": "50% off all beer",
-            "time_window": null,
-            "valid_through": null
-          }
-        ]
-      },
-      "url": "https://redtablerestaurants.com/daily-specials/"
-    },
-    {
-      "city": "Huntington Beach",
-      "location": {
-        "address": "16821 Algonquin St, Huntington Beach, CA 92649, USA",
-        "business_status": "OPERATIONAL",
-        "google_maps_url": "https://maps.google.com/?cid=11674292558364870341&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "21:00",
-              "open": "16:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "21:00",
-              "open": "16:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "21:00",
-              "open": "16:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "21:00",
-              "open": "10:30"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "21:00",
-              "open": "16:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "21:00",
-              "open": "16:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "21:00",
-              "open": "16:00"
-            }
-          ]
-        },
-        "latitude": 33.7175194,
-        "longitude": -118.05144999999999,
-        "phone": "(714) 846-4700",
-        "place_id": "ChIJWZHWWrol3YARxQZTkTprA6I"
-      },
-      "name": "Red Table Restaurant",
-      "notes": "AI-extracted from an official restaurant page; source evidence checked",
-      "options": {
-        "ai_extracted": true,
-        "static_deals": [
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday",
-              "saturday",
-              "sunday"
-            ],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "Red Table Fries $8.00",
-              "Cajun Fries $8.00",
-              "Truffle Fries $9.00",
-              "Simple Slider $10.00",
-              "Meatball Slider $9.00",
-              "Poke Poquito $13.00",
-              "Cup Tomato Bisque $7.00",
-              "Chicken Lettuce Cups $12.00"
-            ],
-            "pauses": [],
-            "source_evidence": [
-              "Happy Hour",
-              "( 4 - 6 pm daily )"
-            ],
-            "summary": "Happy Hour: Discounted bites and drinks ($7-$13, $2 off beers)",
-            "time_window": "( 4 - 6 pm daily )",
-            "valid_through": null
-          }
-        ]
-      },
-      "url": "https://redtablerestaurants.com/happy-hour/"
     },
     {
       "city": "Huntington Beach",
@@ -147229,98 +146482,6 @@
         ]
       },
       "url": "https://locations.cinnabon.com/ca/westminster/2052-westminster-mall?utm_source=google&utm_medium=organic&utm_campaign=locations_partner"
-    },
-    {
-      "city": "Costa Mesa",
-      "location": {
-        "address": "1866 Newport Blvd, Costa Mesa, CA 92627, USA",
-        "business_status": "OPERATIONAL",
-        "google_maps_url": "https://maps.google.com/?cid=7161784674822344647&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ]
-        },
-        "latitude": 33.642255999999996,
-        "longitude": -117.917139,
-        "phone": "(949) 650-8080",
-        "place_id": "ChIJDws44o7f3IARx0-fjDfFY2M"
-      },
-      "name": "Darbari Persian Grill",
-      "notes": "AI-extracted from official restaurant visual media; strict source evidence checked",
-      "options": {
-        "ai_extracted": true,
-        "static_deals": [
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [],
-            "applies_month_days": [],
-            "categories": [
-              "food"
-            ],
-            "details": [
-              "Two Beef Koobideh (4 Skewers)",
-              "Two Boneless Chicken Kabob",
-              "Includes basmati saffron rice and charbroiled tomato and garden salad",
-              "Lunch or Dinner",
-              "Take out Only",
-              "One Coupon Per Order",
-              "Not Valid with any other offer or discount",
-              "No Cash Value"
-            ],
-            "source_evidence": [
-              "Family-Style Take Out $75.99",
-              "Two Beef Koobideh (4 Skewers)",
-              "Two Boneless Chicken Kabob",
-              "With basmati saffron rice and charbroiled tomato and garden salad.",
-              "Lunch or Dinner. Take out Only."
-            ],
-            "summary": "Family-Style Take Out Special for $75.99",
-            "time_window": null,
-            "valid_through": null
-          }
-        ]
-      },
-      "url": "https://darbarigrill.com/specials/"
     },
     {
       "city": "Westminster",
@@ -152577,99 +151738,6 @@
       "url": "https://locations.wendys.com/united-states/ca/huntington-beach/16082-goldenwest-st?utm_source=Yext&utm_medium=Google_My_Business&utm_campaign=Local_Search"
     },
     {
-      "city": "Newport Beach",
-      "location": {
-        "address": "203 Marine Ave, Newport Beach, CA 92662, USA",
-        "business_status": "OPERATIONAL",
-        "google_maps_url": "https://maps.google.com/?cid=9091179569919029298&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "21:00",
-              "open": "08:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "20:30",
-              "open": "08:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "21:00",
-              "open": "08:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "20:30",
-              "open": "08:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "20:30",
-              "open": "08:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "20:30",
-              "open": "08:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "20:30",
-              "open": "08:00"
-            }
-          ]
-        },
-        "latitude": 33.605934999999995,
-        "longitude": -117.89003799999999,
-        "phone": "(949) 675-5542",
-        "place_id": "ChIJi7b1V2_g3IARMvBP1qZbKn4"
-      },
-      "name": "Wilma's Patio Restaurant",
-      "notes": "AI-extracted from official restaurant visual media; strict source evidence checked",
-      "options": {
-        "ai_extracted": true,
-        "static_deals": [
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday",
-              "saturday",
-              "sunday"
-            ],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "Happy hour bites and sips"
-            ],
-            "source_evidence": [
-              "MONDAY TO SUNDAY",
-              "2:30 PM - 5:00 PM",
-              "HAPPY HOUR",
-              "HAPPY HOUR BITES & SIPS DAILY."
-            ],
-            "summary": "Happy Hour Bites & Sips Daily",
-            "time_window": "2:30 PM - 5:00 PM",
-            "valid_through": null
-          }
-        ]
-      },
-      "url": "https://www.wilmaspatio.com/news-specials/"
-    },
-    {
       "city": "Huntington Beach",
       "location": {
         "address": "9059 Adams Ave, Huntington Beach, CA 92646, USA",
@@ -152765,20 +151833,20 @@
     }
   ],
   "summary": {
-    "candidate_pages": 1054,
-    "failed_pages": 245,
-    "pending_pages": 214,
-    "processed_pages": 595,
-    "published_deals": 409,
-    "published_sources": 181,
+    "candidate_pages": 1060,
+    "failed_pages": 270,
+    "pending_pages": 213,
+    "processed_pages": 577,
+    "published_deals": 396,
+    "published_sources": 173,
     "render_attempts": 8,
     "rendered_pages": 3,
     "reported_pages": 0,
-    "visual_assets_checked": 10,
+    "visual_assets_checked": 12,
     "visual_attempts": 4,
     "visual_cache_hits": 0,
-    "visual_candidates": 261,
-    "visual_deals": 38,
-    "visual_pages": 16
+    "visual_candidates": 249,
+    "visual_deals": 36,
+    "visual_pages": 14
   }
 }
