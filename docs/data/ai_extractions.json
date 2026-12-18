@@ -1,6 +1,6 @@
 {
   "extraction_version": 6,
-  "generated_at": "2026-12-17T19:30:02Z",
+  "generated_at": "2026-12-18T19:21:59Z",
   "model": "gemini-3.5-flash-lite",
   "pages": [
     {
@@ -130,20 +130,18 @@
       "status": "ok"
     },
     {
-      "content_hash": "511b000a6e623c314d586f555ba2807b49bb6e1d3a6a38e00b108ab163645b20",
+      "content_hash": "4c6a7694402fa27162e24e72ec8d259190a9d106ad6833f54bdbbec9d4be3814",
       "deals": [],
-      "extracted_at": "2026-12-05T22:00:55Z",
-      "extraction_version": 5,
+      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "e17edbbd3bea2368385f",
-      "model": "gemini-3.5-flash-lite",
       "page": {
         "confidence": "high",
         "discovered_via": "site_link",
         "label": "View Special Offers",
         "url": "https://www.balboabayresort.com/deals"
       },
-      "rejected_candidates": [],
       "restaurant": {
         "address": "1221 West Coast Hwy, Newport Beach, CA 92663, USA",
         "business_status": "OPERATIONAL",
@@ -255,7 +253,7 @@
         ],
         "website_url": "http://www.balboabayresort.com/"
       },
-      "status": "no_deals"
+      "status": "extract_failed"
     },
     {
       "content_hash": "1c09a60a37daa3d67a2c00fc469941145980577580718b970595de869139cb4f",
@@ -380,20 +378,18 @@
       "status": "no_deals"
     },
     {
-      "content_hash": "511b000a6e623c314d586f555ba2807b49bb6e1d3a6a38e00b108ab163645b20",
+      "content_hash": "4c6a7694402fa27162e24e72ec8d259190a9d106ad6833f54bdbbec9d4be3814",
       "deals": [],
-      "extracted_at": "2026-12-05T22:01:03Z",
-      "extraction_version": 5,
+      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+      "extraction_version": 6,
       "fetch_mode": "static",
       "key": "12fc41d51398c0471051",
-      "model": "gemini-3.5-flash-lite",
       "page": {
         "confidence": "high",
         "discovered_via": "site_link",
         "label": "Black Friday / Cyber Monday",
         "url": "https://www.balboabayresort.com/deals/early-black-friday"
       },
-      "rejected_candidates": [],
       "restaurant": {
         "address": "1221 West Coast Hwy, Newport Beach, CA 92663, USA",
         "business_status": "OPERATIONAL",
@@ -505,7 +501,7 @@
         ],
         "website_url": "http://www.balboabayresort.com/"
       },
-      "status": "no_deals"
+      "status": "extract_failed"
     },
     {
       "content_hash": "",
@@ -1036,6 +1032,1006 @@
       "status": "ok"
     },
     {
+      "content_hash": "26a0e305cf6a41bac3d4f4ff9320a53b17f1b61ce8c7d1356e4e7f476a39e21d",
+      "deals": [],
+      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+      "extraction_version": 6,
+      "fetch_mode": "static",
+      "key": "e2510b3949fb00053c18",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "known_path",
+        "label": "Daily Specials",
+        "url": "http://anjoypho.us/daily-specials"
+      },
+      "restaurant": {
+        "address": "12910 Harbor Blvd, Garden Grove, CA 92840, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=5136631410273686739&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "21:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "21:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7747861,
+        "longitude": -117.91725559999999,
+        "name": "Anjoy Pho",
+        "phone": "(657) 251-0100",
+        "place_id": "ChIJddEKjiLZ3IAR0xR6dw37SEc",
+        "primary_type": "vietnamese_restaurant",
+        "specials_checked_at": "2026-12-18T19:13:01Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Daily Specials",
+            "url": "http://anjoypho.us/daily-specials"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Dailyspecials",
+            "url": "http://anjoypho.us/dailyspecials"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Deals",
+            "url": "http://anjoypho.us/deals"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Happy Hour",
+            "url": "http://anjoypho.us/happy-hour"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Promotions",
+            "url": "http://anjoypho.us/promotions"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Specials",
+            "url": "http://anjoypho.us/specials"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Weekday Lunch",
+            "url": "http://anjoypho.us/weekday-lunch"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Weekday Specials",
+            "url": "http://anjoypho.us/weekday-specials"
+          }
+        ],
+        "types": [
+          "vietnamese_restaurant",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "http://anjoypho.us/"
+      },
+      "status": "extract_failed"
+    },
+    {
+      "content_hash": "26a0e305cf6a41bac3d4f4ff9320a53b17f1b61ce8c7d1356e4e7f476a39e21d",
+      "deals": [],
+      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+      "extraction_version": 6,
+      "fetch_mode": "static",
+      "key": "4f949a502c3524ce9c72",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "known_path",
+        "label": "Dailyspecials",
+        "url": "http://anjoypho.us/dailyspecials"
+      },
+      "restaurant": {
+        "address": "12910 Harbor Blvd, Garden Grove, CA 92840, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=5136631410273686739&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "21:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "21:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7747861,
+        "longitude": -117.91725559999999,
+        "name": "Anjoy Pho",
+        "phone": "(657) 251-0100",
+        "place_id": "ChIJddEKjiLZ3IAR0xR6dw37SEc",
+        "primary_type": "vietnamese_restaurant",
+        "specials_checked_at": "2026-12-18T19:13:01Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Daily Specials",
+            "url": "http://anjoypho.us/daily-specials"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Dailyspecials",
+            "url": "http://anjoypho.us/dailyspecials"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Deals",
+            "url": "http://anjoypho.us/deals"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Happy Hour",
+            "url": "http://anjoypho.us/happy-hour"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Promotions",
+            "url": "http://anjoypho.us/promotions"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Specials",
+            "url": "http://anjoypho.us/specials"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Weekday Lunch",
+            "url": "http://anjoypho.us/weekday-lunch"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Weekday Specials",
+            "url": "http://anjoypho.us/weekday-specials"
+          }
+        ],
+        "types": [
+          "vietnamese_restaurant",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "http://anjoypho.us/"
+      },
+      "status": "extract_failed"
+    },
+    {
+      "content_hash": "26a0e305cf6a41bac3d4f4ff9320a53b17f1b61ce8c7d1356e4e7f476a39e21d",
+      "deals": [],
+      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+      "extraction_version": 6,
+      "fetch_mode": "static",
+      "key": "c0a392b43f068c36825e",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "known_path",
+        "label": "Deals",
+        "url": "http://anjoypho.us/deals"
+      },
+      "restaurant": {
+        "address": "12910 Harbor Blvd, Garden Grove, CA 92840, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=5136631410273686739&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "21:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "21:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7747861,
+        "longitude": -117.91725559999999,
+        "name": "Anjoy Pho",
+        "phone": "(657) 251-0100",
+        "place_id": "ChIJddEKjiLZ3IAR0xR6dw37SEc",
+        "primary_type": "vietnamese_restaurant",
+        "specials_checked_at": "2026-12-18T19:13:01Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Daily Specials",
+            "url": "http://anjoypho.us/daily-specials"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Dailyspecials",
+            "url": "http://anjoypho.us/dailyspecials"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Deals",
+            "url": "http://anjoypho.us/deals"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Happy Hour",
+            "url": "http://anjoypho.us/happy-hour"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Promotions",
+            "url": "http://anjoypho.us/promotions"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Specials",
+            "url": "http://anjoypho.us/specials"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Weekday Lunch",
+            "url": "http://anjoypho.us/weekday-lunch"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Weekday Specials",
+            "url": "http://anjoypho.us/weekday-specials"
+          }
+        ],
+        "types": [
+          "vietnamese_restaurant",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "http://anjoypho.us/"
+      },
+      "status": "extract_failed"
+    },
+    {
+      "content_hash": "26a0e305cf6a41bac3d4f4ff9320a53b17f1b61ce8c7d1356e4e7f476a39e21d",
+      "deals": [],
+      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+      "extraction_version": 6,
+      "fetch_mode": "static",
+      "key": "a924de2a960d88715dd8",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "known_path",
+        "label": "Happy Hour",
+        "url": "http://anjoypho.us/happy-hour"
+      },
+      "restaurant": {
+        "address": "12910 Harbor Blvd, Garden Grove, CA 92840, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=5136631410273686739&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "21:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "21:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7747861,
+        "longitude": -117.91725559999999,
+        "name": "Anjoy Pho",
+        "phone": "(657) 251-0100",
+        "place_id": "ChIJddEKjiLZ3IAR0xR6dw37SEc",
+        "primary_type": "vietnamese_restaurant",
+        "specials_checked_at": "2026-12-18T19:13:01Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Daily Specials",
+            "url": "http://anjoypho.us/daily-specials"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Dailyspecials",
+            "url": "http://anjoypho.us/dailyspecials"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Deals",
+            "url": "http://anjoypho.us/deals"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Happy Hour",
+            "url": "http://anjoypho.us/happy-hour"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Promotions",
+            "url": "http://anjoypho.us/promotions"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Specials",
+            "url": "http://anjoypho.us/specials"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Weekday Lunch",
+            "url": "http://anjoypho.us/weekday-lunch"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Weekday Specials",
+            "url": "http://anjoypho.us/weekday-specials"
+          }
+        ],
+        "types": [
+          "vietnamese_restaurant",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "http://anjoypho.us/"
+      },
+      "status": "extract_failed"
+    },
+    {
+      "content_hash": "26a0e305cf6a41bac3d4f4ff9320a53b17f1b61ce8c7d1356e4e7f476a39e21d",
+      "deals": [],
+      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+      "extraction_version": 6,
+      "fetch_mode": "static",
+      "key": "dffb49c4e32dfda6bd8e",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "known_path",
+        "label": "Promotions",
+        "url": "http://anjoypho.us/promotions"
+      },
+      "restaurant": {
+        "address": "12910 Harbor Blvd, Garden Grove, CA 92840, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=5136631410273686739&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "21:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "21:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7747861,
+        "longitude": -117.91725559999999,
+        "name": "Anjoy Pho",
+        "phone": "(657) 251-0100",
+        "place_id": "ChIJddEKjiLZ3IAR0xR6dw37SEc",
+        "primary_type": "vietnamese_restaurant",
+        "specials_checked_at": "2026-12-18T19:13:01Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Daily Specials",
+            "url": "http://anjoypho.us/daily-specials"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Dailyspecials",
+            "url": "http://anjoypho.us/dailyspecials"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Deals",
+            "url": "http://anjoypho.us/deals"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Happy Hour",
+            "url": "http://anjoypho.us/happy-hour"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Promotions",
+            "url": "http://anjoypho.us/promotions"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Specials",
+            "url": "http://anjoypho.us/specials"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Weekday Lunch",
+            "url": "http://anjoypho.us/weekday-lunch"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Weekday Specials",
+            "url": "http://anjoypho.us/weekday-specials"
+          }
+        ],
+        "types": [
+          "vietnamese_restaurant",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "http://anjoypho.us/"
+      },
+      "status": "extract_failed"
+    },
+    {
+      "content_hash": "26a0e305cf6a41bac3d4f4ff9320a53b17f1b61ce8c7d1356e4e7f476a39e21d",
+      "deals": [],
+      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+      "extraction_version": 6,
+      "fetch_mode": "static",
+      "key": "79106a3fc7db2c9bc1e4",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "known_path",
+        "label": "Specials",
+        "url": "http://anjoypho.us/specials"
+      },
+      "restaurant": {
+        "address": "12910 Harbor Blvd, Garden Grove, CA 92840, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=5136631410273686739&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "21:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "21:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7747861,
+        "longitude": -117.91725559999999,
+        "name": "Anjoy Pho",
+        "phone": "(657) 251-0100",
+        "place_id": "ChIJddEKjiLZ3IAR0xR6dw37SEc",
+        "primary_type": "vietnamese_restaurant",
+        "specials_checked_at": "2026-12-18T19:13:01Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Daily Specials",
+            "url": "http://anjoypho.us/daily-specials"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Dailyspecials",
+            "url": "http://anjoypho.us/dailyspecials"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Deals",
+            "url": "http://anjoypho.us/deals"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Happy Hour",
+            "url": "http://anjoypho.us/happy-hour"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Promotions",
+            "url": "http://anjoypho.us/promotions"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Specials",
+            "url": "http://anjoypho.us/specials"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Weekday Lunch",
+            "url": "http://anjoypho.us/weekday-lunch"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Weekday Specials",
+            "url": "http://anjoypho.us/weekday-specials"
+          }
+        ],
+        "types": [
+          "vietnamese_restaurant",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "http://anjoypho.us/"
+      },
+      "status": "extract_failed"
+    },
+    {
+      "content_hash": "26a0e305cf6a41bac3d4f4ff9320a53b17f1b61ce8c7d1356e4e7f476a39e21d",
+      "deals": [],
+      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+      "extraction_version": 6,
+      "fetch_mode": "static",
+      "key": "72c392b169a203aaac7c",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "known_path",
+        "label": "Weekday Lunch",
+        "url": "http://anjoypho.us/weekday-lunch"
+      },
+      "restaurant": {
+        "address": "12910 Harbor Blvd, Garden Grove, CA 92840, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=5136631410273686739&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "21:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "21:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7747861,
+        "longitude": -117.91725559999999,
+        "name": "Anjoy Pho",
+        "phone": "(657) 251-0100",
+        "place_id": "ChIJddEKjiLZ3IAR0xR6dw37SEc",
+        "primary_type": "vietnamese_restaurant",
+        "specials_checked_at": "2026-12-18T19:13:01Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Daily Specials",
+            "url": "http://anjoypho.us/daily-specials"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Dailyspecials",
+            "url": "http://anjoypho.us/dailyspecials"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Deals",
+            "url": "http://anjoypho.us/deals"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Happy Hour",
+            "url": "http://anjoypho.us/happy-hour"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Promotions",
+            "url": "http://anjoypho.us/promotions"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Specials",
+            "url": "http://anjoypho.us/specials"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Weekday Lunch",
+            "url": "http://anjoypho.us/weekday-lunch"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Weekday Specials",
+            "url": "http://anjoypho.us/weekday-specials"
+          }
+        ],
+        "types": [
+          "vietnamese_restaurant",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "http://anjoypho.us/"
+      },
+      "status": "extract_failed"
+    },
+    {
+      "content_hash": "26a0e305cf6a41bac3d4f4ff9320a53b17f1b61ce8c7d1356e4e7f476a39e21d",
+      "deals": [],
+      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+      "extraction_version": 6,
+      "fetch_mode": "static",
+      "key": "21b99f20ddab0efb0bb5",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "known_path",
+        "label": "Weekday Specials",
+        "url": "http://anjoypho.us/weekday-specials"
+      },
+      "restaurant": {
+        "address": "12910 Harbor Blvd, Garden Grove, CA 92840, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=5136631410273686739&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "21:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "21:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7747861,
+        "longitude": -117.91725559999999,
+        "name": "Anjoy Pho",
+        "phone": "(657) 251-0100",
+        "place_id": "ChIJddEKjiLZ3IAR0xR6dw37SEc",
+        "primary_type": "vietnamese_restaurant",
+        "specials_checked_at": "2026-12-18T19:13:01Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Daily Specials",
+            "url": "http://anjoypho.us/daily-specials"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Dailyspecials",
+            "url": "http://anjoypho.us/dailyspecials"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Deals",
+            "url": "http://anjoypho.us/deals"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Happy Hour",
+            "url": "http://anjoypho.us/happy-hour"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Promotions",
+            "url": "http://anjoypho.us/promotions"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Specials",
+            "url": "http://anjoypho.us/specials"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Weekday Lunch",
+            "url": "http://anjoypho.us/weekday-lunch"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "known_path",
+            "label": "Weekday Specials",
+            "url": "http://anjoypho.us/weekday-specials"
+          }
+        ],
+        "types": [
+          "vietnamese_restaurant",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "http://anjoypho.us/"
+      },
+      "status": "extract_failed"
+    },
+    {
       "content_hash": "",
       "deals": [],
       "extracted_at": "2026-10-23T18:42:45Z",
@@ -1157,9 +2153,9 @@
       "visual_status": "no_deals"
     },
     {
-      "content_hash": "",
+      "content_hash": "56700f0b51dba8d807053ef47dbe7d99c322699573b986892930a4372d670105",
       "deals": [],
-      "error": "RuntimeError: <urlopen error timed out>",
+      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "72407795aecfb58840ea",
@@ -1251,10 +2247,10 @@
         ],
         "website_url": "https://astrabean.com/"
       },
-      "status": "fetch_failed"
+      "status": "extract_failed"
     },
     {
-      "content_hash": "c51d0c9a59d44aee826287f69ba44b1d99b1ef32d3976ba1172a324211dcb50d",
+      "content_hash": "c6911060a8dc15b112c33f71b55b0d85b3d7654ad334865ab45294b01f413b38",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -1310,7 +2306,7 @@
           ],
           "wednesday": [
             {
-              "close": "00:00",
+              "close": "02:00",
               "open": "15:00"
             }
           ]
@@ -1363,21 +2359,15 @@
         ],
         "types": [
           "asian_fusion_restaurant",
-          "lounge_bar",
-          "brunch_restaurant",
-          "asian_restaurant",
-          "tea_house",
-          "fusion_restaurant",
           "sports_bar",
-          "coffee_shop",
-          "cafe",
+          "fusion_restaurant",
+          "asian_restaurant",
+          "lounge_bar",
           "night_club",
           "bar",
-          "food_store",
-          "store",
           "restaurant",
-          "point_of_interest",
           "food",
+          "point_of_interest",
           "establishment"
         ],
         "website_url": "http://aumbeerhouse.com/"
@@ -1385,7 +2375,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "0d9d05f3cf2701cd48c6adb4e41afb05e510293cacd03ae267c52e2e8f0280d0",
+      "content_hash": "c51d0c9a59d44aee826287f69ba44b1d99b1ef32d3976ba1172a324211dcb50d",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -1441,7 +2431,7 @@
           ],
           "wednesday": [
             {
-              "close": "00:00",
+              "close": "02:00",
               "open": "15:00"
             }
           ]
@@ -1494,21 +2484,15 @@
         ],
         "types": [
           "asian_fusion_restaurant",
-          "lounge_bar",
-          "brunch_restaurant",
-          "asian_restaurant",
-          "tea_house",
-          "fusion_restaurant",
           "sports_bar",
-          "coffee_shop",
-          "cafe",
+          "fusion_restaurant",
+          "asian_restaurant",
+          "lounge_bar",
           "night_club",
           "bar",
-          "food_store",
-          "store",
           "restaurant",
-          "point_of_interest",
           "food",
+          "point_of_interest",
           "establishment"
         ],
         "website_url": "http://aumbeerhouse.com/"
@@ -1516,7 +2500,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "0d9d05f3cf2701cd48c6adb4e41afb05e510293cacd03ae267c52e2e8f0280d0",
+      "content_hash": "c51d0c9a59d44aee826287f69ba44b1d99b1ef32d3976ba1172a324211dcb50d",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -1572,7 +2556,7 @@
           ],
           "wednesday": [
             {
-              "close": "00:00",
+              "close": "02:00",
               "open": "15:00"
             }
           ]
@@ -1625,21 +2609,15 @@
         ],
         "types": [
           "asian_fusion_restaurant",
-          "lounge_bar",
-          "brunch_restaurant",
-          "asian_restaurant",
-          "tea_house",
-          "fusion_restaurant",
           "sports_bar",
-          "coffee_shop",
-          "cafe",
+          "fusion_restaurant",
+          "asian_restaurant",
+          "lounge_bar",
           "night_club",
           "bar",
-          "food_store",
-          "store",
           "restaurant",
-          "point_of_interest",
           "food",
+          "point_of_interest",
           "establishment"
         ],
         "website_url": "http://aumbeerhouse.com/"
@@ -1647,7 +2625,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "c51d0c9a59d44aee826287f69ba44b1d99b1ef32d3976ba1172a324211dcb50d",
+      "content_hash": "c6911060a8dc15b112c33f71b55b0d85b3d7654ad334865ab45294b01f413b38",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -1703,7 +2681,7 @@
           ],
           "wednesday": [
             {
-              "close": "00:00",
+              "close": "02:00",
               "open": "15:00"
             }
           ]
@@ -1756,21 +2734,15 @@
         ],
         "types": [
           "asian_fusion_restaurant",
-          "lounge_bar",
-          "brunch_restaurant",
-          "asian_restaurant",
-          "tea_house",
-          "fusion_restaurant",
           "sports_bar",
-          "coffee_shop",
-          "cafe",
+          "fusion_restaurant",
+          "asian_restaurant",
+          "lounge_bar",
           "night_club",
           "bar",
-          "food_store",
-          "store",
           "restaurant",
-          "point_of_interest",
           "food",
+          "point_of_interest",
           "establishment"
         ],
         "website_url": "http://aumbeerhouse.com/"
@@ -3047,9 +4019,9 @@
       "status": "no_deals"
     },
     {
-      "content_hash": "",
+      "content_hash": "a8ca512cb4afdc13fee298f02aa5f2c93358fb141fdbc5e96f976cb469409aed",
       "deals": [],
-      "error": "No promotion text found",
+      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "61f8cc083f29a9103739",
@@ -3173,12 +4145,12 @@
         ],
         "website_url": "http://www.sharkeez.net/newport-beach/"
       },
-      "status": "fetch_failed"
+      "status": "extract_failed"
     },
     {
-      "content_hash": "",
+      "content_hash": "57c928e32335deb099f04580e92d203982dc11e6bf98726cea70f237d4bd39b9",
       "deals": [],
-      "error": "No promotion text found",
+      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "55a4b2b97ca9de45ca16",
@@ -3302,12 +4274,12 @@
         ],
         "website_url": "http://www.sharkeez.net/newport-beach/"
       },
-      "status": "fetch_failed"
+      "status": "extract_failed"
     },
     {
-      "content_hash": "",
+      "content_hash": "69fb3b3d1ce71e178fe162c675d5934bdc53006ad114251c11968d839bb12e36",
       "deals": [],
-      "error": "No promotion text found",
+      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "6fd618955c95ee54f353",
@@ -3431,12 +4403,12 @@
         ],
         "website_url": "http://www.sharkeez.net/newport-beach/"
       },
-      "status": "fetch_failed"
+      "status": "extract_failed"
     },
     {
-      "content_hash": "",
+      "content_hash": "d7907ee59f1676bde04cb57de95c4ad61934bc8e197f3c3a0e456fe8a171896c",
       "deals": [],
-      "error": "No promotion text found",
+      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "c936bf044bee7124259c",
@@ -3560,12 +4532,12 @@
         ],
         "website_url": "http://www.sharkeez.net/newport-beach/"
       },
-      "status": "fetch_failed"
+      "status": "extract_failed"
     },
     {
-      "content_hash": "",
+      "content_hash": "c95d8a190d99dec1c24a217a258d230b2665e5818ae47f8043c5fb7411673f9d",
       "deals": [],
-      "error": "No promotion text found",
+      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "9dbcc93ac1881d393191",
@@ -3689,12 +4661,12 @@
         ],
         "website_url": "http://www.sharkeez.net/newport-beach/"
       },
-      "status": "fetch_failed"
+      "status": "extract_failed"
     },
     {
-      "content_hash": "",
+      "content_hash": "4326b7c7c96f22d313d88e70651238504fd5f4abedee5c02ebec90f224a1cff1",
       "deals": [],
-      "error": "No promotion text found",
+      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "68fc732cbf8f35f5ba96",
@@ -3818,7 +4790,7 @@
         ],
         "website_url": "http://www.sharkeez.net/newport-beach/"
       },
-      "status": "fetch_failed"
+      "status": "extract_failed"
     },
     {
       "content_hash": "",
@@ -3963,9 +4935,9 @@
       "visual_status": "no_deals"
     },
     {
-      "content_hash": "",
+      "content_hash": "f36600a1ae974a5076013dfa89ed685ec2522d86f8d80a8a800682b8864d7d87",
       "deals": [],
-      "error": "No promotion text found",
+      "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "2903cb4aeca64178047c",
@@ -4057,7 +5029,7 @@
         ],
         "website_url": "https://www.baripastaandpizza.com/"
       },
-      "status": "fetch_failed"
+      "status": "extract_failed"
     },
     {
       "content_hash": "979a2cd78eb19e680f0dac095a6205e1bebfbc811ae5ccf554720d05708402fe",
@@ -14855,7 +15827,7 @@
     {
       "content_hash": "",
       "deals": [],
-      "error": "No promotion text found",
+      "error": "RuntimeError: <urlopen error timed out>",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "461741170d0c888a66b4",
@@ -25370,101 +26342,6 @@
     {
       "content_hash": "c32982a630915653374eb56a8ce64dbb97224c7369431fe1055f19e2caab0874",
       "deals": [],
-      "extracted_at": "2026-09-16T23:28:43Z",
-      "extraction_version": 5,
-      "fetch_mode": "static",
-      "key": "d0e83d6f35f2d64417eb",
-      "model": "gemini-3.5-flash-lite",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "sitemap",
-        "label": "Specials",
-        "url": "https://www.dutchbros.com/support/articles/how-do-your-promotions-work/"
-      },
-      "rejected_candidates": [],
-      "restaurant": {
-        "address": "17954 Magnolia St, Fountain Valley, CA 92708, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Fountain Valley",
-        "google_maps_url": "https://maps.google.com/?cid=10698460486970481242&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "23:00",
-              "open": "05:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "22:00",
-              "open": "05:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "23:00",
-              "open": "05:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "22:00",
-              "open": "05:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "22:00",
-              "open": "05:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "22:00",
-              "open": "05:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "22:00",
-              "open": "05:00"
-            }
-          ]
-        },
-        "latitude": 33.701770599999996,
-        "longitude": -117.97108329999999,
-        "name": "Dutch Bros Coffee",
-        "phone": "(877) 899-2767",
-        "place_id": "ChIJpVe5kGcn3YARWpptSSGReJQ",
-        "primary_type": "coffee_shop",
-        "specials_checked_at": "2026-09-16T23:26:37Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.dutchbros.com/support/articles/how-do-your-promotions-work/"
-          }
-        ],
-        "types": [
-          "coffee_shop",
-          "juice_shop",
-          "tea_house",
-          "cafe",
-          "food_store",
-          "store",
-          "food",
-          "point_of_interest",
-          "establishment"
-        ],
-        "website_url": "https://www.dutchbros.com/locations/ca/fountain-valley/17954-magnolia-st?y_source=1_MTAxNTkwMDg2Ny03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
-      },
-      "status": "no_deals"
-    },
-    {
-      "content_hash": "c32982a630915653374eb56a8ce64dbb97224c7369431fe1055f19e2caab0874",
-      "deals": [],
       "extracted_at": "2026-09-16T23:28:50Z",
       "extraction_version": 5,
       "fetch_mode": "static",
@@ -25554,6 +26431,101 @@
           "establishment"
         ],
         "website_url": "https://www.dutchbros.com/locations/ca/fountain-valley/9067-warner-ave?y_source=1_MTAzNzk0NDM3OC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+      },
+      "status": "no_deals"
+    },
+    {
+      "content_hash": "c32982a630915653374eb56a8ce64dbb97224c7369431fe1055f19e2caab0874",
+      "deals": [],
+      "extracted_at": "2026-09-16T23:28:43Z",
+      "extraction_version": 5,
+      "fetch_mode": "static",
+      "key": "d0e83d6f35f2d64417eb",
+      "model": "gemini-3.5-flash-lite",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "sitemap",
+        "label": "Specials",
+        "url": "https://www.dutchbros.com/support/articles/how-do-your-promotions-work/"
+      },
+      "rejected_candidates": [],
+      "restaurant": {
+        "address": "17954 Magnolia St, Fountain Valley, CA 92708, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Fountain Valley",
+        "google_maps_url": "https://maps.google.com/?cid=10698460486970481242&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "23:00",
+              "open": "05:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "22:00",
+              "open": "05:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "23:00",
+              "open": "05:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "22:00",
+              "open": "05:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "22:00",
+              "open": "05:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "22:00",
+              "open": "05:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "22:00",
+              "open": "05:00"
+            }
+          ]
+        },
+        "latitude": 33.701770599999996,
+        "longitude": -117.97108329999999,
+        "name": "Dutch Bros Coffee",
+        "phone": "(877) 899-2767",
+        "place_id": "ChIJpVe5kGcn3YARWpptSSGReJQ",
+        "primary_type": "coffee_shop",
+        "specials_checked_at": "2026-09-16T23:26:37Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.dutchbros.com/support/articles/how-do-your-promotions-work/"
+          }
+        ],
+        "types": [
+          "coffee_shop",
+          "juice_shop",
+          "tea_house",
+          "cafe",
+          "food_store",
+          "store",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "https://www.dutchbros.com/locations/ca/fountain-valley/17954-magnolia-st?y_source=1_MTAxNTkwMDg2Ny03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
       },
       "status": "no_deals"
     },
@@ -33894,7 +34866,7 @@
     {
       "content_hash": "",
       "deals": [],
-      "error": "No promotion text found",
+      "error": "RuntimeError: <urlopen error timed out>",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "7703c9f37c7a956054e2",
@@ -35656,9 +36628,9 @@
         "types": [
           "pizza_restaurant",
           "pizza_delivery",
-          "fast_food_restaurant",
           "meal_delivery",
           "food_delivery",
+          "fast_food_restaurant",
           "meal_takeaway",
           "restaurant",
           "food",
@@ -38266,9 +39238,9 @@
         "types": [
           "pizza_restaurant",
           "pizza_delivery",
-          "fast_food_restaurant",
           "meal_delivery",
           "food_delivery",
+          "fast_food_restaurant",
           "meal_takeaway",
           "restaurant",
           "food",
@@ -39073,9 +40045,9 @@
         "types": [
           "pizza_restaurant",
           "pizza_delivery",
-          "fast_food_restaurant",
           "meal_delivery",
           "food_delivery",
+          "fast_food_restaurant",
           "meal_takeaway",
           "restaurant",
           "food",
@@ -39855,9 +40827,9 @@
         "types": [
           "pizza_restaurant",
           "pizza_delivery",
-          "fast_food_restaurant",
           "meal_delivery",
           "food_delivery",
+          "fast_food_restaurant",
           "meal_takeaway",
           "restaurant",
           "food",
@@ -40637,9 +41609,9 @@
         "types": [
           "pizza_restaurant",
           "pizza_delivery",
-          "fast_food_restaurant",
           "meal_delivery",
           "food_delivery",
+          "fast_food_restaurant",
           "meal_takeaway",
           "restaurant",
           "food",
@@ -41647,7 +42619,7 @@
     {
       "content_hash": "",
       "deals": [],
-      "error": "No promotion text found",
+      "error": "RuntimeError: <urlopen error timed out>",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "0d225614b485e4caf6ef",
@@ -51400,7 +52372,7 @@
     {
       "content_hash": "",
       "deals": [],
-      "error": "No promotion text found",
+      "error": "RuntimeError: <urlopen error timed out>",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "20ac18742737222e4210",
@@ -63009,722 +63981,6 @@
       "status": "ok"
     },
     {
-      "content_hash": "ba53d2235789fb4fdf95e3faeaac676f41f5c20a722bff5786ad222c29c3478b",
-      "deals": [
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [
-            "sunday"
-          ],
-          "applies_month_days": [],
-          "categories": [
-            "drink",
-            "food"
-          ],
-          "details": [
-            "Happy Hour on our Bar Top & Patio during NFL Football Games."
-          ],
-          "source_evidence": [
-            "Sunday December 6th",
-            "Come and join us for Sunday Funday NFL Football Games. Happy Hour on our Bar Top & Patio!!!!",
-            "10:00 AM - 10:00 PM"
-          ],
-          "summary": "Happy Hour on Bar Top & Patio",
-          "time_window": "10:00 AM - 10:00 PM",
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.98,
-          "applies_days": [
-            "tuesday"
-          ],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "$2 off all appetizers.",
-            "$10 Classic Margarita.",
-            "$8 Well drinks.",
-            "$6 Sabroso House Blonde.",
-            "$8 Select Wine."
-          ],
-          "source_evidence": [
-            "Tuesday December 8th",
-            "Come and Join Us for Taco Tuesday! $2 off Appetizers All Appetizers. $10 Classic Margarita, $8 Well, $6 Sabroso House Blonde, $8 Select Wine,",
-            "11:00 AM - 09:00 PM"
-          ],
-          "summary": "Taco Tuesday: $2 off Apps & Drink Specials",
-          "time_window": "11:00 AM - 09:00 PM",
-          "valid_through": null
-        }
-      ],
-      "extracted_at": "2026-12-06T22:06:33Z",
-      "extraction_version": 5,
-      "fetch_mode": "static",
-      "key": "cc5bd7e5e5ff30a8b95a",
-      "model": "gemini-3.5-flash-lite",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "known_path",
-        "label": "Daily Specials",
-        "url": "http://sabrosomexicankitchen.com/daily-specials"
-      },
-      "rejected_candidates": [],
-      "restaurant": {
-        "address": "13091 Harbor Blvd, Garden Grove, CA 92843, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=567103342733584282&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "21:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ]
-        },
-        "latitude": 33.7731312,
-        "longitude": -117.9207352,
-        "name": "Sabroso! Mexican Kitchen",
-        "phone": "(714) 537-7080",
-        "place_id": "ChIJUSYDtgbY3IARmmeSTnzB3gc",
-        "primary_type": "mexican_restaurant",
-        "specials_checked_at": "2026-11-12T21:33:48Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "known_path",
-            "label": "Daily Specials",
-            "url": "http://sabrosomexicankitchen.com/daily-specials"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "known_path",
-            "label": "Dailyspecials",
-            "url": "http://sabrosomexicankitchen.com/dailyspecials"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "known_path",
-            "label": "Specials",
-            "url": "http://sabrosomexicankitchen.com/specials"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "known_path",
-            "label": "Weekday Specials",
-            "url": "http://sabrosomexicankitchen.com/weekday-specials"
-          },
-          {
-            "confidence": "medium",
-            "discovered_via": "page_text",
-            "label": "Website specials",
-            "url": "http://sabrosomexicankitchen.com/"
-          },
-          {
-            "confidence": "medium",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "http://sabrosomexicankitchen.com/garden-grove-anaheim-orange-county-sabroso-mexican-kitchen-happy-hours-specials"
-          }
-        ],
-        "types": [
-          "mexican_restaurant",
-          "breakfast_restaurant",
-          "taco_restaurant",
-          "catering_service",
-          "seafood_restaurant",
-          "cocktail_bar",
-          "food_delivery",
-          "bar",
-          "brunch_restaurant",
-          "service",
-          "restaurant",
-          "food",
-          "point_of_interest",
-          "establishment"
-        ],
-        "website_url": "http://sabrosomexicankitchen.com/"
-      },
-      "status": "ok"
-    },
-    {
-      "content_hash": "ba53d2235789fb4fdf95e3faeaac676f41f5c20a722bff5786ad222c29c3478b",
-      "deals": [
-        {
-          "ai_confidence": 0.9,
-          "applies_days": [
-            "sunday"
-          ],
-          "applies_month_days": [],
-          "categories": [
-            "drink",
-            "food"
-          ],
-          "details": [
-            "Sunday Funday NFL Football Games",
-            "Happy Hour on Bar Top and Patio"
-          ],
-          "source_evidence": [
-            "Sunday December 6th",
-            "Come and join us for Sunday Funday NFL Football Games. Happy Hour on our Bar Top & Patio!!!!",
-            "10:00 AM - 10:00 PM"
-          ],
-          "summary": "Happy Hour on Bar Top & Patio",
-          "time_window": "10:00 AM - 10:00 PM",
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [
-            "tuesday"
-          ],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "$2 off Appetizers All Appetizers",
-            "$10 Classic Margarita",
-            "$8 Well",
-            "$6 Sabroso House Blonde",
-            "$8 Select Wine"
-          ],
-          "source_evidence": [
-            "Tuesday December 8th",
-            "Come and Join Us for Taco Tuesday! $2 off Appetizers All Appetizers. $10 Classic Margarita, $8 Well, $6 Sabroso House Blonde, $8 Select Wine,",
-            "11:00 AM - 09:00 PM"
-          ],
-          "summary": "Taco Tuesday: $2 off Appetizers & drink specials",
-          "time_window": "11:00 AM - 09:00 PM",
-          "valid_through": null
-        }
-      ],
-      "extracted_at": "2026-12-06T22:06:41Z",
-      "extraction_version": 5,
-      "fetch_mode": "static",
-      "key": "f02614ba1566b74e871c",
-      "model": "gemini-3.5-flash-lite",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "known_path",
-        "label": "Dailyspecials",
-        "url": "http://sabrosomexicankitchen.com/dailyspecials"
-      },
-      "rejected_candidates": [],
-      "restaurant": {
-        "address": "13091 Harbor Blvd, Garden Grove, CA 92843, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=567103342733584282&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "21:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ]
-        },
-        "latitude": 33.7731312,
-        "longitude": -117.9207352,
-        "name": "Sabroso! Mexican Kitchen",
-        "phone": "(714) 537-7080",
-        "place_id": "ChIJUSYDtgbY3IARmmeSTnzB3gc",
-        "primary_type": "mexican_restaurant",
-        "specials_checked_at": "2026-11-12T21:33:48Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "known_path",
-            "label": "Daily Specials",
-            "url": "http://sabrosomexicankitchen.com/daily-specials"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "known_path",
-            "label": "Dailyspecials",
-            "url": "http://sabrosomexicankitchen.com/dailyspecials"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "known_path",
-            "label": "Specials",
-            "url": "http://sabrosomexicankitchen.com/specials"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "known_path",
-            "label": "Weekday Specials",
-            "url": "http://sabrosomexicankitchen.com/weekday-specials"
-          },
-          {
-            "confidence": "medium",
-            "discovered_via": "page_text",
-            "label": "Website specials",
-            "url": "http://sabrosomexicankitchen.com/"
-          },
-          {
-            "confidence": "medium",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "http://sabrosomexicankitchen.com/garden-grove-anaheim-orange-county-sabroso-mexican-kitchen-happy-hours-specials"
-          }
-        ],
-        "types": [
-          "mexican_restaurant",
-          "breakfast_restaurant",
-          "taco_restaurant",
-          "catering_service",
-          "seafood_restaurant",
-          "cocktail_bar",
-          "food_delivery",
-          "bar",
-          "brunch_restaurant",
-          "service",
-          "restaurant",
-          "food",
-          "point_of_interest",
-          "establishment"
-        ],
-        "website_url": "http://sabrosomexicankitchen.com/"
-      },
-      "status": "ok"
-    },
-    {
-      "content_hash": "ba53d2235789fb4fdf95e3faeaac676f41f5c20a722bff5786ad222c29c3478b",
-      "deals": [
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [
-            "sunday"
-          ],
-          "applies_month_days": [],
-          "categories": [
-            "drink",
-            "food"
-          ],
-          "details": [
-            "Available on the Bar Top & Patio"
-          ],
-          "source_evidence": [
-            "Sunday December 6th",
-            "Come and join us for Sunday Funday NFL Football Games. Happy Hour on our Bar Top & Patio!!!!",
-            "10:00 AM - 10:00 PM"
-          ],
-          "summary": "Happy Hour on Bar Top & Patio during NFL Games",
-          "time_window": "10:00 AM - 10:00 PM",
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [
-            "tuesday"
-          ],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "$2 off all appetizers",
-            "$10 Classic Margarita",
-            "$8 Well drinks",
-            "$6 Sabroso House Blonde",
-            "$8 Select Wine"
-          ],
-          "source_evidence": [
-            "Tuesday December 8th",
-            "Come and Join Us for Taco Tuesday! $2 off Appetizers All Appetizers. $10 Classic Margarita, $8 Well, $6 Sabroso House Blonde, $8 Select Wine,",
-            "11:00 AM - 09:00 PM"
-          ],
-          "summary": "Taco Tuesday: $2 off appetizers and drink specials",
-          "time_window": "11:00 AM - 09:00 PM",
-          "valid_through": null
-        }
-      ],
-      "extracted_at": "2026-12-06T22:06:49Z",
-      "extraction_version": 5,
-      "fetch_mode": "static",
-      "key": "040e9fc05f6da996ee55",
-      "model": "gemini-3.5-flash-lite",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "known_path",
-        "label": "Specials",
-        "url": "http://sabrosomexicankitchen.com/specials"
-      },
-      "rejected_candidates": [],
-      "restaurant": {
-        "address": "13091 Harbor Blvd, Garden Grove, CA 92843, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=567103342733584282&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "21:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ]
-        },
-        "latitude": 33.7731312,
-        "longitude": -117.9207352,
-        "name": "Sabroso! Mexican Kitchen",
-        "phone": "(714) 537-7080",
-        "place_id": "ChIJUSYDtgbY3IARmmeSTnzB3gc",
-        "primary_type": "mexican_restaurant",
-        "specials_checked_at": "2026-11-12T21:33:48Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "known_path",
-            "label": "Daily Specials",
-            "url": "http://sabrosomexicankitchen.com/daily-specials"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "known_path",
-            "label": "Dailyspecials",
-            "url": "http://sabrosomexicankitchen.com/dailyspecials"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "known_path",
-            "label": "Specials",
-            "url": "http://sabrosomexicankitchen.com/specials"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "known_path",
-            "label": "Weekday Specials",
-            "url": "http://sabrosomexicankitchen.com/weekday-specials"
-          },
-          {
-            "confidence": "medium",
-            "discovered_via": "page_text",
-            "label": "Website specials",
-            "url": "http://sabrosomexicankitchen.com/"
-          },
-          {
-            "confidence": "medium",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "http://sabrosomexicankitchen.com/garden-grove-anaheim-orange-county-sabroso-mexican-kitchen-happy-hours-specials"
-          }
-        ],
-        "types": [
-          "mexican_restaurant",
-          "breakfast_restaurant",
-          "taco_restaurant",
-          "catering_service",
-          "seafood_restaurant",
-          "cocktail_bar",
-          "food_delivery",
-          "bar",
-          "brunch_restaurant",
-          "service",
-          "restaurant",
-          "food",
-          "point_of_interest",
-          "establishment"
-        ],
-        "website_url": "http://sabrosomexicankitchen.com/"
-      },
-      "status": "ok"
-    },
-    {
-      "content_hash": "ba53d2235789fb4fdf95e3faeaac676f41f5c20a722bff5786ad222c29c3478b",
-      "deals": [
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [
-            "sunday"
-          ],
-          "applies_month_days": [],
-          "categories": [
-            "drink",
-            "food"
-          ],
-          "details": [
-            "Happy Hour available on Bar Top and Patio",
-            "NFL Football Games"
-          ],
-          "source_evidence": [
-            "Sunday Funday NFL Football Games. Happy Hour on our Bar Top & Patio!!!!",
-            "10:00 AM - 10:00 PM"
-          ],
-          "summary": "Sunday Funday Happy Hour on Bar Top & Patio",
-          "time_window": "10:00 AM - 10:00 PM",
-          "valid_through": null
-        },
-        {
-          "ai_confidence": 0.95,
-          "applies_days": [
-            "tuesday"
-          ],
-          "applies_month_days": [],
-          "categories": [
-            "food",
-            "drink"
-          ],
-          "details": [
-            "$2 off all appetizers",
-            "$10 Classic Margarita",
-            "$8 Well drinks",
-            "$6 Sabroso House Blonde",
-            "$8 Select Wine"
-          ],
-          "source_evidence": [
-            "Come and Join Us for Taco Tuesday! $2 off Appetizers All Appetizers. $10 Classic Margarita, $8 Well, $6 Sabroso House Blonde, $8 Select Wine,",
-            "11:00 AM - 09:00 PM"
-          ],
-          "summary": "Taco Tuesday: $2 off appetizers & drink specials",
-          "time_window": "11:00 AM - 09:00 PM",
-          "valid_through": null
-        }
-      ],
-      "extracted_at": "2026-12-06T22:06:57Z",
-      "extraction_version": 5,
-      "fetch_mode": "static",
-      "key": "6c85577c728db3b2126d",
-      "model": "gemini-3.5-flash-lite",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "known_path",
-        "label": "Weekday Specials",
-        "url": "http://sabrosomexicankitchen.com/weekday-specials"
-      },
-      "rejected_candidates": [],
-      "restaurant": {
-        "address": "13091 Harbor Blvd, Garden Grove, CA 92843, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=567103342733584282&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "21:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ]
-        },
-        "latitude": 33.7731312,
-        "longitude": -117.9207352,
-        "name": "Sabroso! Mexican Kitchen",
-        "phone": "(714) 537-7080",
-        "place_id": "ChIJUSYDtgbY3IARmmeSTnzB3gc",
-        "primary_type": "mexican_restaurant",
-        "specials_checked_at": "2026-11-12T21:33:48Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "known_path",
-            "label": "Daily Specials",
-            "url": "http://sabrosomexicankitchen.com/daily-specials"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "known_path",
-            "label": "Dailyspecials",
-            "url": "http://sabrosomexicankitchen.com/dailyspecials"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "known_path",
-            "label": "Specials",
-            "url": "http://sabrosomexicankitchen.com/specials"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "known_path",
-            "label": "Weekday Specials",
-            "url": "http://sabrosomexicankitchen.com/weekday-specials"
-          },
-          {
-            "confidence": "medium",
-            "discovered_via": "page_text",
-            "label": "Website specials",
-            "url": "http://sabrosomexicankitchen.com/"
-          },
-          {
-            "confidence": "medium",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "http://sabrosomexicankitchen.com/garden-grove-anaheim-orange-county-sabroso-mexican-kitchen-happy-hours-specials"
-          }
-        ],
-        "types": [
-          "mexican_restaurant",
-          "breakfast_restaurant",
-          "taco_restaurant",
-          "catering_service",
-          "seafood_restaurant",
-          "cocktail_bar",
-          "food_delivery",
-          "bar",
-          "brunch_restaurant",
-          "service",
-          "restaurant",
-          "food",
-          "point_of_interest",
-          "establishment"
-        ],
-        "website_url": "http://sabrosomexicankitchen.com/"
-      },
-      "status": "ok"
-    },
-    {
       "content_hash": "395540ae3c031ae97922cee0c4e7c55abbaded9d7193ef576d2cc76c0aa8b155",
       "deals": [],
       "extracted_at": "2026-10-16T02:30:48Z",
@@ -73482,109 +73738,6 @@
       "visual_status": "no_deals"
     },
     {
-      "content_hash": "88472898b4b9bc0e1e37a5364b3ce010eb28356c816e6aca9a7e98ddd499743d",
-      "deals": [],
-      "extraction_version": 5,
-      "key": "1675d1ee10cf3513961c",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "site_link",
-        "label": "Deals by text",
-        "url": "https://vintagecafewestminster.com/join"
-      },
-      "restaurant": {
-        "address": "10110 Westminster Ave Ste A, Garden Grove, CA 92843, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=17677487522455404963&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "21:00",
-              "open": "09:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "19:00",
-              "open": "11:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "21:00",
-              "open": "09:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "21:00",
-              "open": "09:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "19:00",
-              "open": "11:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "19:00",
-              "open": "11:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "19:00",
-              "open": "11:00"
-            }
-          ]
-        },
-        "latitude": 33.7589414,
-        "longitude": -117.95290909999999,
-        "name": "The Vintage 1979",
-        "phone": "(657) 251-0132",
-        "place_id": "ChIJI6THgiUn3YARo8FaCT4NU_U",
-        "primary_type": "coffee_shop",
-        "specials_checked_at": "2026-10-08T20:04:26Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Deals by text",
-            "url": "https://vintagecafewestminster.com/join"
-          },
-          {
-            "confidence": "medium",
-            "discovered_via": "page_text",
-            "label": "Website specials",
-            "url": "https://vintagecafewestminster.com/"
-          }
-        ],
-        "types": [
-          "coffee_shop",
-          "cafe",
-          "cake_shop",
-          "tea_house",
-          "bakery",
-          "dessert_shop",
-          "confectionery",
-          "food_store",
-          "manufacturer",
-          "store",
-          "wholesaler",
-          "service",
-          "point_of_interest",
-          "food",
-          "establishment"
-        ],
-        "website_url": "https://vintagecafewestminster.com/"
-      },
-      "status": "pending"
-    },
-    {
       "content_hash": "",
       "deals": [],
       "error": "RuntimeError: HTTP Error 403: Forbidden",
@@ -78861,6 +79014,121 @@
     },
     {
       "content_hash": "7782238b5a363e826969d79cff49fce362fb172b6142b6993c73d78bd3966b8e",
+      "deals": [],
+      "extracted_at": "2026-09-10T04:22:32Z",
+      "key": "a3ff1d2a0f58f65098fd",
+      "model": "gemini-3.5-flash-lite",
+      "page": {
+        "confidence": "high",
+        "label": "Specials",
+        "url": "http://www.wienerschnitzel.com/coupons/"
+      },
+      "rejected_candidates": [
+        "$3 Pretzel Bun Chili Dog Coupon",
+        "$5 Corn Dog, Small Fries & Small Soda",
+        "$6 Two Chili Dogs & Chili Cheese Fries",
+        "$6 Two Sundaes Coupon",
+        "$5 Two Chili Dogs & Medium Fries",
+        "$6 Regular Size Two Classic Chili Cheese Fries",
+        "$6 Corn Dog, Chili Dog & Chili Cheese Fries",
+        "$7 Chili Cheese Dog, Chili Cheese Fries & Small Soda",
+        "$8 Deluxe Cheeseburger, Small Fries & Small Soda",
+        "$2 Off Any Chili Cheese Fries",
+        "$16 Four Chili Dogs & Two Chili Cheese Fries",
+        "$20 Ten Chili Cheese Dogs"
+      ],
+      "restaurant": {
+        "address": "19101 Brookhurst St, Huntington Beach, CA 92646, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Huntington Beach",
+        "google_maps_url": "https://maps.google.com/?cid=11958001623765042767&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.6851471,
+        "longitude": -117.9546044,
+        "name": "Wienerschnitzel",
+        "phone": "(714) 962-9431",
+        "place_id": "ChIJ8Sx_hMwg3YART0YP4B5b86U",
+        "primary_type": "fast_food_restaurant",
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "label": "Specials",
+            "url": "http://www.wienerschnitzel.com/coupons/"
+          },
+          {
+            "confidence": "high",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
+          },
+          {
+            "confidence": "high",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
+          }
+        ],
+        "types": [
+          "fast_food_restaurant",
+          "ice_cream_shop",
+          "dessert_shop",
+          "hot_dog_restaurant",
+          "american_restaurant",
+          "confectionery",
+          "food_store",
+          "store",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "http://www.wienerschnitzel.com/location/283-brookhurst-garfield-huntington-beach-19101-brookhurst-huntington-beach-ca-92646/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
+      },
+      "status": "no_deals"
+    },
+    {
+      "content_hash": "7782238b5a363e826969d79cff49fce362fb172b6142b6993c73d78bd3966b8e",
       "deals": [
         {
           "ai_confidence": 0.95,
@@ -79192,121 +79460,6 @@
         "website_url": "http://www.wienerschnitzel.com/location/239-beach-blvd-talbert-huntington-beach-18012-beach-blvd-huntington-beach-ca-92646/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
       },
       "status": "ok"
-    },
-    {
-      "content_hash": "7782238b5a363e826969d79cff49fce362fb172b6142b6993c73d78bd3966b8e",
-      "deals": [],
-      "extracted_at": "2026-09-10T04:22:32Z",
-      "key": "a3ff1d2a0f58f65098fd",
-      "model": "gemini-3.5-flash-lite",
-      "page": {
-        "confidence": "high",
-        "label": "Specials",
-        "url": "http://www.wienerschnitzel.com/coupons/"
-      },
-      "rejected_candidates": [
-        "$3 Pretzel Bun Chili Dog Coupon",
-        "$5 Corn Dog, Small Fries & Small Soda",
-        "$6 Two Chili Dogs & Chili Cheese Fries",
-        "$6 Two Sundaes Coupon",
-        "$5 Two Chili Dogs & Medium Fries",
-        "$6 Regular Size Two Classic Chili Cheese Fries",
-        "$6 Corn Dog, Chili Dog & Chili Cheese Fries",
-        "$7 Chili Cheese Dog, Chili Cheese Fries & Small Soda",
-        "$8 Deluxe Cheeseburger, Small Fries & Small Soda",
-        "$2 Off Any Chili Cheese Fries",
-        "$16 Four Chili Dogs & Two Chili Cheese Fries",
-        "$20 Ten Chili Cheese Dogs"
-      ],
-      "restaurant": {
-        "address": "19101 Brookhurst St, Huntington Beach, CA 92646, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Huntington Beach",
-        "google_maps_url": "https://maps.google.com/?cid=11958001623765042767&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ]
-        },
-        "latitude": 33.6851471,
-        "longitude": -117.9546044,
-        "name": "Wienerschnitzel",
-        "phone": "(714) 962-9431",
-        "place_id": "ChIJ8Sx_hMwg3YART0YP4B5b86U",
-        "primary_type": "fast_food_restaurant",
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "label": "Specials",
-            "url": "http://www.wienerschnitzel.com/coupons/"
-          },
-          {
-            "confidence": "high",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
-          },
-          {
-            "confidence": "high",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
-          }
-        ],
-        "types": [
-          "fast_food_restaurant",
-          "ice_cream_shop",
-          "dessert_shop",
-          "hot_dog_restaurant",
-          "american_restaurant",
-          "confectionery",
-          "food_store",
-          "store",
-          "restaurant",
-          "food",
-          "point_of_interest",
-          "establishment"
-        ],
-        "website_url": "http://www.wienerschnitzel.com/location/283-brookhurst-garfield-huntington-beach-19101-brookhurst-huntington-beach-ca-92646/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
-      },
-      "status": "no_deals"
     },
     {
       "content_hash": "7782238b5a363e826969d79cff49fce362fb172b6142b6993c73d78bd3966b8e",
@@ -80184,142 +80337,6 @@
       "content_hash": "0702eb0b0f7ed6ce6ef21efeecc1bc7b27bf7ade11c95d12aa2fcf93fed22826",
       "deals": [],
       "extraction_version": 5,
-      "key": "3c60c3413c5b195e9d76",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "site_link",
-        "label": "Specials",
-        "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
-      },
-      "restaurant": {
-        "address": "10192 W Garden Grove Blvd, Garden Grove, CA 92840, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=3808824406339491982&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ]
-        },
-        "latitude": 33.7738115,
-        "longitude": -117.9547732,
-        "name": "Wienerschnitzel",
-        "phone": "(714) 537-3720",
-        "place_id": "ChIJjcCYpHYo3YARjhi0F56p2zQ",
-        "primary_type": "fast_food_restaurant",
-        "specials_checked_at": "2026-10-08T20:04:26Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "http://www.wienerschnitzel.com/coupons/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
-          }
-        ],
-        "types": [
-          "fast_food_restaurant",
-          "hot_dog_restaurant",
-          "american_restaurant",
-          "ice_cream_shop",
-          "dessert_shop",
-          "confectionery",
-          "food_store",
-          "store",
-          "restaurant",
-          "point_of_interest",
-          "food",
-          "establishment"
-        ],
-        "website_url": "http://www.wienerschnitzel.com/location/125-garden-grove-brookhurst-garden-grove-10192-garden-grove-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
-      },
-      "status": "pending"
-    },
-    {
-      "content_hash": "0702eb0b0f7ed6ce6ef21efeecc1bc7b27bf7ade11c95d12aa2fcf93fed22826",
-      "deals": [],
-      "extraction_version": 5,
       "key": "342be0fc3058aa7e7803",
       "page": {
         "confidence": "high",
@@ -80449,6 +80466,142 @@
           "establishment"
         ],
         "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "0702eb0b0f7ed6ce6ef21efeecc1bc7b27bf7ade11c95d12aa2fcf93fed22826",
+      "deals": [],
+      "extraction_version": 5,
+      "key": "3c60c3413c5b195e9d76",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "site_link",
+        "label": "Specials",
+        "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
+      },
+      "restaurant": {
+        "address": "10192 W Garden Grove Blvd, Garden Grove, CA 92840, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=3808824406339491982&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7738115,
+        "longitude": -117.9547732,
+        "name": "Wienerschnitzel",
+        "phone": "(714) 537-3720",
+        "place_id": "ChIJjcCYpHYo3YARjhi0F56p2zQ",
+        "primary_type": "fast_food_restaurant",
+        "specials_checked_at": "2026-10-08T20:04:26Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "http://www.wienerschnitzel.com/coupons/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
+          }
+        ],
+        "types": [
+          "fast_food_restaurant",
+          "hot_dog_restaurant",
+          "american_restaurant",
+          "ice_cream_shop",
+          "dessert_shop",
+          "confectionery",
+          "food_store",
+          "store",
+          "restaurant",
+          "point_of_interest",
+          "food",
+          "establishment"
+        ],
+        "website_url": "http://www.wienerschnitzel.com/location/125-garden-grove-brookhurst-garden-grove-10192-garden-grove-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
       },
       "status": "pending"
     },
@@ -83136,142 +83289,6 @@
       "content_hash": "2478e3bd0e0bd3c49fd4e5b7659c9ad42ae89156dd890b2005b01c7e6c7b17f5",
       "deals": [],
       "extraction_version": 5,
-      "key": "a6112f02eea5ee7611f1",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "site_link",
-        "label": "Specials",
-        "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
-      },
-      "restaurant": {
-        "address": "10192 W Garden Grove Blvd, Garden Grove, CA 92840, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=3808824406339491982&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ]
-        },
-        "latitude": 33.7738115,
-        "longitude": -117.9547732,
-        "name": "Wienerschnitzel",
-        "phone": "(714) 537-3720",
-        "place_id": "ChIJjcCYpHYo3YARjhi0F56p2zQ",
-        "primary_type": "fast_food_restaurant",
-        "specials_checked_at": "2026-10-08T20:04:26Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "http://www.wienerschnitzel.com/coupons/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
-          }
-        ],
-        "types": [
-          "fast_food_restaurant",
-          "hot_dog_restaurant",
-          "american_restaurant",
-          "ice_cream_shop",
-          "dessert_shop",
-          "confectionery",
-          "food_store",
-          "store",
-          "restaurant",
-          "point_of_interest",
-          "food",
-          "establishment"
-        ],
-        "website_url": "http://www.wienerschnitzel.com/location/125-garden-grove-brookhurst-garden-grove-10192-garden-grove-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
-      },
-      "status": "pending"
-    },
-    {
-      "content_hash": "2478e3bd0e0bd3c49fd4e5b7659c9ad42ae89156dd890b2005b01c7e6c7b17f5",
-      "deals": [],
-      "extraction_version": 5,
       "key": "86c0d2154aaaa099b294",
       "page": {
         "confidence": "high",
@@ -83401,6 +83418,142 @@
           "establishment"
         ],
         "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "2478e3bd0e0bd3c49fd4e5b7659c9ad42ae89156dd890b2005b01c7e6c7b17f5",
+      "deals": [],
+      "extraction_version": 5,
+      "key": "a6112f02eea5ee7611f1",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "site_link",
+        "label": "Specials",
+        "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
+      },
+      "restaurant": {
+        "address": "10192 W Garden Grove Blvd, Garden Grove, CA 92840, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=3808824406339491982&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7738115,
+        "longitude": -117.9547732,
+        "name": "Wienerschnitzel",
+        "phone": "(714) 537-3720",
+        "place_id": "ChIJjcCYpHYo3YARjhi0F56p2zQ",
+        "primary_type": "fast_food_restaurant",
+        "specials_checked_at": "2026-10-08T20:04:26Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "http://www.wienerschnitzel.com/coupons/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
+          }
+        ],
+        "types": [
+          "fast_food_restaurant",
+          "hot_dog_restaurant",
+          "american_restaurant",
+          "ice_cream_shop",
+          "dessert_shop",
+          "confectionery",
+          "food_store",
+          "store",
+          "restaurant",
+          "point_of_interest",
+          "food",
+          "establishment"
+        ],
+        "website_url": "http://www.wienerschnitzel.com/location/125-garden-grove-brookhurst-garden-grove-10192-garden-grove-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
       },
       "status": "pending"
     },
@@ -83816,142 +83969,6 @@
       "content_hash": "88d6800498bc31dcd059ab209aef40f55637fc97525086c64c5174cfc644701c",
       "deals": [],
       "extraction_version": 5,
-      "key": "9fecf5de7f6dbe4b1a3f",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "site_link",
-        "label": "Specials",
-        "url": "https://www.wienerschnitzel.com/coupon/8-two-chili-dogs-two-corn-dogs-and-chili-cheese-fries-540/"
-      },
-      "restaurant": {
-        "address": "13852 Harbor Blvd, Garden Grove, CA 92843, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=8523630382093019077&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ]
-        },
-        "latitude": 33.7618599,
-        "longitude": -117.9200647,
-        "name": "Wienerschnitzel",
-        "phone": "(714) 554-8640",
-        "place_id": "ChIJSRvI6AvY3IARxadhIawESnY",
-        "primary_type": "fast_food_restaurant",
-        "specials_checked_at": "2026-11-12T21:33:48Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "http://www.wienerschnitzel.com/coupons/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/8-two-chili-dogs-two-corn-dogs-and-chili-cheese-fries-540/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
-          }
-        ],
-        "types": [
-          "fast_food_restaurant",
-          "hot_dog_restaurant",
-          "american_restaurant",
-          "ice_cream_shop",
-          "dessert_shop",
-          "confectionery",
-          "restaurant",
-          "point_of_interest",
-          "food_store",
-          "store",
-          "food",
-          "establishment"
-        ],
-        "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
-      },
-      "status": "pending"
-    },
-    {
-      "content_hash": "88d6800498bc31dcd059ab209aef40f55637fc97525086c64c5174cfc644701c",
-      "deals": [],
-      "extraction_version": 5,
       "key": "b717355267785cee8c3c",
       "page": {
         "confidence": "high",
@@ -84081,6 +84098,142 @@
           "establishment"
         ],
         "website_url": "http://www.wienerschnitzel.com/location/125-garden-grove-brookhurst-garden-grove-10192-garden-grove-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "88d6800498bc31dcd059ab209aef40f55637fc97525086c64c5174cfc644701c",
+      "deals": [],
+      "extraction_version": 5,
+      "key": "9fecf5de7f6dbe4b1a3f",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "site_link",
+        "label": "Specials",
+        "url": "https://www.wienerschnitzel.com/coupon/8-two-chili-dogs-two-corn-dogs-and-chili-cheese-fries-540/"
+      },
+      "restaurant": {
+        "address": "13852 Harbor Blvd, Garden Grove, CA 92843, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=8523630382093019077&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7618599,
+        "longitude": -117.9200647,
+        "name": "Wienerschnitzel",
+        "phone": "(714) 554-8640",
+        "place_id": "ChIJSRvI6AvY3IARxadhIawESnY",
+        "primary_type": "fast_food_restaurant",
+        "specials_checked_at": "2026-11-12T21:33:48Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "http://www.wienerschnitzel.com/coupons/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/8-two-chili-dogs-two-corn-dogs-and-chili-cheese-fries-540/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
+          }
+        ],
+        "types": [
+          "fast_food_restaurant",
+          "hot_dog_restaurant",
+          "american_restaurant",
+          "ice_cream_shop",
+          "dessert_shop",
+          "confectionery",
+          "restaurant",
+          "point_of_interest",
+          "food_store",
+          "store",
+          "food",
+          "establishment"
+        ],
+        "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
       },
       "status": "pending"
     },
@@ -84798,142 +84951,6 @@
       "content_hash": "47aa2d21f09e0653900470b83c94981c135e0b8a7f420527a6b7f749f541dd4d",
       "deals": [],
       "extraction_version": 5,
-      "key": "b016b87f1e1822327f6d",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "site_link",
-        "label": "Specials",
-        "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
-      },
-      "restaurant": {
-        "address": "13852 Harbor Blvd, Garden Grove, CA 92843, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=8523630382093019077&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ]
-        },
-        "latitude": 33.7618599,
-        "longitude": -117.9200647,
-        "name": "Wienerschnitzel",
-        "phone": "(714) 554-8640",
-        "place_id": "ChIJSRvI6AvY3IARxadhIawESnY",
-        "primary_type": "fast_food_restaurant",
-        "specials_checked_at": "2026-10-08T20:04:26Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "http://www.wienerschnitzel.com/coupons/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
-          }
-        ],
-        "types": [
-          "fast_food_restaurant",
-          "hot_dog_restaurant",
-          "american_restaurant",
-          "ice_cream_shop",
-          "dessert_shop",
-          "confectionery",
-          "food_store",
-          "store",
-          "restaurant",
-          "point_of_interest",
-          "food",
-          "establishment"
-        ],
-        "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
-      },
-      "status": "pending"
-    },
-    {
-      "content_hash": "47aa2d21f09e0653900470b83c94981c135e0b8a7f420527a6b7f749f541dd4d",
-      "deals": [],
-      "extraction_version": 5,
       "key": "44dc13785990d60b516e",
       "page": {
         "confidence": "high",
@@ -85063,6 +85080,142 @@
           "establishment"
         ],
         "website_url": "http://www.wienerschnitzel.com/location/125-garden-grove-brookhurst-garden-grove-10192-garden-grove-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "47aa2d21f09e0653900470b83c94981c135e0b8a7f420527a6b7f749f541dd4d",
+      "deals": [],
+      "extraction_version": 5,
+      "key": "b016b87f1e1822327f6d",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "site_link",
+        "label": "Specials",
+        "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
+      },
+      "restaurant": {
+        "address": "13852 Harbor Blvd, Garden Grove, CA 92843, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=8523630382093019077&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7618599,
+        "longitude": -117.9200647,
+        "name": "Wienerschnitzel",
+        "phone": "(714) 554-8640",
+        "place_id": "ChIJSRvI6AvY3IARxadhIawESnY",
+        "primary_type": "fast_food_restaurant",
+        "specials_checked_at": "2026-10-08T20:04:26Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "http://www.wienerschnitzel.com/coupons/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
+          }
+        ],
+        "types": [
+          "fast_food_restaurant",
+          "hot_dog_restaurant",
+          "american_restaurant",
+          "ice_cream_shop",
+          "dessert_shop",
+          "confectionery",
+          "food_store",
+          "store",
+          "restaurant",
+          "point_of_interest",
+          "food",
+          "establishment"
+        ],
+        "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
       },
       "status": "pending"
     },
@@ -88073,6 +88226,89 @@
           "establishment"
         ],
         "website_url": "https://www.949grill.com/"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "27630916f82757a0bb6678c537c92dc8963fe51be696276cec3b7d916abfea8f",
+      "deals": [],
+      "extraction_version": 6,
+      "key": "7f4dbe09105c89447030",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "page_text",
+        "label": "Website specials",
+        "url": "https://www.anuquan.co/"
+      },
+      "restaurant": {
+        "address": "8762 Garden Grove Blvd Ste 104, Garden Grove, CA 92844, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=5664358429588281500&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "22:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "21:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "22:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "22:00",
+              "open": "10:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "21:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "21:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7734875,
+        "longitude": -117.97922129999998,
+        "name": "A N\u00f9 Qu\u00e1n",
+        "phone": "(714) 591-5267",
+        "place_id": "ChIJzZ4CThgp3YARnFgZDPvXm04",
+        "primary_type": "vietnamese_restaurant",
+        "specials_checked_at": "2026-12-18T19:13:01Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "https://www.anuquan.co/"
+          }
+        ],
+        "types": [
+          "vietnamese_restaurant",
+          "family_restaurant",
+          "asian_restaurant",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "https://www.anuquan.co/"
       },
       "status": "pending"
     },
@@ -93108,7 +93344,7 @@
     {
       "content_hash": "",
       "deals": [],
-      "error": "No promotion text found",
+      "error": "RuntimeError: <urlopen error timed out>",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "70fa1e7f2e5a2d1e04a7",
@@ -95247,7 +95483,7 @@
     {
       "content_hash": "",
       "deals": [],
-      "error": "No promotion text found",
+      "error": "RuntimeError: <urlopen error timed out>",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "68d9c218afd6a412f02f",
@@ -95889,13 +96125,13 @@
     {
       "content_hash": "b0da878c9d0a350365426c5d776def4b3991bd0e1e1e760060063f55a6f55a73",
       "deals": [],
-      "extraction_version": 5,
-      "key": "3b2889d213de57ef643e",
+      "extraction_version": 6,
+      "key": "c0892694d113dcd007b4",
       "page": {
         "confidence": "medium",
         "discovered_via": "page_text",
         "label": "Website specials",
-        "url": "https://locations.dennys.com/CA/GARDEN-GROVE/247985?utm_source=G&utm_medium=organic&utm_campaign=DAC"
+        "url": "https://locations.dennys.com/ca/garden-grove/247985?utm_source=G&utm_medium=organic&utm_campaign=DAC"
       },
       "restaurant": {
         "address": "13302 Harbor Blvd, Garden Grove, CA 92843, USA",
@@ -95903,32 +96139,36 @@
         "city": "Garden Grove",
         "google_maps_url": "https://maps.google.com/?cid=7322118259809800825&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
         "hours": {},
-        "latitude": 33.769590799999996,
-        "longitude": -117.9200812,
+        "latitude": 33.76959860000001,
+        "longitude": -117.9200604,
         "name": "Denny's Restaurant",
         "phone": "(714) 638-7751",
         "place_id": "ChIJrf_EawbY3IAReVJdV8NjnWU",
         "primary_type": "restaurant",
-        "specials_checked_at": "2026-10-08T20:04:26Z",
+        "specials_checked_at": "2026-12-18T19:13:01Z",
         "specials_discovery_version": 4,
         "specials_pages": [
           {
             "confidence": "medium",
             "discovered_via": "page_text",
             "label": "Website specials",
-            "url": "https://locations.dennys.com/CA/GARDEN-GROVE/247985?utm_source=G&utm_medium=organic&utm_campaign=DAC"
+            "url": "https://locations.dennys.com/ca/garden-grove/247985?utm_source=G&utm_medium=organic&utm_campaign=DAC"
           }
         ],
         "types": [
           "restaurant",
-          "breakfast_restaurant",
+          "family_restaurant",
           "diner",
+          "sandwich_shop",
+          "breakfast_restaurant",
+          "brunch_restaurant",
+          "hamburger_restaurant",
           "american_restaurant",
-          "point_of_interest",
           "food",
+          "point_of_interest",
           "establishment"
         ],
-        "website_url": "https://locations.dennys.com/CA/GARDEN-GROVE/247985?utm_source=G&utm_medium=organic&utm_campaign=DAC"
+        "website_url": "https://locations.dennys.com/ca/garden-grove/247985?utm_source=G&utm_medium=organic&utm_campaign=DAC"
       },
       "status": "pending"
     },
@@ -98919,126 +99159,6 @@
       "status": "no_deals"
     },
     {
-      "content_hash": "6feb0c4f572a06f15c0adef4505c273bd9bb7a44b4815ba84823116541e6aeb0",
-      "deals": [],
-      "extracted_at": "2026-10-08T20:11:07Z",
-      "extraction_version": 5,
-      "fetch_mode": "visual",
-      "key": "8d2c733905dc3fbc803b",
-      "model": "gemini-3.5-flash-lite",
-      "page": {
-        "confidence": "medium",
-        "discovered_via": "site_link",
-        "label": "Specials",
-        "url": "https://www.elpollonorteno.net/?utm_source=google&utm_medium=organic&utm_campaign=gmb&utm_content=gardengrove&location=East+1st+Street&menu=specials"
-      },
-      "rejected_candidates": [],
-      "restaurant": {
-        "address": "13185 Harbor Blvd, Garden Grove, CA 92843, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=11492839753373652660&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "20:00",
-              "open": "10:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "20:00",
-              "open": "10:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "20:00",
-              "open": "10:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "20:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "20:00",
-              "open": "10:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "20:00",
-              "open": "10:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "20:00",
-              "open": "10:00"
-            }
-          ]
-        },
-        "latitude": 33.771460499999996,
-        "longitude": -117.9211222,
-        "name": "El Pollo Norte\u00f1o Garden Grove",
-        "phone": "(714) 638-7375",
-        "place_id": "ChIJNRqGlAbY3IARtBZTMN3Efp8",
-        "primary_type": "mexican_restaurant",
-        "specials_checked_at": "2026-10-08T20:04:26Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "medium",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.elpollonorteno.net/?utm_source=google&utm_medium=organic&utm_campaign=gmb&utm_content=gardengrove&location=East+1st+Street&menu=specials"
-          },
-          {
-            "confidence": "medium",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.elpollonorteno.net/specials"
-          }
-        ],
-        "types": [
-          "mexican_restaurant",
-          "taco_restaurant",
-          "chicken_restaurant",
-          "meal_takeaway",
-          "meal_delivery",
-          "burrito_restaurant",
-          "food_delivery",
-          "restaurant",
-          "point_of_interest",
-          "food",
-          "establishment"
-        ],
-        "website_url": "https://www.elpollonorteno.net/?utm_source=google&utm_medium=organic&utm_campaign=gmb&utm_content=gardengrove"
-      },
-      "status": "no_deals",
-      "visual_assets": [
-        {
-          "byte_size": 835921,
-          "content_hash": "ebf0fcf388699abb5a99731b2508c7292eb0df987188356b00459c266dc579c0",
-          "mime_type": "image/jpeg",
-          "url": "https://static.parastorage.com/services/restaurant-menus-showcase-ooi/27c3b61fe0fb9e01575c561c631b559189827aba63dc26e538e5d65f/media/menus_side_image.7077f229.jpeg"
-        },
-        {
-          "byte_size": 476525,
-          "content_hash": "40e9a7edfb2d79a0dd4f86f01b84a44ae33061b3c89d0f52c84a6cee09fe74a2",
-          "mime_type": "image/png",
-          "url": "https://static.parastorage.com/services/santa-resources/resources/viewer/editorUI/fonts.v19.png"
-        }
-      ],
-      "visual_checked_at": "2026-10-08T20:11:07Z",
-      "visual_hash": "b75438e70a62308f66755016bc85347427f8088901e7687d39fb6ce3670db45f",
-      "visual_status": "no_deals"
-    },
-    {
       "content_hash": "e606d1d2991d4f5b0813783c37868ec49ddf1e32c926679a8f0f1628887294da",
       "deals": [],
       "extraction_version": 5,
@@ -101042,7 +101162,7 @@
     {
       "content_hash": "",
       "deals": [],
-      "error": "No promotion text found",
+      "error": "RuntimeError: <urlopen error timed out>",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "1acff0307e113e67f254",
@@ -101177,7 +101297,7 @@
     {
       "content_hash": "",
       "deals": [],
-      "error": "RuntimeError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "error": "RuntimeError: HTTP Error 403: Forbidden",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "3507b852f7e8faf9886d",
@@ -102482,7 +102602,7 @@
     {
       "content_hash": "",
       "deals": [],
-      "error": "No promotion text found",
+      "error": "RuntimeError: <urlopen error timed out>",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "2ab2145e288da258c57c",
@@ -103145,121 +103265,6 @@
     {
       "content_hash": "",
       "deals": [],
-      "extracted_at": "2026-11-16T23:31:43Z",
-      "extraction_version": 5,
-      "fetch_mode": "visual",
-      "key": "a7f05d2d01c7ffab9a07",
-      "model": "gemini-3.5-flash-lite",
-      "page": {
-        "confidence": "medium",
-        "discovered_via": "page_text",
-        "label": "Website specials",
-        "url": "http://www.holemole.com/"
-      },
-      "rejected_candidates": [],
-      "restaurant": {
-        "address": "17491 Beach Blvd, Huntington Beach, CA 92647, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Huntington Beach",
-        "google_maps_url": "https://maps.google.com/?cid=5041947249053250982&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "22:00",
-              "open": "09:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "22:00",
-              "open": "09:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "22:00",
-              "open": "09:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "22:00",
-              "open": "09:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "22:00",
-              "open": "09:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "22:00",
-              "open": "09:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "22:00",
-              "open": "09:00"
-            }
-          ]
-        },
-        "latitude": 33.7086721,
-        "longitude": -117.98949580000001,
-        "name": "Hol\u00e9 Mol\u00e9",
-        "phone": "(714) 841-3474",
-        "place_id": "ChIJiY_04-0m3YARprUTRE-Y-EU",
-        "primary_type": "mexican_restaurant",
-        "specials_checked_at": "2026-10-15T18:35:41Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "medium",
-            "discovered_via": "page_text",
-            "label": "Website specials",
-            "url": "http://www.holemole.com/"
-          }
-        ],
-        "types": [
-          "mexican_restaurant",
-          "fast_food_restaurant",
-          "restaurant",
-          "point_of_interest",
-          "food",
-          "establishment"
-        ],
-        "website_url": "http://www.holemole.com/"
-      },
-      "status": "no_deals",
-      "visual_assets": [
-        {
-          "byte_size": 402401,
-          "content_hash": "acabb6c8412836056e847d672605df8ffe083372073b071658de409ae4b5195b",
-          "mime_type": "image/png",
-          "url": "https://holemole.com/wp-content/uploads/2025/03/burrito.png"
-        },
-        {
-          "byte_size": 468628,
-          "content_hash": "8c86f666fdc690f489713fa2b9e0869ab1c8c83dedee20c2af154d8152d46bcf",
-          "mime_type": "image/png",
-          "url": "https://holemole.com/wp-content/uploads/2025/03/holeMole-cevitch.png"
-        },
-        {
-          "byte_size": 1216420,
-          "content_hash": "856ecd34f72362e5f1117bfd6465cca1179e36a6797f6bc5895acba8d24938cb",
-          "mime_type": "image/png",
-          "url": "https://holemole.com/wp-content/uploads/2025/03/holeMole_TacoBox-937x1024.png"
-        }
-      ],
-      "visual_checked_at": "2026-11-16T23:31:43Z",
-      "visual_hash": "4a87cadb4eb863a46e27753fce83ae0328a05ee7ca3f4342de4997d5e69356ef",
-      "visual_status": "no_deals"
-    },
-    {
-      "content_hash": "",
-      "deals": [],
       "extracted_at": "2026-11-21T20:42:58Z",
       "extraction_version": 5,
       "fetch_mode": "visual",
@@ -103370,6 +103375,121 @@
         }
       ],
       "visual_checked_at": "2026-11-21T20:42:58Z",
+      "visual_hash": "4a87cadb4eb863a46e27753fce83ae0328a05ee7ca3f4342de4997d5e69356ef",
+      "visual_status": "no_deals"
+    },
+    {
+      "content_hash": "",
+      "deals": [],
+      "extracted_at": "2026-11-16T23:31:43Z",
+      "extraction_version": 5,
+      "fetch_mode": "visual",
+      "key": "a7f05d2d01c7ffab9a07",
+      "model": "gemini-3.5-flash-lite",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "page_text",
+        "label": "Website specials",
+        "url": "http://www.holemole.com/"
+      },
+      "rejected_candidates": [],
+      "restaurant": {
+        "address": "17491 Beach Blvd, Huntington Beach, CA 92647, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Huntington Beach",
+        "google_maps_url": "https://maps.google.com/?cid=5041947249053250982&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ]
+        },
+        "latitude": 33.7086721,
+        "longitude": -117.98949580000001,
+        "name": "Hol\u00e9 Mol\u00e9",
+        "phone": "(714) 841-3474",
+        "place_id": "ChIJiY_04-0m3YARprUTRE-Y-EU",
+        "primary_type": "mexican_restaurant",
+        "specials_checked_at": "2026-10-15T18:35:41Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "http://www.holemole.com/"
+          }
+        ],
+        "types": [
+          "mexican_restaurant",
+          "fast_food_restaurant",
+          "restaurant",
+          "point_of_interest",
+          "food",
+          "establishment"
+        ],
+        "website_url": "http://www.holemole.com/"
+      },
+      "status": "no_deals",
+      "visual_assets": [
+        {
+          "byte_size": 402401,
+          "content_hash": "acabb6c8412836056e847d672605df8ffe083372073b071658de409ae4b5195b",
+          "mime_type": "image/png",
+          "url": "https://holemole.com/wp-content/uploads/2025/03/burrito.png"
+        },
+        {
+          "byte_size": 468628,
+          "content_hash": "8c86f666fdc690f489713fa2b9e0869ab1c8c83dedee20c2af154d8152d46bcf",
+          "mime_type": "image/png",
+          "url": "https://holemole.com/wp-content/uploads/2025/03/holeMole-cevitch.png"
+        },
+        {
+          "byte_size": 1216420,
+          "content_hash": "856ecd34f72362e5f1117bfd6465cca1179e36a6797f6bc5895acba8d24938cb",
+          "mime_type": "image/png",
+          "url": "https://holemole.com/wp-content/uploads/2025/03/holeMole_TacoBox-937x1024.png"
+        }
+      ],
+      "visual_checked_at": "2026-11-16T23:31:43Z",
       "visual_hash": "4a87cadb4eb863a46e27753fce83ae0328a05ee7ca3f4342de4997d5e69356ef",
       "visual_status": "no_deals"
     },
@@ -103894,7 +104014,7 @@
     {
       "content_hash": "",
       "deals": [],
-      "error": "No promotion text found",
+      "error": "RuntimeError: <urlopen error timed out>",
       "extraction_version": 6,
       "fetch_mode": "static",
       "key": "ab5b74865f8748b7416c",
@@ -104153,6 +104273,339 @@
         "website_url": "https://restaurants.ihop.com/en-us/ca/huntington-beach/breakfast-18782-beach-blvd-918?utm_source=google&utm_medium=organic&utm_campaign=google_my_business&utm_term=918&utm_content=website"
       },
       "status": "no_deals"
+    },
+    {
+      "content_hash": "2e2b87e0375456802102796410f23d1a4a98af2a861c177e0d04821e16191baa",
+      "deals": [],
+      "extraction_version": 6,
+      "key": "74fb0468ab88f0618fe5",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "site_link",
+        "label": "Specials In Santa Ana",
+        "url": "https://restaurants.ihop.com/en-us/ca/santa-ana/breakfast-1001-e-17th-st-916/specials"
+      },
+      "restaurant": {
+        "address": "1001 17th St, Santa Ana, CA 92701, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Santa Ana",
+        "google_maps_url": "https://maps.google.com/?cid=16067235198118140569&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "00:00",
+              "open": "07:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "22:00",
+              "open": "07:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "00:00",
+              "open": "07:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "22:00",
+              "open": "07:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "22:00",
+              "open": "07:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "22:00",
+              "open": "07:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "22:00",
+              "open": "07:00"
+            }
+          ]
+        },
+        "latitude": 33.7602153,
+        "longitude": -117.8569644,
+        "name": "IHOP",
+        "phone": "(714) 953-7515",
+        "place_id": "ChIJlc9a_6LZ3IARmRp86khJ-t4",
+        "primary_type": "breakfast_restaurant",
+        "specials_checked_at": "2026-12-18T19:13:01Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "Specials In Santa Ana",
+            "url": "https://restaurants.ihop.com/en-us/ca/santa-ana/breakfast-1001-e-17th-st-916/specials"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "https://restaurants.ihop.com/en-us/ca/santa-ana/breakfast-1001-e-17th-st-916?utm_source=google&utm_medium=organic&utm_campaign=google_my_business&utm_term=916&utm_content=website"
+          }
+        ],
+        "types": [
+          "breakfast_restaurant",
+          "brunch_restaurant",
+          "diner",
+          "american_restaurant",
+          "family_restaurant",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "https://restaurants.ihop.com/en-us/ca/santa-ana/breakfast-1001-e-17th-st-916?utm_source=google&utm_medium=organic&utm_campaign=google_my_business&utm_term=916&utm_content=website"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "31252eeb18ab2f9c517766063494ba5110451ddd2772d94e74b5c72e53eda8cd",
+      "deals": [],
+      "extraction_version": 6,
+      "key": "a1926f7b1df87b121e82",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "page_text",
+        "label": "Website specials",
+        "url": "https://restaurants.ihop.com/en-us/ca/santa-ana/breakfast-1001-e-17th-st-916?utm_source=google&utm_medium=organic&utm_campaign=google_my_business&utm_term=916&utm_content=website"
+      },
+      "restaurant": {
+        "address": "1001 17th St, Santa Ana, CA 92701, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Santa Ana",
+        "google_maps_url": "https://maps.google.com/?cid=16067235198118140569&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "00:00",
+              "open": "07:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "22:00",
+              "open": "07:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "00:00",
+              "open": "07:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "22:00",
+              "open": "07:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "22:00",
+              "open": "07:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "22:00",
+              "open": "07:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "22:00",
+              "open": "07:00"
+            }
+          ]
+        },
+        "latitude": 33.7602153,
+        "longitude": -117.8569644,
+        "name": "IHOP",
+        "phone": "(714) 953-7515",
+        "place_id": "ChIJlc9a_6LZ3IARmRp86khJ-t4",
+        "primary_type": "breakfast_restaurant",
+        "specials_checked_at": "2026-12-18T19:13:01Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "Specials In Santa Ana",
+            "url": "https://restaurants.ihop.com/en-us/ca/santa-ana/breakfast-1001-e-17th-st-916/specials"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "https://restaurants.ihop.com/en-us/ca/santa-ana/breakfast-1001-e-17th-st-916?utm_source=google&utm_medium=organic&utm_campaign=google_my_business&utm_term=916&utm_content=website"
+          }
+        ],
+        "types": [
+          "breakfast_restaurant",
+          "brunch_restaurant",
+          "diner",
+          "american_restaurant",
+          "family_restaurant",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "https://restaurants.ihop.com/en-us/ca/santa-ana/breakfast-1001-e-17th-st-916?utm_source=google&utm_medium=organic&utm_campaign=google_my_business&utm_term=916&utm_content=website"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "0e16c1fbfa73ddd323cf763c805fd5068f04ec0d57843e51e4ff6406673e0fa5",
+      "deals": [],
+      "extraction_version": 6,
+      "key": "88af0a22055aab77909a",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "site_link",
+        "label": "Specials In Santa Ana",
+        "url": "https://restaurants.ihop.com/en-us/ca/santa-ana/breakfast-1740-e-edinger-ave-955/specials"
+      },
+      "restaurant": {
+        "address": "1740 E Edinger Ave, Santa Ana, CA 92705, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Santa Ana",
+        "google_maps_url": "https://maps.google.com/?cid=15581762249781199090&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "00:00",
+              "open": "07:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "22:00",
+              "open": "07:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "00:00",
+              "open": "07:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "22:00",
+              "open": "07:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "22:00",
+              "open": "07:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "22:00",
+              "open": "07:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "22:00",
+              "open": "07:00"
+            }
+          ]
+        },
+        "latitude": 33.726286099999996,
+        "longitude": -117.8417204,
+        "name": "IHOP",
+        "phone": "(714) 258-7127",
+        "place_id": "ChIJp3euOkXZ3IAR8sDM4DWKPdg",
+        "primary_type": "breakfast_restaurant",
+        "specials_checked_at": "2026-12-18T19:13:01Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "Specials In Santa Ana",
+            "url": "https://restaurants.ihop.com/en-us/ca/santa-ana/breakfast-1740-e-edinger-ave-955/specials"
+          }
+        ],
+        "types": [
+          "breakfast_restaurant",
+          "brunch_restaurant",
+          "diner",
+          "american_restaurant",
+          "family_restaurant",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "https://restaurants.ihop.com/en-us/ca/santa-ana/breakfast-1740-e-edinger-ave-955?utm_source=google&utm_medium=organic&utm_campaign=google_my_business&utm_term=955&utm_content=website"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "4c71f6429c1ce9ee65773b8aa666c0d663a9455c0ed084198ffccb473dea8e76",
+      "deals": [],
+      "extraction_version": 6,
+      "key": "93842128ea518808049b",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "site_link",
+        "label": "Specials In Santa Ana",
+        "url": "https://restaurants.ihop.com/en-us/ca/santa-ana/breakfast-2407-s.-bristol-st-3628/specials"
+      },
+      "restaurant": {
+        "address": "2407 S Bristol St, Santa Ana, CA 92704, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Santa Ana",
+        "google_maps_url": "https://maps.google.com/?cid=17964504508085857216&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {},
+        "latitude": 33.7149228,
+        "longitude": -117.8850529,
+        "name": "IHOP",
+        "phone": "(714) 617-5337",
+        "place_id": "ChIJUy2uZzzZ3IARwGtciqu9Tvk",
+        "primary_type": "breakfast_restaurant",
+        "specials_checked_at": "2026-12-18T19:13:01Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "Specials In Santa Ana",
+            "url": "https://restaurants.ihop.com/en-us/ca/santa-ana/breakfast-2407-s.-bristol-st-3628/specials"
+          }
+        ],
+        "types": [
+          "breakfast_restaurant",
+          "brunch_restaurant",
+          "diner",
+          "american_restaurant",
+          "family_restaurant",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "https://restaurants.ihop.com/en-us/ca/santa-ana/breakfast-2407-s.-bristol-st-3628?utm_source=google&utm_medium=organic&utm_campaign=google_my_business&utm_term=3628&utm_content=website"
+      },
+      "status": "pending"
     },
     {
       "content_hash": "28253ea54d11c9e95002769795a1ea90702f851fcc0f1e88c6f6282f9e25e179",
@@ -120859,244 +121312,6 @@
       "visual_status": "no_deals"
     },
     {
-      "content_hash": "8278772e5a6d71204e19bc0fed1113e5491f6ec9fabe927335a9a028fe22e22d",
-      "deals": [],
-      "extraction_version": 5,
-      "key": "8e65a60db8a32a818367",
-      "page": {
-        "confidence": "medium",
-        "discovered_via": "page_text",
-        "label": "Website specials",
-        "url": "http://sabrosomexicankitchen.com/"
-      },
-      "restaurant": {
-        "address": "13091 Harbor Blvd, Garden Grove, CA 92843, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=567103342733584282&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "21:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ]
-        },
-        "latitude": 33.7731312,
-        "longitude": -117.9207352,
-        "name": "Sabroso! Mexican Kitchen",
-        "phone": "(714) 537-7080",
-        "place_id": "ChIJUSYDtgbY3IARmmeSTnzB3gc",
-        "primary_type": "mexican_restaurant",
-        "specials_checked_at": "2026-10-08T20:04:26Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "known_path",
-            "label": "Daily Specials",
-            "url": "http://sabrosomexicankitchen.com/daily-specials"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "known_path",
-            "label": "Specials",
-            "url": "http://sabrosomexicankitchen.com/specials"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "known_path",
-            "label": "Weekday Specials",
-            "url": "http://sabrosomexicankitchen.com/weekday-specials"
-          },
-          {
-            "confidence": "medium",
-            "discovered_via": "page_text",
-            "label": "Website specials",
-            "url": "http://sabrosomexicankitchen.com/"
-          },
-          {
-            "confidence": "medium",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "http://sabrosomexicankitchen.com/garden-grove-anaheim-orange-county-sabroso-mexican-kitchen-happy-hours-specials"
-          }
-        ],
-        "types": [
-          "mexican_restaurant",
-          "brunch_restaurant",
-          "catering_service",
-          "breakfast_restaurant",
-          "seafood_restaurant",
-          "bar_and_grill",
-          "food_delivery",
-          "bar",
-          "service",
-          "restaurant",
-          "point_of_interest",
-          "food",
-          "establishment"
-        ],
-        "website_url": "http://sabrosomexicankitchen.com/"
-      },
-      "status": "pending"
-    },
-    {
-      "content_hash": "4d7143bae0c11f53343e4f4dc90bfdc4db77bdff949d77928bb064e6ea39f129",
-      "deals": [],
-      "extraction_version": 5,
-      "key": "0f35384c22e98c2d9481",
-      "page": {
-        "confidence": "medium",
-        "discovered_via": "site_link",
-        "label": "Specials",
-        "url": "http://sabrosomexicankitchen.com/garden-grove-anaheim-orange-county-sabroso-mexican-kitchen-happy-hours-specials"
-      },
-      "restaurant": {
-        "address": "13091 Harbor Blvd, Garden Grove, CA 92843, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=567103342733584282&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "21:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ]
-        },
-        "latitude": 33.7731312,
-        "longitude": -117.9207352,
-        "name": "Sabroso! Mexican Kitchen",
-        "phone": "(714) 537-7080",
-        "place_id": "ChIJUSYDtgbY3IARmmeSTnzB3gc",
-        "primary_type": "mexican_restaurant",
-        "specials_checked_at": "2026-10-08T20:04:26Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "known_path",
-            "label": "Daily Specials",
-            "url": "http://sabrosomexicankitchen.com/daily-specials"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "known_path",
-            "label": "Specials",
-            "url": "http://sabrosomexicankitchen.com/specials"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "known_path",
-            "label": "Weekday Specials",
-            "url": "http://sabrosomexicankitchen.com/weekday-specials"
-          },
-          {
-            "confidence": "medium",
-            "discovered_via": "page_text",
-            "label": "Website specials",
-            "url": "http://sabrosomexicankitchen.com/"
-          },
-          {
-            "confidence": "medium",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "http://sabrosomexicankitchen.com/garden-grove-anaheim-orange-county-sabroso-mexican-kitchen-happy-hours-specials"
-          }
-        ],
-        "types": [
-          "mexican_restaurant",
-          "brunch_restaurant",
-          "catering_service",
-          "breakfast_restaurant",
-          "seafood_restaurant",
-          "bar_and_grill",
-          "food_delivery",
-          "bar",
-          "service",
-          "restaurant",
-          "point_of_interest",
-          "food",
-          "establishment"
-        ],
-        "website_url": "http://sabrosomexicankitchen.com/"
-      },
-      "status": "pending"
-    },
-    {
       "content_hash": "",
       "deals": [],
       "error": "RuntimeError: <urlopen error [Errno 111] Connection refused>",
@@ -128973,109 +129188,6 @@
           "establishment"
         ],
         "website_url": "https://www.thestand.com/?y_source=1_MTI2NDE5NDMtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
-      },
-      "status": "pending"
-    },
-    {
-      "content_hash": "d0e9323088916ebeaa81233cc3e6e265d43cab0adb9241856609e698eabbf264",
-      "deals": [],
-      "extraction_version": 5,
-      "key": "44a0f8cdd743c88cde99",
-      "page": {
-        "confidence": "medium",
-        "discovered_via": "page_text",
-        "label": "Website specials",
-        "url": "https://vintagecafewestminster.com/"
-      },
-      "restaurant": {
-        "address": "10110 Westminster Ave Ste A, Garden Grove, CA 92843, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=17677487522455404963&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "21:00",
-              "open": "09:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "19:00",
-              "open": "11:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "21:00",
-              "open": "09:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "21:00",
-              "open": "09:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "19:00",
-              "open": "11:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "19:00",
-              "open": "11:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "19:00",
-              "open": "11:00"
-            }
-          ]
-        },
-        "latitude": 33.7589414,
-        "longitude": -117.95290909999999,
-        "name": "The Vintage 1979",
-        "phone": "(657) 251-0132",
-        "place_id": "ChIJI6THgiUn3YARo8FaCT4NU_U",
-        "primary_type": "coffee_shop",
-        "specials_checked_at": "2026-10-08T20:04:26Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Deals by text",
-            "url": "https://vintagecafewestminster.com/join"
-          },
-          {
-            "confidence": "medium",
-            "discovered_via": "page_text",
-            "label": "Website specials",
-            "url": "https://vintagecafewestminster.com/"
-          }
-        ],
-        "types": [
-          "coffee_shop",
-          "cafe",
-          "cake_shop",
-          "tea_house",
-          "bakery",
-          "dessert_shop",
-          "confectionery",
-          "food_store",
-          "manufacturer",
-          "store",
-          "wholesaler",
-          "service",
-          "point_of_interest",
-          "food",
-          "establishment"
-        ],
-        "website_url": "https://vintagecafewestminster.com/"
       },
       "status": "pending"
     },
@@ -141574,229 +141686,6 @@
       "url": "https://rubios.com/weekly-deals/"
     },
     {
-      "city": "Garden Grove",
-      "location": {
-        "address": "13091 Harbor Blvd, Garden Grove, CA 92843, USA",
-        "business_status": "OPERATIONAL",
-        "google_maps_url": "https://maps.google.com/?cid=567103342733584282&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "21:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ]
-        },
-        "latitude": 33.7731312,
-        "longitude": -117.9207352,
-        "phone": "(714) 537-7080",
-        "place_id": "ChIJUSYDtgbY3IARmmeSTnzB3gc"
-      },
-      "name": "Sabroso! Mexican Kitchen",
-      "notes": "AI-extracted from an official restaurant page; source evidence checked",
-      "options": {
-        "ai_extracted": true,
-        "static_deals": [
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [
-              "sunday"
-            ],
-            "applies_month_days": [],
-            "categories": [
-              "drink",
-              "food"
-            ],
-            "details": [
-              "Happy Hour on our Bar Top & Patio during NFL Football Games."
-            ],
-            "source_evidence": [
-              "Sunday December 6th",
-              "Come and join us for Sunday Funday NFL Football Games. Happy Hour on our Bar Top & Patio!!!!",
-              "10:00 AM - 10:00 PM"
-            ],
-            "summary": "Happy Hour on Bar Top & Patio",
-            "time_window": "10:00 AM - 10:00 PM",
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.98,
-            "applies_days": [
-              "tuesday"
-            ],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "$2 off all appetizers.",
-              "$10 Classic Margarita.",
-              "$8 Well drinks.",
-              "$6 Sabroso House Blonde.",
-              "$8 Select Wine."
-            ],
-            "source_evidence": [
-              "Tuesday December 8th",
-              "Come and Join Us for Taco Tuesday! $2 off Appetizers All Appetizers. $10 Classic Margarita, $8 Well, $6 Sabroso House Blonde, $8 Select Wine,",
-              "11:00 AM - 09:00 PM"
-            ],
-            "summary": "Taco Tuesday: $2 off Apps & Drink Specials",
-            "time_window": "11:00 AM - 09:00 PM",
-            "valid_through": null
-          }
-        ]
-      },
-      "url": "http://sabrosomexicankitchen.com/daily-specials"
-    },
-    {
-      "city": "Garden Grove",
-      "location": {
-        "address": "13091 Harbor Blvd, Garden Grove, CA 92843, USA",
-        "business_status": "OPERATIONAL",
-        "google_maps_url": "https://maps.google.com/?cid=567103342733584282&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "22:00",
-              "open": "11:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "21:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "21:00",
-              "open": "11:00"
-            }
-          ]
-        },
-        "latitude": 33.7731312,
-        "longitude": -117.9207352,
-        "phone": "(714) 537-7080",
-        "place_id": "ChIJUSYDtgbY3IARmmeSTnzB3gc"
-      },
-      "name": "Sabroso! Mexican Kitchen",
-      "notes": "AI-extracted from an official restaurant page; source evidence checked",
-      "options": {
-        "ai_extracted": true,
-        "static_deals": [
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [
-              "sunday"
-            ],
-            "applies_month_days": [],
-            "categories": [
-              "drink",
-              "food"
-            ],
-            "details": [
-              "Happy Hour available on Bar Top and Patio",
-              "NFL Football Games"
-            ],
-            "source_evidence": [
-              "Sunday Funday NFL Football Games. Happy Hour on our Bar Top & Patio!!!!",
-              "10:00 AM - 10:00 PM"
-            ],
-            "summary": "Sunday Funday Happy Hour on Bar Top & Patio",
-            "time_window": "10:00 AM - 10:00 PM",
-            "valid_through": null
-          },
-          {
-            "ai_confidence": 0.95,
-            "applies_days": [
-              "tuesday"
-            ],
-            "applies_month_days": [],
-            "categories": [
-              "food",
-              "drink"
-            ],
-            "details": [
-              "$2 off all appetizers",
-              "$10 Classic Margarita",
-              "$8 Well drinks",
-              "$6 Sabroso House Blonde",
-              "$8 Select Wine"
-            ],
-            "source_evidence": [
-              "Come and Join Us for Taco Tuesday! $2 off Appetizers All Appetizers. $10 Classic Margarita, $8 Well, $6 Sabroso House Blonde, $8 Select Wine,",
-              "11:00 AM - 09:00 PM"
-            ],
-            "summary": "Taco Tuesday: $2 off appetizers & drink specials",
-            "time_window": "11:00 AM - 09:00 PM",
-            "valid_through": null
-          }
-        ]
-      },
-      "url": "http://sabrosomexicankitchen.com/weekday-specials"
-    },
-    {
       "city": "Huntington Beach",
       "location": {
         "address": "5932 Warner Ave, Huntington Beach, CA 92649, USA",
@@ -151833,19 +151722,19 @@
     }
   ],
   "summary": {
-    "candidate_pages": 1060,
-    "failed_pages": 270,
-    "pending_pages": 213,
-    "processed_pages": 577,
-    "published_deals": 396,
-    "published_sources": 173,
+    "candidate_pages": 1064,
+    "failed_pages": 280,
+    "pending_pages": 214,
+    "processed_pages": 570,
+    "published_deals": 392,
+    "published_sources": 171,
     "render_attempts": 8,
     "rendered_pages": 3,
     "reported_pages": 0,
-    "visual_assets_checked": 12,
+    "visual_assets_checked": 10,
     "visual_attempts": 4,
     "visual_cache_hits": 0,
-    "visual_candidates": 249,
+    "visual_candidates": 263,
     "visual_deals": 36,
     "visual_pages": 14
   }

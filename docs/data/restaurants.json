@@ -14,8 +14,8 @@
     },
     "Garden Grove": {
       "activated_at": "2026-10-08T20:08:06Z",
-      "last_refreshed": "2026-11-12T21:35:10Z",
-      "restaurant_count": 356,
+      "last_refreshed": "2026-12-18T19:13:12Z",
+      "restaurant_count": 374,
       "status": "active"
     },
     "Huntington Beach": {
@@ -88,25 +88,25 @@
       "Santa Ana",
       "Stanton"
     ],
-    "closed_count": 120,
+    "closed_count": 119,
     "failed_map_cells": 0,
-    "last_scan_map_cells": 49,
+    "last_scan_map_cells": 63,
     "last_scanned_cities": [
-      "Stanton"
+      "Garden Grove"
     ],
-    "last_source_scan_at": "2026-12-17T19:21:21Z",
+    "last_source_scan_at": "2026-12-18T19:13:12Z",
     "map_cells": 556,
-    "official_websites": 1967,
-    "operational_count": 2672,
+    "official_websites": 1982,
+    "operational_count": 2691,
     "queued_cities": [],
-    "restaurant_count": 2792,
+    "restaurant_count": 2810,
     "source_sites_checked": 12,
-    "specials_pages_found": 468,
-    "successful_map_cells": 49
+    "specials_pages_found": 471,
+    "successful_map_cells": 63
   },
   "discovery_version": 4,
-  "generated_at": "2026-12-17T19:21:21Z",
-  "refresh_after": "2026-12-17T21:35:10Z",
+  "generated_at": "2026-12-18T19:13:12Z",
+  "refresh_after": "2026-12-24T22:27:39Z",
   "restaurants": [
     {
       "address": "12885 Beach Blvd #1, Stanton, CA 90680, USA",
@@ -490,9 +490,9 @@
         "coffee_shop",
         "cafe",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://findaloco.com/en/directory/3-em/"
@@ -1156,17 +1156,17 @@
       "specials_pages": [],
       "types": [
         "cafe",
+        "snack_bar",
+        "meal_takeaway",
         "tea_store",
         "tea_house",
-        "snack_bar",
         "dessert_shop",
         "confectionery",
-        "meal_takeaway",
         "food_store",
+        "store",
         "restaurant",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://7leavescafe.com/"
@@ -1430,9 +1430,10 @@
       "name": "777 Restaurant",
       "phone": "(657) 667-0066",
       "place_id": "ChIJ73OyjmUp3YARZYj-XEb_qdI",
-      "primary_type": "restaurant",
+      "primary_type": "vietnamese_restaurant",
       "specials_pages": [],
       "types": [
+        "vietnamese_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -1631,17 +1632,26 @@
       "phone": "(714) 591-5267",
       "place_id": "ChIJzZ4CThgp3YARnFgZDPvXm04",
       "primary_type": "vietnamese_restaurant",
-      "specials_pages": [],
+      "specials_checked_at": "2026-12-18T19:13:01Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "medium",
+          "discovered_via": "page_text",
+          "label": "Website specials",
+          "url": "https://www.anuquan.co/"
+        }
+      ],
       "types": [
         "vietnamese_restaurant",
         "family_restaurant",
         "asian_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "https://www.anuquan.co/"
     },
     {
       "address": "3334 West Coast Hwy, Newport Beach, CA 92663, USA",
@@ -2834,7 +2844,7 @@
       "hours": {
         "friday": [
           {
-            "close": "00:00",
+            "close": "21:00",
             "open": "09:00"
           }
         ],
@@ -2846,7 +2856,7 @@
         ],
         "saturday": [
           {
-            "close": "00:00",
+            "close": "21:00",
             "open": "09:00"
           }
         ],
@@ -2877,7 +2887,7 @@
       },
       "latitude": 33.801659199999996,
       "longitude": -117.97513509999999,
-      "name": "Ai Pho",
+      "name": "AI Pho",
       "phone": "(657) 656-8888",
       "place_id": "ChIJqZYxZUsp3YARA998NroXVyM",
       "primary_type": "asian_restaurant",
@@ -2887,8 +2897,8 @@
       "types": [
         "asian_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://aipho.info/"
@@ -3077,8 +3087,8 @@
         "italian_restaurant",
         "european_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.aldentepastaoc.com/"
@@ -4460,19 +4470,19 @@
       "specials_pages": [],
       "types": [
         "american_restaurant",
-        "catering_service",
         "asian_restaurant",
-        "food_delivery",
-        "italian_restaurant",
-        "bakery",
-        "european_restaurant",
         "mexican_restaurant",
+        "catering_service",
+        "food_delivery",
+        "bakery",
+        "italian_restaurant",
+        "european_restaurant",
         "food_store",
-        "service",
         "restaurant",
         "food",
         "point_of_interest",
         "store",
+        "service",
         "establishment"
       ],
       "website_url": "https://www.amarithfarmhouse.com/"
@@ -5356,12 +5366,12 @@
       "specials_pages": [],
       "types": [
         "hamburger_restaurant",
-        "breakfast_restaurant",
         "fast_food_restaurant",
+        "breakfast_restaurant",
         "american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://angelosburgersca.com/"
@@ -5493,17 +5503,105 @@
     },
     {
       "address": "12910 Harbor Blvd, Garden Grove, CA 92840, USA",
-      "business_status": "CLOSED_TEMPORARILY",
+      "business_status": "OPERATIONAL",
       "city": "Garden Grove",
       "google_maps_url": "https://maps.google.com/?cid=5136631410273686739&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {},
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ]
+      },
       "latitude": 33.7747861,
       "longitude": -117.91725559999999,
       "name": "Anjoy Pho",
       "phone": "(657) 251-0100",
       "place_id": "ChIJddEKjiLZ3IAR0xR6dw37SEc",
       "primary_type": "vietnamese_restaurant",
-      "specials_pages": [],
+      "specials_checked_at": "2026-12-18T19:13:01Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "high",
+          "discovered_via": "known_path",
+          "label": "Daily Specials",
+          "url": "http://anjoypho.us/daily-specials"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "known_path",
+          "label": "Dailyspecials",
+          "url": "http://anjoypho.us/dailyspecials"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "known_path",
+          "label": "Deals",
+          "url": "http://anjoypho.us/deals"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "known_path",
+          "label": "Happy Hour",
+          "url": "http://anjoypho.us/happy-hour"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "known_path",
+          "label": "Promotions",
+          "url": "http://anjoypho.us/promotions"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "known_path",
+          "label": "Specials",
+          "url": "http://anjoypho.us/specials"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "known_path",
+          "label": "Weekday Lunch",
+          "url": "http://anjoypho.us/weekday-lunch"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "known_path",
+          "label": "Weekday Specials",
+          "url": "http://anjoypho.us/weekday-specials"
+        }
+      ],
       "types": [
         "vietnamese_restaurant",
         "restaurant",
@@ -6636,8 +6734,8 @@
       "types": [
         "korean_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -7540,7 +7638,7 @@
         ],
         "wednesday": [
           {
-            "close": "00:00",
+            "close": "02:00",
             "open": "15:00"
           }
         ]
@@ -7593,21 +7691,15 @@
       ],
       "types": [
         "asian_fusion_restaurant",
-        "lounge_bar",
-        "brunch_restaurant",
-        "asian_restaurant",
-        "tea_house",
-        "fusion_restaurant",
         "sports_bar",
-        "coffee_shop",
-        "cafe",
+        "fusion_restaurant",
+        "asian_restaurant",
+        "lounge_bar",
         "night_club",
         "bar",
-        "food_store",
-        "store",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://aumbeerhouse.com/"
@@ -7673,14 +7765,14 @@
       "types": [
         "american_restaurant",
         "hamburger_restaurant",
+        "brunch_restaurant",
+        "vegan_restaurant",
+        "mexican_restaurant",
         "breakfast_restaurant",
         "diner",
         "sandwich_shop",
-        "vegan_restaurant",
         "vegetarian_restaurant",
         "family_restaurant",
-        "brunch_restaurant",
-        "mexican_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -8358,13 +8450,13 @@
       "types": [
         "mexican_restaurant",
         "latin_american_restaurant",
-        "lounge_bar",
         "karaoke",
+        "lounge_bar",
         "night_club",
         "bar",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.aztecaoc.com/index.html"
@@ -8484,8 +8576,6 @@
       "phone": "(714) 750-8888",
       "place_id": "ChIJg5sZnfHX3IARNrlgNel7UCs",
       "primary_type": "chinese_restaurant",
-      "specials_checked_at": "2026-11-12T21:33:48Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "chinese_restaurant",
@@ -8494,7 +8584,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://babypandachinese.shop/"
+      "website_url": ""
     },
     {
       "address": "18748 Beach Blvd, Huntington Beach, CA 92648, USA",
@@ -9443,8 +9533,8 @@
       "types": [
         "bakery",
         "food_store",
-        "store",
         "food",
+        "store",
         "point_of_interest",
         "establishment"
       ],
@@ -10024,7 +10114,7 @@
       "website_url": ""
     },
     {
-      "address": "11901 Westminster Ave Ste i, Garden Grove, CA 92843, USA",
+      "address": "12081 Brookhurst St, Garden Grove, CA 92840, USA",
       "business_status": "OPERATIONAL",
       "city": "Garden Grove",
       "google_maps_url": "https://maps.google.com/?cid=12588744960733618929&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
@@ -10054,8 +10144,8 @@
           }
         ]
       },
-      "latitude": 33.7606466,
-      "longitude": -117.9218704,
+      "latitude": 33.7875,
+      "longitude": -117.9597222,
       "name": "Bami & Brew",
       "phone": "(949) 283-8087",
       "place_id": "ChIJTzNFeZDZ3IAR8SKEANg0tK4",
@@ -10064,8 +10154,8 @@
       "types": [
         "vietnamese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -11117,8 +11207,8 @@
         "filipino_restaurant",
         "korean_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.ocbarrio.com/"
@@ -13172,6 +13262,70 @@
       "website_url": "https://betterbuzzcoffee.com/"
     },
     {
+      "address": "8891 W Garden Grove Blvd, Garden Grove, CA 92844, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Garden Grove",
+      "google_maps_url": "https://maps.google.com/?cid=10009075023570191098&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "20:30",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:30",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:30",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:30",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:30",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:30",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:30",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.7743988,
+      "longitude": -117.97722499999999,
+      "name": "BHC Chicken",
+      "phone": "(657) 251-0158",
+      "place_id": "ChIJVQFLVUgp3YAR-sIiHrRg54o",
+      "primary_type": "restaurant",
+      "specials_pages": [],
+      "types": [
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "16537 Brookhurst St, Fountain Valley, CA 92708, USA",
       "business_status": "OPERATIONAL",
       "city": "Fountain Valley",
@@ -13813,8 +13967,8 @@
       "types": [
         "chicken_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://birdtalkchicken.com/"
@@ -13953,8 +14107,8 @@
       "types": [
         "taco_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -14545,8 +14699,8 @@
         "afghani_restaurant",
         "middle_eastern_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://biryani-boys.com/"
@@ -15399,16 +15553,16 @@
       ],
       "types": [
         "pizza_restaurant",
-        "meal_takeaway",
         "pizza_delivery",
         "meal_delivery",
         "food_delivery",
-        "fast_food_restaurant",
         "italian_restaurant",
+        "fast_food_restaurant",
+        "meal_takeaway",
         "european_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://locations.blazepizza.com/us/ca/garden-grove/blazepizza-1111"
@@ -16873,10 +17027,10 @@
       "specials_pages": [],
       "types": [
         "cajun_restaurant",
-        "seafood_restaurant",
         "chicken_wings_restaurant",
-        "american_restaurant",
         "meal_takeaway",
+        "seafood_restaurant",
+        "american_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -17773,8 +17927,8 @@
         "coffee_shop",
         "cafe",
         "food_store",
-        "store",
         "food",
+        "store",
         "point_of_interest",
         "establishment"
       ],
@@ -18890,6 +19044,82 @@
         "establishment"
       ],
       "website_url": "http://www.buddhasfavorite.com/"
+    },
+    {
+      "address": "13101 Harbor Blvd, Garden Grove, CA 92843, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Garden Grove",
+      "google_maps_url": "https://maps.google.com/?cid=15843310375048614121&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "20:45",
+            "open": "11:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:45",
+            "open": "11:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:45",
+            "open": "10:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:45",
+            "open": "11:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:45",
+            "open": "11:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:45",
+            "open": "11:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:45",
+            "open": "11:30"
+          }
+        ]
+      },
+      "latitude": 33.7729613,
+      "longitude": -117.92162940000001,
+      "name": "Buddy V's Cake Slice",
+      "phone": "(888) 801-0253",
+      "place_id": "ChIJA3icXQHZ3IAR6ZAIO9i-3ts",
+      "primary_type": "cake_shop",
+      "specials_checked_at": "2026-12-18T19:13:01Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "cake_shop",
+        "bakery",
+        "meal_delivery",
+        "dessert_shop",
+        "confectionery",
+        "food_delivery",
+        "food_store",
+        "wholesaler",
+        "manufacturer",
+        "store",
+        "food",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "website_url": "https://order.buddyvscakeslice.com/store/24672067"
     },
     {
       "address": "150 Paularino Ave Bldg B, Costa Mesa, CA 92626, USA",
@@ -20269,6 +20499,27 @@
       "website_url": "https://findaloco.com/en/directory/banh-mi-so-1/"
     },
     {
+      "address": "11581 Eudora Ln, Garden Grove, CA 92840, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Garden Grove",
+      "google_maps_url": "https://maps.google.com/?cid=17687742941205544294&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.7924492,
+      "longitude": -117.93110159999998,
+      "name": "B\u00e1nh tr\u00e1ng ngon",
+      "phone": "",
+      "place_id": "ChIJKT8iOAAp3YARZr36yH18d_U",
+      "primary_type": "restaurant",
+      "specials_pages": [],
+      "types": [
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "6944 Westminster Blvd., Westminster, CA 92683, USA",
       "business_status": "OPERATIONAL",
       "city": "Westminster",
@@ -20379,8 +20630,8 @@
       "types": [
         "vietnamese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -20593,13 +20844,13 @@
       "types": [
         "cake_shop",
         "wholesaler",
-        "manufacturer",
         "bakery",
         "food_store",
-        "store",
-        "service",
-        "point_of_interest",
+        "manufacturer",
         "food",
+        "store",
+        "point_of_interest",
+        "service",
         "establishment"
       ],
       "website_url": ""
@@ -21115,8 +21366,8 @@
       "specials_pages": [],
       "types": [
         "cafe",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -21698,6 +21949,75 @@
       "website_url": ""
     },
     {
+      "address": "10947 Westminster Ave, Garden Grove, CA 92843, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Garden Grove",
+      "google_maps_url": "https://maps.google.com/?cid=5672499415120807758&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "20:00",
+            "open": "06:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:00",
+            "open": "06:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:00",
+            "open": "06:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:00",
+            "open": "06:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:00",
+            "open": "06:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:00",
+            "open": "06:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:00",
+            "open": "06:00"
+          }
+        ]
+      },
+      "latitude": 33.7604529,
+      "longitude": -117.9382983,
+      "name": "Cafe Galang",
+      "phone": "(657) 251-0489",
+      "place_id": "ChIJJx4T2Pon3YARTgfj8inEuE4",
+      "primary_type": "coffee_shop",
+      "specials_checked_at": "2026-12-18T19:13:01Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "coffee_shop",
+        "cafe",
+        "food_store",
+        "store",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://cafegalang.com/"
+    },
+    {
       "address": "7651 Garden Grove Blvd, Garden Grove, CA 92841, USA",
       "business_status": "OPERATIONAL",
       "city": "Garden Grove",
@@ -21880,8 +22200,8 @@
       "types": [
         "bakery",
         "food_store",
-        "store",
         "food",
+        "store",
         "point_of_interest",
         "establishment"
       ],
@@ -22846,16 +23166,16 @@
       "specials_pages": [],
       "types": [
         "coffee_shop",
-        "tea_house",
         "cafe",
+        "brunch_restaurant",
+        "tea_house",
         "dessert_shop",
         "confectionery",
-        "brunch_restaurant",
         "food_store",
+        "store",
         "restaurant",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": ""
@@ -26482,9 +26802,9 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "chicken_restaurant",
         "western_restaurant",
         "hamburger_restaurant",
+        "chicken_restaurant",
         "american_restaurant",
         "restaurant",
         "food",
@@ -27176,23 +27496,23 @@
       ],
       "types": [
         "italian_restaurant",
-        "pizza_delivery",
-        "catering_service",
-        "pizza_restaurant",
         "banquet_hall",
-        "gastropub",
         "family_restaurant",
+        "gastropub",
+        "catering_service",
+        "pizza_delivery",
         "meal_delivery",
         "food_delivery",
-        "event_venue",
+        "pizza_restaurant",
         "bar",
+        "food_store",
+        "event_venue",
         "meal_takeaway",
         "european_restaurant",
-        "food_store",
-        "service",
         "restaurant",
         "food",
         "point_of_interest",
+        "service",
         "store",
         "establishment"
       ],
@@ -27265,6 +27585,79 @@
         "establishment"
       ],
       "website_url": "https://order.chownow.com/order/35796/locations/58221"
+    },
+    {
+      "address": "8511 Westminster Blvd., Garden Grove, CA 92844, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Garden Grove",
+      "google_maps_url": "https://maps.google.com/?cid=18343351228618235119&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "19:00",
+            "open": "05:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "19:00",
+            "open": "05:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "19:00",
+            "open": "05:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "19:00",
+            "open": "05:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "19:00",
+            "open": "05:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "19:00",
+            "open": "05:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "19:00",
+            "open": "05:00"
+          }
+        ]
+      },
+      "latitude": 33.7596659,
+      "longitude": -117.9807079,
+      "name": "Carrot and Daikon Banh Mi",
+      "phone": "(657) 400-9041",
+      "place_id": "ChIJXaQRBJUn3YAR79wDVMGskP4",
+      "primary_type": "vietnamese_restaurant",
+      "specials_checked_at": "2026-12-18T19:13:01Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "vietnamese_restaurant",
+        "coffee_shop",
+        "sandwich_shop",
+        "fast_food_restaurant",
+        "cafe",
+        "food_store",
+        "restaurant",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.carrotanddaikon.com/"
     },
     {
       "address": "9016 Bolsa Ave, Westminster, CA 92683, USA",
@@ -28158,6 +28551,28 @@
       "specials_pages": [],
       "types": [
         "mexican_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
+      "address": "Garden Grove, CA 92841, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Garden Grove",
+      "google_maps_url": "https://maps.google.com/?cid=13296064937030368386&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.802937199999995,
+      "longitude": -117.96120499999999,
+      "name": "Cha54day",
+      "phone": "(714) 388-6351",
+      "place_id": "ChIJYXc66lEo3YARgrw4Wp0chbg",
+      "primary_type": "vietnamese_restaurant",
+      "specials_pages": [],
+      "types": [
+        "vietnamese_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -29220,7 +29635,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "https://www.instagram.com/chavasstreet/"
     },
     {
       "address": "18029 Beach Blvd, Huntington Beach, CA 92648, USA",
@@ -30184,9 +30599,9 @@
         "coffee_shop",
         "cafe",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://chilla-149587.square.site/?location_id=LV53QXZY29XHK&fulfillment=PICKUP#KEMK5VPTDV7Y7GL3OIY3PPFF"
@@ -31878,17 +32293,17 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "catering_service",
-        "taco_restaurant",
         "burrito_restaurant",
-        "meal_takeaway",
-        "food_delivery",
+        "catering_service",
         "shipping_service",
+        "food_delivery",
+        "taco_restaurant",
         "mexican_restaurant",
-        "service",
+        "meal_takeaway",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
+        "service",
         "establishment"
       ],
       "website_url": "https://locations.chipotle.com/ca/garden-grove/9737-chapman-ave?utm_source=google&utm_medium=yext&utm_campaign=yext_listings?restaurant=2545"
@@ -32559,8 +32974,8 @@
       "types": [
         "vietnamese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -33653,10 +34068,10 @@
       "specials_pages": [],
       "types": [
         "bakery",
-        "point_of_interest",
         "food_store",
-        "store",
         "food",
+        "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": ""
@@ -34373,12 +34788,12 @@
       "types": [
         "donut_shop",
         "dessert_shop",
-        "confectionery",
         "bakery",
-        "point_of_interest",
+        "confectionery",
         "food_store",
-        "store",
         "food",
+        "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": ""
@@ -34831,10 +35246,53 @@
     },
     {
       "address": "12912 Harbor Blvd, Garden Grove, CA 92840, USA",
-      "business_status": "CLOSED_TEMPORARILY",
+      "business_status": "OPERATIONAL",
       "city": "Garden Grove",
       "google_maps_url": "https://maps.google.com/?cid=6973777977728000213&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {},
+      "hours": {
+        "friday": [
+          {
+            "close": "16:00",
+            "open": "07:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "16:00",
+            "open": "07:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "16:00",
+            "open": "08:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "16:00",
+            "open": "08:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "16:00",
+            "open": "07:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "16:00",
+            "open": "07:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "16:00",
+            "open": "07:00"
+          }
+        ]
+      },
       "latitude": 33.7747437,
       "longitude": -117.91736459999998,
       "name": "Cool Cat Coffee",
@@ -34846,11 +35304,11 @@
         "coffee_shop",
         "wine_bar",
         "cafe",
-        "food_store",
         "bar",
-        "store",
+        "food_store",
         "restaurant",
         "food",
+        "store",
         "point_of_interest",
         "establishment"
       ],
@@ -35434,9 +35892,9 @@
       "types": [
         "bakery",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://www.costco.com/warehouse-locations/garden-grove-ca-126.html"
@@ -36232,9 +36690,9 @@
       "types": [
         "bakery",
         "food_store",
+        "food",
         "store",
         "point_of_interest",
-        "food",
         "establishment"
       ],
       "website_url": "https://chihuaquecristal1.wixsite.com/crissweets"
@@ -36819,8 +37277,8 @@
         "confectionery",
         "bakery",
         "food_store",
-        "store",
         "food",
+        "store",
         "point_of_interest",
         "establishment"
       ],
@@ -37775,8 +38233,8 @@
         "confectionery",
         "bakery",
         "food_store",
-        "store",
         "food",
+        "store",
         "point_of_interest",
         "establishment"
       ],
@@ -38499,15 +38957,15 @@
       "specials_pages": [],
       "types": [
         "pizza_restaurant",
-        "italian_restaurant",
-        "european_restaurant",
         "dessert_shop",
         "confectionery",
+        "italian_restaurant",
         "food_store",
+        "european_restaurant",
         "store",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://danyspizzaandcakes.menufy.com/"
@@ -39113,7 +39571,7 @@
         ],
         "thursday": [
           {
-            "close": "03:30",
+            "close": "22:00",
             "open": "04:30"
           }
         ],
@@ -39148,13 +39606,13 @@
       ],
       "types": [
         "fast_food_restaurant",
-        "hamburger_restaurant",
-        "breakfast_restaurant",
-        "taco_restaurant",
         "vegan_restaurant",
-        "vegetarian_restaurant",
-        "meal_takeaway",
+        "taco_restaurant",
+        "hamburger_restaurant",
         "mexican_restaurant",
+        "meal_takeaway",
+        "breakfast_restaurant",
+        "vegetarian_restaurant",
         "american_restaurant",
         "restaurant",
         "food",
@@ -40665,36 +41123,36 @@
       "city": "Garden Grove",
       "google_maps_url": "https://maps.google.com/?cid=7322118259809800825&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
       "hours": {},
-      "latitude": 33.769590799999996,
-      "longitude": -117.9200812,
+      "latitude": 33.76959860000001,
+      "longitude": -117.9200604,
       "name": "Denny's Restaurant",
       "phone": "(714) 638-7751",
       "place_id": "ChIJrf_EawbY3IAReVJdV8NjnWU",
       "primary_type": "restaurant",
-      "specials_checked_at": "2026-11-12T21:33:48Z",
+      "specials_checked_at": "2026-12-18T19:13:01Z",
       "specials_discovery_version": 4,
       "specials_pages": [
         {
           "confidence": "medium",
           "discovered_via": "page_text",
           "label": "Website specials",
-          "url": "https://locations.dennys.com/CA/GARDEN-GROVE/247985?utm_source=G&utm_medium=organic&utm_campaign=DAC"
+          "url": "https://locations.dennys.com/ca/garden-grove/247985?utm_source=G&utm_medium=organic&utm_campaign=DAC"
         }
       ],
       "types": [
         "restaurant",
-        "hamburger_restaurant",
-        "breakfast_restaurant",
+        "family_restaurant",
         "diner",
         "sandwich_shop",
-        "family_restaurant",
+        "breakfast_restaurant",
         "brunch_restaurant",
+        "hamburger_restaurant",
         "american_restaurant",
         "food",
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://locations.dennys.com/CA/GARDEN-GROVE/247985?utm_source=G&utm_medium=organic&utm_campaign=DAC"
+      "website_url": "https://locations.dennys.com/ca/garden-grove/247985?utm_source=G&utm_medium=organic&utm_campaign=DAC"
     },
     {
       "address": "1501 W 17th St, Santa Ana, CA 92706, USA",
@@ -40865,8 +41323,8 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -41079,13 +41537,13 @@
       "specials_pages": [],
       "types": [
         "donut_shop",
+        "bakery",
         "dessert_shop",
         "confectionery",
-        "bakery",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": ""
@@ -41266,8 +41724,8 @@
         "cafe",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -42989,9 +43447,9 @@
         "donut_shop",
         "bakery",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": ""
@@ -44119,18 +44577,18 @@
       ],
       "types": [
         "coffee_shop",
-        "bagel_shop",
-        "breakfast_restaurant",
         "donut_shop",
-        "meal_takeaway",
+        "breakfast_restaurant",
         "fast_food_restaurant",
         "cafe",
+        "bagel_shop",
         "bakery",
+        "meal_takeaway",
         "food_store",
-        "store",
         "restaurant",
-        "point_of_interest",
         "food",
+        "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.dunkindonuts.com/locations/us/ca/garden-grove/12681-harbor-blvd/store-353851/?utm_source=google&utm_medium=local&utm_campaign=localmaps&utm_content=353851&y_source=1_MTIxMDk2OTItNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
@@ -45775,8 +46233,8 @@
       "types": [
         "breakfast_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://eggbred.com/"
@@ -46121,16 +46579,16 @@
       ],
       "types": [
         "bagel_shop",
-        "breakfast_restaurant",
         "fast_food_restaurant",
         "coffee_shop",
         "cafe",
+        "breakfast_restaurant",
         "bakery",
-        "restaurant",
-        "point_of_interest",
         "food_store",
         "store",
+        "restaurant",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://locations.einsteinbros.com/us/ca/garden-grove/12979-beach-blvd?utm_source=gbp&utm_medium=organic&utm_campaign=EBB_Garden_Grove_gbp_organic_evergreen&y_source=1_MjAxODk3NDIxMy03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
@@ -48083,6 +48541,30 @@
       "website_url": ""
     },
     {
+      "address": "14147 Grand Meadows, Garden Grove, CA 92843, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Garden Grove",
+      "google_maps_url": "https://maps.google.com/?cid=5042544178489662504&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.7571873,
+      "longitude": -117.95139289999997,
+      "name": "El poblano chips",
+      "phone": "(714) 567-1900",
+      "place_id": "ChIJKT_urMMn3YARKBwXuza3-kU",
+      "primary_type": "fish_and_chips_restaurant",
+      "specials_pages": [],
+      "types": [
+        "fish_and_chips_restaurant",
+        "british_restaurant",
+        "european_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "1180 S Bristol St #105, Santa Ana, CA 92704, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -48864,15 +49346,9 @@
       "phone": "(714) 638-7375",
       "place_id": "ChIJNRqGlAbY3IARtBZTMN3Efp8",
       "primary_type": "mexican_restaurant",
-      "specials_checked_at": "2026-11-12T21:33:48Z",
+      "specials_checked_at": "2026-12-18T19:13:01Z",
       "specials_discovery_version": 4,
       "specials_pages": [
-        {
-          "confidence": "medium",
-          "discovered_via": "site_link",
-          "label": "Specials",
-          "url": "https://www.elpollonorteno.net/?utm_source=google&utm_medium=organic&utm_campaign=gmb&utm_content=gardengrove&location=East+1st+Street&menu=specials"
-        },
         {
           "confidence": "medium",
           "discovered_via": "site_link",
@@ -48882,18 +49358,18 @@
       ],
       "types": [
         "mexican_restaurant",
-        "chicken_restaurant",
         "burrito_restaurant",
         "taco_restaurant",
         "meal_delivery",
-        "food_delivery",
         "meal_takeaway",
+        "food_delivery",
+        "chicken_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://www.elpollonorteno.net/?utm_source=google&utm_medium=organic&utm_campaign=gmb&utm_content=gardengrove"
+      "website_url": "https://www.elpollonorteno.net/elpollonortenogardengrove?utm_source=google&utm_medium=organic&utm_campaign=gmb&utm_content=gardengrove"
     },
     {
       "address": "1327 E 1st St, Santa Ana, CA 92701, USA",
@@ -50582,8 +51058,8 @@
         "mexican_restaurant",
         "breakfast_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.facebook.com/estradasgrill"
@@ -50648,15 +51124,15 @@
       "specials_pages": [],
       "types": [
         "bakery",
+        "meal_takeaway",
         "catering_service",
         "food_delivery",
-        "meal_takeaway",
         "cafe",
         "food_store",
         "store",
+        "service",
         "restaurant",
         "food",
-        "service",
         "point_of_interest",
         "establishment"
       ],
@@ -52185,8 +52661,8 @@
       "specials_pages": [],
       "types": [
         "hamburger_restaurant",
-        "halal_restaurant",
         "chicken_wings_restaurant",
+        "halal_restaurant",
         "american_restaurant",
         "restaurant",
         "food",
@@ -52480,7 +52956,7 @@
       "latitude": 33.773672399999995,
       "longitude": -117.90808299999999,
       "name": "FIVE ROOSTER",
-      "phone": "",
+      "phone": "(714) 768-8889",
       "place_id": "ChIJRfD7zRvY3IARqDBE6v1AMYE",
       "primary_type": "restaurant",
       "specials_pages": [],
@@ -54398,7 +54874,7 @@
       "website_url": "https://www.fobgrill.com/"
     },
     {
-      "address": "9922 Katella Ave, Garden Grove, CA 92840, USA",
+      "address": "9922 Katella Ave, 22631 lake forest dr, Garden Grove, CA 92840, USA",
       "business_status": "OPERATIONAL",
       "city": "Garden Grove",
       "google_maps_url": "https://maps.google.com/?cid=14997419278552204540&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
@@ -55604,25 +56080,25 @@
         ],
         "sunday": [
           {
-            "close": "20:00",
+            "close": "21:00",
             "open": "06:00"
           }
         ],
         "thursday": [
           {
-            "close": "20:00",
+            "close": "21:00",
             "open": "06:00"
           }
         ],
         "tuesday": [
           {
-            "close": "16:00",
+            "close": "19:00",
             "open": "06:00"
           }
         ],
         "wednesday": [
           {
-            "close": "20:00",
+            "close": "21:00",
             "open": "06:00"
           }
         ]
@@ -55638,11 +56114,11 @@
         "bakery",
         "food_store",
         "store",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "https://www.instagram.com/genesis_bakery__/"
     },
     {
       "address": "7132-A Garden Grove Blvd, Westminster, CA 92683, USA",
@@ -56509,9 +56985,9 @@
       "types": [
         "bakery",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": ""
@@ -57379,7 +57855,7 @@
       "latitude": 33.7736547,
       "longitude": -117.9766604,
       "name": "Grams BBQ-Premium AYCE",
-      "phone": "(714) 591-5044",
+      "phone": "(714) 335-8040",
       "place_id": "ChIJoaZ6EYYo3YARecQOMGzDnDk",
       "primary_type": "korean_barbecue_restaurant",
       "specials_pages": [],
@@ -57389,8 +57865,8 @@
         "korean_restaurant",
         "bar",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -57524,9 +58000,9 @@
         "donut_shop",
         "bakery",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": ""
@@ -58467,8 +58943,8 @@
       "types": [
         "american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.greatwolf.com/southern-california/dining-shopping/dining/grizzly-jacks-bar-and-grill"
@@ -59220,72 +59696,74 @@
       "website_url": "https://order.habitburger.com/store/351/category"
     },
     {
-      "address": "13236 Harbor Blvd, Garden Grove, CA 92843, USA",
+      "address": "13236 Harbor Blvd Ste 1, Garden Grove, CA 92843, USA",
       "business_status": "OPERATIONAL",
       "city": "Garden Grove",
       "google_maps_url": "https://maps.google.com/?cid=344096340819428374&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
       "hours": {
         "friday": [
           {
-            "close": "21:30",
-            "open": "10:00"
+            "close": "21:00",
+            "open": "10:30"
           }
         ],
         "monday": [
           {
-            "close": "21:30",
-            "open": "10:00"
+            "close": "21:00",
+            "open": "10:30"
           }
         ],
         "saturday": [
           {
-            "close": "21:30",
-            "open": "10:00"
+            "close": "21:00",
+            "open": "10:30"
           }
         ],
         "sunday": [
           {
-            "close": "21:30",
-            "open": "10:00"
+            "close": "21:00",
+            "open": "10:30"
           }
         ],
         "thursday": [
           {
-            "close": "21:30",
-            "open": "10:00"
+            "close": "21:00",
+            "open": "10:30"
           }
         ],
         "tuesday": [
           {
-            "close": "21:30",
-            "open": "10:00"
+            "close": "21:00",
+            "open": "10:30"
           }
         ],
         "wednesday": [
           {
-            "close": "21:30",
-            "open": "10:00"
+            "close": "21:00",
+            "open": "10:30"
           }
         ]
       },
-      "latitude": 33.7709803,
-      "longitude": -117.919986,
+      "latitude": 33.7710832,
+      "longitude": -117.9200041,
       "name": "Habit Burger & Grill",
       "phone": "(657) 722-4080",
       "place_id": "ChIJIeeL4-7Z3IARFsQNg8x5xgQ",
       "primary_type": "hamburger_restaurant",
-      "specials_checked_at": "2026-11-12T21:33:48Z",
+      "specials_checked_at": "2026-12-18T19:13:01Z",
       "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "hamburger_restaurant",
+        "fast_food_restaurant",
+        "meal_takeaway",
         "american_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://order.habitburger.com/store/404/category"
+      "website_url": "https://www.habitburger.com/locations/garden-grove-harbor/"
     },
     {
       "address": "1510 Adams Ave, Costa Mesa, CA 92626, USA",
@@ -59870,6 +60348,65 @@
       "website_url": "https://haciendahibachi.com/"
     },
     {
+      "address": "13129 Harbor Blvd, Garden Grove, CA 92843, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Garden Grove",
+      "google_maps_url": "https://maps.google.com/?cid=10488806971448512785&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "18:00",
+            "open": "09:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "18:00",
+            "open": "09:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "18:00",
+            "open": "09:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "18:00",
+            "open": "09:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "18:00",
+            "open": "09:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "18:00",
+            "open": "09:00"
+          }
+        ]
+      },
+      "latitude": 33.7727067,
+      "longitude": -117.9208239,
+      "name": "Hai Phong Noodles",
+      "phone": "(626) 448-8890",
+      "place_id": "ChIJIRyRJxvawoAREVHUUl66j5E",
+      "primary_type": "vietnamese_restaurant",
+      "specials_pages": [],
+      "types": [
+        "vietnamese_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "5871 Westminster Blvd., Westminster, CA 92683, USA",
       "business_status": "OPERATIONAL",
       "city": "Westminster",
@@ -60290,70 +60827,6 @@
       "website_url": "http://www.hanumanthaieatery.com/"
     },
     {
-      "address": "11042 Magnolia St, Garden Grove, CA 92841, USA",
-      "business_status": "OPERATIONAL",
-      "city": "Garden Grove",
-      "google_maps_url": "https://maps.google.com/?cid=16900593588010476109&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {
-        "friday": [
-          {
-            "close": "19:00",
-            "open": "06:00"
-          }
-        ],
-        "monday": [
-          {
-            "close": "19:00",
-            "open": "06:00"
-          }
-        ],
-        "saturday": [
-          {
-            "close": "19:00",
-            "open": "06:00"
-          }
-        ],
-        "sunday": [
-          {
-            "close": "19:00",
-            "open": "06:00"
-          }
-        ],
-        "thursday": [
-          {
-            "close": "19:00",
-            "open": "06:00"
-          }
-        ],
-        "tuesday": [
-          {
-            "close": "19:00",
-            "open": "06:00"
-          }
-        ],
-        "wednesday": [
-          {
-            "close": "19:00",
-            "open": "06:00"
-          }
-        ]
-      },
-      "latitude": 33.8021958,
-      "longitude": -117.97547329999999,
-      "name": "Happy Cafe",
-      "phone": "(951) 468-9999",
-      "place_id": "ChIJDYwwwpcp3YARTeKbOlP4iuo",
-      "primary_type": "cafe",
-      "specials_pages": [],
-      "types": [
-        "cafe",
-        "point_of_interest",
-        "food",
-        "establishment"
-      ],
-      "website_url": ""
-    },
-    {
       "address": "13917 Harbor Blvd, Garden Grove, CA 92843, USA",
       "business_status": "OPERATIONAL",
       "city": "Garden Grove",
@@ -60402,8 +60875,8 @@
       "types": [
         "pizza_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.harborpizzamenu.com/"
@@ -62524,8 +62997,8 @@
       ],
       "types": [
         "vegetarian_restaurant",
-        "vietnamese_restaurant",
         "asian_restaurant",
+        "vietnamese_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -62792,6 +63265,8 @@
       "phone": "(657) 218-9604",
       "place_id": "ChIJKRMf4nXZ3IARfh9mYKccA3g",
       "primary_type": "bakery",
+      "specials_checked_at": "2026-12-18T19:13:01Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "bakery",
@@ -63302,8 +63777,8 @@
       "types": [
         "chinese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -64010,7 +64485,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "https://www.facebook.com/hotstonepho/about"
     },
     {
       "address": "17531 Griffin Ln, Huntington Beach, CA 92647, USA",
@@ -64358,8 +64833,8 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -64546,8 +65021,8 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.thehummusrepublic.com/"
@@ -64753,38 +65228,38 @@
       "hours": {
         "friday": [
           {
-            "close": "16:00",
-            "open": "09:00"
+            "close": "21:00",
+            "open": "10:00"
           }
         ],
         "saturday": [
           {
-            "close": "19:00",
+            "close": "21:00",
             "open": "09:00"
           }
         ],
         "sunday": [
           {
-            "close": "19:00",
+            "close": "21:00",
             "open": "09:00"
           }
         ],
         "thursday": [
           {
-            "close": "16:00",
-            "open": "09:00"
+            "close": "21:00",
+            "open": "10:00"
           }
         ],
         "tuesday": [
           {
-            "close": "16:00",
-            "open": "09:00"
+            "close": "21:00",
+            "open": "10:00"
           }
         ],
         "wednesday": [
           {
-            "close": "16:00",
-            "open": "09:00"
+            "close": "21:00",
+            "open": "10:00"
           }
         ]
       },
@@ -64799,15 +65274,15 @@
       "specials_pages": [],
       "types": [
         "vietnamese_restaurant",
+        "grocery_store",
         "catering_service",
         "food_delivery",
-        "grocery_store",
         "food_store",
-        "service",
+        "store",
         "restaurant",
         "food",
         "point_of_interest",
-        "store",
+        "service",
         "establishment"
       ],
       "website_url": "https://huongvietrest.com/?utm_source=google"
@@ -64818,15 +65293,39 @@
       "city": "Garden Grove",
       "google_maps_url": "https://maps.google.com/?cid=7775288149233843176&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
       "hours": {
+        "friday": [
+          {
+            "close": "18:00",
+            "open": "08:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "18:00",
+            "open": "08:00"
+          }
+        ],
         "saturday": [
           {
-            "close": "16:00",
+            "close": "18:00",
             "open": "08:00"
           }
         ],
         "sunday": [
           {
-            "close": "16:00",
+            "close": "18:00",
+            "open": "08:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "18:00",
+            "open": "08:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "18:00",
             "open": "08:00"
           }
         ]
@@ -64900,8 +65399,8 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://motkhonghai.com/"
@@ -65429,8 +65928,8 @@
       "types": [
         "vietnamese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -65621,7 +66120,22 @@
       "phone": "(714) 953-7515",
       "place_id": "ChIJlc9a_6LZ3IARmRp86khJ-t4",
       "primary_type": "breakfast_restaurant",
-      "specials_pages": [],
+      "specials_checked_at": "2026-12-18T19:13:01Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "medium",
+          "discovered_via": "site_link",
+          "label": "Specials In Santa Ana",
+          "url": "https://restaurants.ihop.com/en-us/ca/santa-ana/breakfast-1001-e-17th-st-916/specials"
+        },
+        {
+          "confidence": "medium",
+          "discovered_via": "page_text",
+          "label": "Website specials",
+          "url": "https://restaurants.ihop.com/en-us/ca/santa-ana/breakfast-1001-e-17th-st-916?utm_source=google&utm_medium=organic&utm_campaign=google_my_business&utm_term=916&utm_content=website"
+        }
+      ],
       "types": [
         "breakfast_restaurant",
         "brunch_restaurant",
@@ -65690,7 +66204,16 @@
       "phone": "(714) 258-7127",
       "place_id": "ChIJp3euOkXZ3IAR8sDM4DWKPdg",
       "primary_type": "breakfast_restaurant",
-      "specials_pages": [],
+      "specials_checked_at": "2026-12-18T19:13:01Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "medium",
+          "discovered_via": "site_link",
+          "label": "Specials In Santa Ana",
+          "url": "https://restaurants.ihop.com/en-us/ca/santa-ana/breakfast-1740-e-edinger-ave-955/specials"
+        }
+      ],
       "types": [
         "breakfast_restaurant",
         "brunch_restaurant",
@@ -65776,7 +66299,16 @@
       "phone": "(714) 617-5337",
       "place_id": "ChIJUy2uZzzZ3IARwGtciqu9Tvk",
       "primary_type": "breakfast_restaurant",
-      "specials_pages": [],
+      "specials_checked_at": "2026-12-18T19:13:01Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "medium",
+          "discovered_via": "site_link",
+          "label": "Specials In Santa Ana",
+          "url": "https://restaurants.ihop.com/en-us/ca/santa-ana/breakfast-2407-s.-bristol-st-3628/specials"
+        }
+      ],
       "types": [
         "breakfast_restaurant",
         "brunch_restaurant",
@@ -66636,8 +67168,8 @@
       "types": [
         "bakery",
         "food_store",
-        "store",
         "food",
+        "store",
         "point_of_interest",
         "establishment"
       ],
@@ -68475,14 +69007,14 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "chicken_restaurant",
         "hamburger_restaurant",
-        "breakfast_restaurant",
-        "dessert_restaurant",
+        "chicken_restaurant",
         "meal_delivery",
         "food_delivery",
-        "mexican_restaurant",
+        "breakfast_restaurant",
+        "dessert_restaurant",
         "american_restaurant",
+        "mexican_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -68537,14 +69069,14 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
+        "breakfast_restaurant",
+        "meal_delivery",
+        "dessert_restaurant",
+        "food_delivery",
         "chicken_restaurant",
         "hamburger_restaurant",
-        "breakfast_restaurant",
-        "dessert_restaurant",
-        "meal_delivery",
-        "food_delivery",
-        "mexican_restaurant",
         "american_restaurant",
+        "mexican_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -70766,17 +71298,17 @@
       "specials_pages": [],
       "types": [
         "sandwich_shop",
-        "catering_service",
         "deli",
-        "meal_takeaway",
+        "catering_service",
         "food_delivery",
         "fast_food_restaurant",
-        "food_store",
-        "store",
-        "service",
+        "meal_takeaway",
         "restaurant",
-        "point_of_interest",
+        "food_store",
         "food",
+        "store",
+        "point_of_interest",
+        "service",
         "establishment"
       ],
       "website_url": "https://www.jerseymikes.com/20345/garden-grove-ca?utm_source=google&utm_medium=organic&utm_campaign=listings"
@@ -71491,8 +72023,8 @@
       "types": [
         "korean_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://jong-ro-shul-lung-tang.cafes-nearby.com/"
@@ -76300,6 +76832,28 @@
       "website_url": ""
     },
     {
+      "address": "12945 Beach Blvd, Garden Grove, CA 92841, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Garden Grove",
+      "google_maps_url": "https://maps.google.com/?cid=17317889647131984147&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.7743347,
+      "longitude": -117.9941911,
+      "name": "Krave it pizza & Sandwich joint",
+      "phone": "",
+      "place_id": "ChIJAy6Ciosp3YARE4G3ROGAVfA",
+      "primary_type": "pizza_restaurant",
+      "specials_pages": [],
+      "types": [
+        "pizza_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "12541 S Harbor Blvd, Garden Grove, CA 92840, USA",
       "business_status": "OPERATIONAL",
       "city": "Garden Grove",
@@ -76380,7 +76934,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "https://kruasiam.com/"
     },
     {
       "address": "6840 Edinger Ave, Huntington Beach, CA 92647, USA",
@@ -76666,6 +77220,7 @@
       "specials_pages": [],
       "types": [
         "chinese_restaurant",
+        "korean_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -76735,8 +77290,8 @@
         "japanese_restaurant",
         "sushi_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://kyotori.cafes-nearby.com/"
@@ -79049,8 +79604,8 @@
       "types": [
         "mexican_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.brandlataqueria.com/"
@@ -79540,14 +80095,14 @@
       ],
       "types": [
         "bakery",
-        "wholesaler",
         "food_store",
-        "supplier",
+        "wholesaler",
         "manufacturer",
-        "service",
+        "store",
+        "supplier",
         "food",
         "point_of_interest",
-        "store",
+        "service",
         "establishment"
       ],
       "website_url": "https://lalakitchencali.com/"
@@ -81479,8 +82034,8 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.doordash.com/store/licious-kitchens-garden-grove-43599699/107668346/?rwg_token=AFd1xnFCJU-0VH6a0YEpLI5c6vonQt69DyE1TOia7_uORIhXjAaX4NnSCk_o_euAfsFYd7SR3yrhbcV-mv1UFiHqBaq29XV1hn4s9FCPUugwrPUFnVpcZ7w=&utm_campaign=gpa"
@@ -81965,8 +82520,8 @@
       "types": [
         "bakery",
         "food_store",
-        "store",
         "food",
+        "store",
         "point_of_interest",
         "establishment"
       ],
@@ -83340,9 +83895,9 @@
       "types": [
         "pizza_restaurant",
         "pizza_delivery",
-        "fast_food_restaurant",
         "meal_delivery",
         "food_delivery",
+        "fast_food_restaurant",
         "meal_takeaway",
         "restaurant",
         "food",
@@ -83350,6 +83905,81 @@
         "establishment"
       ],
       "website_url": "https://littlecaesars.com/en-us/store/3210"
+    },
+    {
+      "address": "10110 Westminster Ave Ste A, Garden Grove, CA 92843, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Garden Grove",
+      "google_maps_url": "https://maps.google.com/?cid=17677487522455404963&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ]
+      },
+      "latitude": 33.7589414,
+      "longitude": -117.95290909999999,
+      "name": "Little Chapter Coffee & Brunch (The Vintage 1979 - Westminster)",
+      "phone": "(657) 251-0199",
+      "place_id": "ChIJI6THgiUn3YARo8FaCT4NU_U",
+      "primary_type": "coffee_shop",
+      "specials_pages": [],
+      "types": [
+        "coffee_shop",
+        "cake_shop",
+        "cafe",
+        "bakery",
+        "tea_house",
+        "dessert_shop",
+        "confectionery",
+        "food_store",
+        "wholesaler",
+        "manufacturer",
+        "store",
+        "food",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "website_url": "http://littlechaptercoffee.square.site/"
     },
     {
       "address": "6920 Warner Ave, Huntington Beach, CA 92647, USA",
@@ -84001,8 +84631,8 @@
       "types": [
         "american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.greatwolf.com/southern-california/dining-shopping/dining/lodge-wood-fired-grill"
@@ -84527,8 +85157,8 @@
       "types": [
         "buffet_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.greatwolf.com/southern-california/dining-shopping/dining/loose-moose-family-kitchen"
@@ -85341,11 +85971,11 @@
       "types": [
         "hamburger_restaurant",
         "taco_restaurant",
-        "american_restaurant",
         "mexican_restaurant",
+        "american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://orderlosprimoshamburgersfoodtruck.mobile-webview6.com/"
@@ -85842,8 +86472,8 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "bar_and_grill",
         "cocktail_bar",
+        "bar_and_grill",
         "bar",
         "food",
         "point_of_interest",
@@ -85982,43 +86612,43 @@
       "hours": {
         "friday": [
           {
-            "close": "23:00",
+            "close": "22:00",
             "open": "06:00"
           }
         ],
         "monday": [
           {
-            "close": "23:00",
+            "close": "22:00",
             "open": "06:00"
           }
         ],
         "saturday": [
           {
-            "close": "23:00",
+            "close": "22:00",
             "open": "06:00"
           }
         ],
         "sunday": [
           {
-            "close": "23:00",
+            "close": "22:00",
             "open": "06:00"
           }
         ],
         "thursday": [
           {
-            "close": "23:00",
+            "close": "22:00",
             "open": "06:00"
           }
         ],
         "tuesday": [
           {
-            "close": "23:00",
+            "close": "22:00",
             "open": "06:00"
           }
         ],
         "wednesday": [
           {
-            "close": "23:00",
+            "close": "22:00",
             "open": "06:00"
           }
         ]
@@ -86095,7 +86725,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "https://www.instagram.com/luckybb.restaurant/"
     },
     {
       "address": "18525 Brookhurst St, Fountain Valley, CA 92708, USA",
@@ -87371,8 +88001,8 @@
         "coffee_shop",
         "cafe",
         "food_store",
-        "store",
         "food",
+        "store",
         "point_of_interest",
         "establishment"
       ],
@@ -88430,6 +89060,28 @@
       "website_url": "http://www.maithairestaurantfv.com/"
     },
     {
+      "address": "Garden Grove, CA 92843, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Garden Grove",
+      "google_maps_url": "https://maps.google.com/?cid=1238770544319579049&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.7453861,
+      "longitude": -117.9449592,
+      "name": "Mai T\u00e2y Hi\u1ec7n",
+      "phone": "",
+      "place_id": "ChIJmQejjpYn3YARqcNiLD__MBE",
+      "primary_type": "vietnamese_restaurant",
+      "specials_pages": [],
+      "types": [
+        "vietnamese_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "8112 Talbert Ave #104, Huntington Beach, CA 92646, USA",
       "business_status": "CLOSED_TEMPORARILY",
       "city": "Huntington Beach",
@@ -89378,10 +90030,10 @@
       "specials_pages": [],
       "types": [
         "bakery",
-        "point_of_interest",
         "food_store",
-        "store",
         "food",
+        "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": "http://manmi-bakery.cafes-usa.com/"
@@ -90721,6 +91373,28 @@
       "website_url": "http://www.mariscoselcapitancorp.com/"
     },
     {
+      "address": "13221 W Garden Grove Blvd, Garden Grove, CA 92843, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Garden Grove",
+      "google_maps_url": "https://maps.google.com/?cid=16222911135030326490&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.774979,
+      "longitude": -117.9022031,
+      "name": "Mariscos El Muelle 8",
+      "phone": "",
+      "place_id": "ChIJMdtBJQDZ3IAR2jQ2grlbI-E",
+      "primary_type": "seafood_restaurant",
+      "specials_pages": [],
+      "types": [
+        "seafood_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://mariscoselmuelle8.com/"
+    },
+    {
       "address": "112 E Bishop St, Santa Ana, CA 92701, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -91573,8 +92247,8 @@
       "types": [
         "seafood_restaurant",
         "taco_restaurant",
-        "oyster_bar_restaurant",
         "mexican_restaurant",
+        "oyster_bar_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -93777,17 +94451,17 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "coffee_shop",
         "hamburger_restaurant",
+        "coffee_shop",
+        "cafe",
         "breakfast_restaurant",
         "sandwich_shop",
-        "cafe",
-        "food_store",
         "american_restaurant",
+        "food_store",
+        "store",
         "restaurant",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://www.mcdonalds.com/us/en-us/location/CA/GARDEN-GROVE/11171-GARDEN-GROVE-BLVD/24672.html?cid=RF:YXT:GMB::Clicks"
@@ -93928,16 +94602,16 @@
       "types": [
         "fast_food_restaurant",
         "coffee_shop",
-        "hamburger_restaurant",
-        "breakfast_restaurant",
         "sandwich_shop",
+        "breakfast_restaurant",
         "cafe",
-        "food_store",
+        "hamburger_restaurant",
         "american_restaurant",
+        "food_store",
+        "store",
         "restaurant",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://www.mcdonalds.com/us/en-us/location/CA/GARDEN-GROVE/12542-HARBOR-BLVD/52.html?cid=RF:YXT:GMB::Clicks"
@@ -93947,7 +94621,38 @@
       "business_status": "OPERATIONAL",
       "city": "Garden Grove",
       "google_maps_url": "https://maps.google.com/?cid=6541778404621485858&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {},
+      "hours": {
+        "monday": [
+          {
+            "close": "00:00",
+            "open": "04:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "00:00",
+            "open": "04:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "00:00",
+            "open": "04:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "00:00",
+            "open": "04:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "00:00",
+            "open": "04:00"
+          }
+        ]
+      },
       "latitude": 33.760221,
       "longitude": -117.92078599999999,
       "name": "McDonald's",
@@ -93961,15 +94666,15 @@
         "fast_food_restaurant",
         "hamburger_restaurant",
         "breakfast_restaurant",
+        "sandwich_shop",
         "coffee_shop",
         "cafe",
         "american_restaurant",
-        "sandwich_shop",
-        "restaurant",
-        "point_of_interest",
         "food_store",
-        "store",
+        "restaurant",
         "food",
+        "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": "https://www.mcdonalds.com/us/en-us/location/CA/GARDEN-GROVE/13971-HARBOR-BLVD/10757.html?cid=RF:YXT:GMB::Clicks"
@@ -95127,16 +95832,16 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "coffee_shop",
-        "breakfast_restaurant",
-        "cafe",
         "sandwich_shop",
+        "coffee_shop",
         "hamburger_restaurant",
+        "breakfast_restaurant",
         "american_restaurant",
-        "food_store",
-        "store",
+        "cafe",
         "restaurant",
+        "food_store",
         "food",
+        "store",
         "point_of_interest",
         "establishment"
       ],
@@ -96525,12 +97230,6 @@
             "open": "11:00"
           }
         ],
-        "tuesday": [
-          {
-            "close": "21:00",
-            "open": "11:00"
-          }
-        ],
         "wednesday": [
           {
             "close": "21:00",
@@ -96548,8 +97247,8 @@
       "types": [
         "fast_food_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -97654,8 +98353,8 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -97769,8 +98468,8 @@
         "donut_shop",
         "bakery",
         "food_store",
-        "store",
         "food",
+        "store",
         "point_of_interest",
         "establishment"
       ],
@@ -98814,16 +99513,16 @@
       ],
       "types": [
         "sports_bar",
-        "hamburger_restaurant",
         "bar_and_grill",
+        "hamburger_restaurant",
         "cocktail_bar",
-        "event_venue",
+        "american_restaurant",
         "bar",
         "sports_complex",
         "sports_activity_location",
-        "american_restaurant",
         "restaurant",
         "food",
+        "event_venue",
         "point_of_interest",
         "establishment"
       ],
@@ -99087,9 +99786,9 @@
         "cafe",
         "coffee_shop",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "http://moongoat.com/"
@@ -100445,8 +101144,8 @@
         "ramen_restaurant",
         "japanese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.mymenramen.com/"
@@ -100597,8 +101296,8 @@
         "bakery",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.mystiquesbistro.com/"
@@ -100611,37 +101310,37 @@
       "hours": {
         "friday": [
           {
-            "close": "19:00",
+            "close": "19:30",
             "open": "09:00"
           }
         ],
         "monday": [
           {
-            "close": "19:00",
+            "close": "19:30",
             "open": "09:00"
           }
         ],
         "saturday": [
           {
-            "close": "19:00",
+            "close": "19:30",
             "open": "09:00"
           }
         ],
         "thursday": [
           {
-            "close": "19:00",
+            "close": "19:30",
             "open": "09:00"
           }
         ],
         "tuesday": [
           {
-            "close": "19:00",
+            "close": "19:30",
             "open": "09:00"
           }
         ],
         "wednesday": [
           {
-            "close": "19:00",
+            "close": "19:30",
             "open": "09:00"
           }
         ]
@@ -100664,9 +101363,9 @@
       ],
       "types": [
         "korean_restaurant",
-        "dumpling_restaurant",
         "asian_restaurant",
         "meal_takeaway",
+        "dumpling_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -101395,8 +102094,8 @@
       "types": [
         "halal_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://nazshalalfood.order.online/business/116546/en-US"
@@ -102433,8 +103132,8 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -103843,16 +104542,16 @@
       ],
       "types": [
         "cake_shop",
+        "bakery",
         "dessert_shop",
         "confectionery",
-        "bakery",
+        "food_store",
         "wholesaler",
         "manufacturer",
-        "point_of_interest",
-        "service",
-        "food_store",
         "store",
         "food",
+        "point_of_interest",
+        "service",
         "establishment"
       ],
       "website_url": "https://www.nothingbundtcakes.com/find-a-bakery/ca/gardengrove/bakery-970.html?utm_source=gbplisting&utm_medium=organic&utm_campaign=970_website_link"
@@ -104472,11 +105171,11 @@
       "specials_pages": [],
       "types": [
         "coffee_shop",
-        "cafe",
-        "point_of_interest",
         "food_store",
-        "store",
+        "cafe",
         "food",
+        "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": ""
@@ -104886,8 +105585,8 @@
         "hot_pot_restaurant",
         "vietnamese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://oclaurestaurant.com/"
@@ -104938,7 +105637,7 @@
       "latitude": 33.7835883,
       "longitude": -117.9579344,
       "name": "OC 7 Seafood Restaurant 2",
-      "phone": "(714) 369-4567",
+      "phone": "(714) 863-6868",
       "place_id": "ChIJSZgo1v4p3YAR9mukvCVg-mY",
       "primary_type": "seafood_restaurant",
       "specials_checked_at": "2026-11-12T21:33:48Z",
@@ -105006,8 +105705,8 @@
       "types": [
         "seafood_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -105140,6 +105839,28 @@
       "specials_pages": [],
       "types": [
         "mexican_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
+      "address": "Vienna Dr, Garden Grove, CA 92840, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Garden Grove",
+      "google_maps_url": "https://maps.google.com/?cid=5422530551214294041&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.7799486,
+      "longitude": -117.9454295,
+      "name": "OC Pinoy",
+      "phone": "",
+      "place_id": "ChIJ2fClAA0o3YARGcTUeM6yQEs",
+      "primary_type": "filipino_restaurant",
+      "specials_pages": [],
+      "types": [
+        "filipino_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -106536,8 +107257,8 @@
         "fusion_restaurant",
         "japanese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.onigururestaurant.com/locations/garden-grove"
@@ -108552,7 +109273,7 @@
         ],
         "thursday": [
           {
-            "close": "22:30",
+            "close": "21:00",
             "open": "09:30"
           }
         ],
@@ -108580,17 +109301,17 @@
       "specials_pages": [],
       "types": [
         "chinese_restaurant",
-        "chinese_noodle_restaurant",
         "fast_food_restaurant",
-        "catering_service",
         "asian_restaurant",
+        "meal_takeaway",
+        "chinese_noodle_restaurant",
+        "catering_service",
         "meal_delivery",
         "food_delivery",
-        "meal_takeaway",
-        "restaurant",
-        "point_of_interest",
         "service",
+        "restaurant",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.pandaexpress.com/locations/ca/garden-grove/3209?utm_source=google_gbp&utm_medium=organic&utm_campaign=websitelink"
@@ -108850,7 +109571,7 @@
         ],
         "thursday": [
           {
-            "close": "22:00",
+            "close": "20:00",
             "open": "09:30"
           }
         ],
@@ -108878,17 +109599,17 @@
       "specials_pages": [],
       "types": [
         "chinese_restaurant",
+        "chinese_noodle_restaurant",
         "catering_service",
         "asian_restaurant",
-        "meal_takeaway",
         "meal_delivery",
         "food_delivery",
         "fast_food_restaurant",
-        "chinese_noodle_restaurant",
-        "service",
+        "meal_takeaway",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
+        "service",
         "establishment"
       ],
       "website_url": "https://www.pandaexpress.com/locations/ca/garden-grove/2698?utm_source=google_gbp&utm_medium=organic&utm_campaign=websitelink"
@@ -110052,8 +110773,8 @@
         "buffet_restaurant",
         "barbecue_area",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://paradisebuffet.org/paradise-buffet-garden-grove/"
@@ -110278,19 +110999,19 @@
       "specials_pages": [],
       "types": [
         "bakery",
-        "coffee_shop",
         "cake_shop",
+        "coffee_shop",
         "cafe",
         "pastry_shop",
         "dessert_shop",
         "confectionery",
+        "manufacturer",
         "wholesaler",
         "food_store",
-        "manufacturer",
         "service",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://parisbaguette.com/locations/ca/garden-grove/8899-garden-grove-boulevard/"
@@ -110357,17 +111078,17 @@
         "bakery",
         "coffee_shop",
         "cake_shop",
-        "cafe",
         "pastry_shop",
         "dessert_shop",
         "confectionery",
-        "food_store",
-        "store",
-        "food",
-        "point_of_interest",
         "wholesaler",
-        "service",
+        "cafe",
+        "food_store",
         "manufacturer",
+        "food",
+        "store",
+        "point_of_interest",
+        "service",
         "establishment"
       ],
       "website_url": "https://parisbaguette.com/locations/ca/garden-grove/9885-chapman-avenue/"
@@ -111849,20 +112570,20 @@
       ],
       "types": [
         "italian_restaurant",
+        "pizza_restaurant",
+        "pizza_delivery",
         "family_restaurant",
         "meal_takeaway",
-        "pizza_delivery",
         "meal_delivery",
         "food_delivery",
-        "banquet_hall",
-        "european_restaurant",
-        "pizza_restaurant",
-        "event_venue",
         "food_store",
+        "european_restaurant",
         "store",
+        "banquet_hall",
+        "event_venue",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://perryspizzarestaurant.com/"
@@ -111988,8 +112709,8 @@
       "types": [
         "bakery",
         "food_store",
-        "store",
         "food",
+        "store",
         "point_of_interest",
         "establishment"
       ],
@@ -112123,6 +112844,59 @@
         "establishment"
       ],
       "website_url": "https://www.exploretock.com/petes-sunset-grille-huntington-beach"
+    },
+    {
+      "address": "14140 Brookhurst St, Garden Grove, CA 92843, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Garden Grove",
+      "google_maps_url": "https://maps.google.com/?cid=12493839770319784206&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "14:00",
+            "open": "09:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "14:00",
+            "open": "09:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "14:00",
+            "open": "09:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "14:00",
+            "open": "09:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "14:00",
+            "open": "09:00"
+          }
+        ]
+      },
+      "latitude": 33.7574195,
+      "longitude": -117.95429779999999,
+      "name": "Phat Ky Mi Gia",
+      "phone": "(714) 530-9228",
+      "place_id": "ChIJoRI_XwAn3YARDgmPbhMJY60",
+      "primary_type": "vietnamese_restaurant",
+      "specials_pages": [],
+      "types": [
+        "vietnamese_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://findaloco.com/en/directory/phat-ky-mi-gia/"
     },
     {
       "address": "South Coast Marketplace, 2801 W MacArthur Blvd A-2, Santa Ana, CA 92704, USA",
@@ -112495,12 +113269,12 @@
       "primary_type": "restaurant",
       "specials_pages": [],
       "types": [
-        "asian_fusion_restaurant",
         "vietnamese_restaurant",
-        "steak_house",
-        "asian_restaurant",
-        "fusion_restaurant",
         "hot_pot_restaurant",
+        "steak_house",
+        "asian_fusion_restaurant",
+        "fusion_restaurant",
+        "asian_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -112582,44 +113356,44 @@
       "hours": {
         "friday": [
           {
-            "close": "23:00",
-            "open": "09:00"
+            "close": "22:00",
+            "open": "08:00"
           }
         ],
         "monday": [
           {
-            "close": "23:00",
-            "open": "09:00"
+            "close": "22:00",
+            "open": "08:00"
           }
         ],
         "saturday": [
           {
-            "close": "23:00",
-            "open": "09:00"
+            "close": "22:00",
+            "open": "08:00"
           }
         ],
         "sunday": [
           {
-            "close": "23:00",
-            "open": "09:00"
+            "close": "22:00",
+            "open": "08:00"
           }
         ],
         "thursday": [
           {
-            "close": "23:00",
-            "open": "09:00"
+            "close": "22:00",
+            "open": "08:00"
           }
         ],
         "tuesday": [
           {
-            "close": "23:00",
-            "open": "09:00"
+            "close": "22:00",
+            "open": "08:00"
           }
         ],
         "wednesday": [
           {
-            "close": "23:00",
-            "open": "09:00"
+            "close": "22:00",
+            "open": "08:00"
           }
         ]
       },
@@ -112633,11 +113407,11 @@
       "types": [
         "asian_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "http://www.phochick.com/"
     },
     {
       "address": "10130 Garden Grove Blvd #131, Garden Grove, CA 92844, USA",
@@ -112699,8 +113473,8 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.phoflavor.com/"
@@ -112720,7 +113494,7 @@
         "monday": [
           {
             "close": "21:00",
-            "open": "09:00"
+            "open": "10:00"
           }
         ],
         "saturday": [
@@ -112738,19 +113512,19 @@
         "thursday": [
           {
             "close": "21:00",
-            "open": "09:00"
+            "open": "10:00"
           }
         ],
         "tuesday": [
           {
             "close": "21:00",
-            "open": "09:00"
+            "open": "10:00"
           }
         ],
         "wednesday": [
           {
             "close": "21:00",
-            "open": "09:00"
+            "open": "10:00"
           }
         ]
       },
@@ -112763,8 +113537,8 @@
       "specials_pages": [],
       "types": [
         "cafe",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -112828,8 +113602,8 @@
       "types": [
         "vietnamese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -113037,8 +113811,8 @@
       "types": [
         "vietnamese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -113458,24 +114232,22 @@
       "phone": "(714) 622-4896",
       "place_id": "ChIJe6TPxL0o3YARFnKfJmBYfJ4",
       "primary_type": "vietnamese_restaurant",
-      "specials_checked_at": "2026-11-12T21:33:48Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "vietnamese_restaurant",
-        "halal_restaurant",
-        "asian_fusion_restaurant",
-        "soup_restaurant",
-        "fusion_restaurant",
         "noodle_shop",
+        "halal_restaurant",
+        "soup_restaurant",
+        "asian_fusion_restaurant",
+        "fusion_restaurant",
         "asian_restaurant",
         "meal_takeaway",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://phoredbo.com/"
+      "website_url": "https://phoredbo.com/?utm_source=gbp&utm_medium=organic&utm_campaign=gbp-listing&utm_content=gg"
     },
     {
       "address": "13055 S Euclid St, Garden Grove, CA 92843, USA",
@@ -113709,51 +114481,45 @@
       "hours": {
         "friday": [
           {
-            "close": "20:00",
-            "open": "09:00"
-          }
-        ],
-        "monday": [
-          {
-            "close": "20:00",
-            "open": "09:00"
+            "close": "21:00",
+            "open": "09:30"
           }
         ],
         "saturday": [
           {
-            "close": "20:00",
-            "open": "09:00"
+            "close": "21:00",
+            "open": "09:30"
           }
         ],
         "sunday": [
           {
-            "close": "20:00",
-            "open": "09:00"
+            "close": "21:00",
+            "open": "09:30"
           }
         ],
         "thursday": [
           {
-            "close": "20:00",
-            "open": "09:00"
+            "close": "20:30",
+            "open": "09:30"
           }
         ],
         "tuesday": [
           {
-            "close": "20:00",
-            "open": "09:00"
+            "close": "20:30",
+            "open": "09:30"
           }
         ],
         "wednesday": [
           {
-            "close": "20:00",
-            "open": "09:00"
+            "close": "20:30",
+            "open": "09:30"
           }
         ]
       },
       "latitude": 33.7727065,
       "longitude": -117.92082680000001,
-      "name": "Phong Hai Noodle",
-      "phone": "(657) 626-0489",
+      "name": "Phong Hai Restaurant",
+      "phone": "(714) 383-7968",
       "place_id": "ChIJ27eGsSbZ3IARYpDvCXAHvu4",
       "primary_type": "asian_restaurant",
       "specials_pages": [],
@@ -114256,8 +115022,8 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -115296,13 +116062,13 @@
       "specials_pages": [],
       "types": [
         "vietnamese_restaurant",
-        "coffee_shop",
-        "breakfast_restaurant",
-        "sandwich_shop",
-        "tea_house",
-        "fast_food_restaurant",
-        "cafe",
         "asian_restaurant",
+        "fast_food_restaurant",
+        "breakfast_restaurant",
+        "tea_house",
+        "sandwich_shop",
+        "coffee_shop",
+        "cafe",
         "food_store",
         "restaurant",
         "food",
@@ -117544,8 +118310,8 @@
         "hawaiian_restaurant",
         "american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.poke2grill.com/"
@@ -117605,8 +118371,8 @@
         "hawaiian_restaurant",
         "american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -118432,8 +119198,8 @@
       "types": [
         "chicken_restaurant",
         "cajun_restaurant",
-        "seafood_restaurant",
         "fast_food_restaurant",
+        "seafood_restaurant",
         "american_restaurant",
         "restaurant",
         "food",
@@ -119801,8 +120567,6 @@
       "phone": "(714) 539-8795",
       "place_id": "ChIJ-QmTZ_jX3IARE0Yod4XtCN0",
       "primary_type": "restaurant",
-      "specials_checked_at": "2026-11-12T21:33:48Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "restaurant",
@@ -119810,7 +120574,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "http://florblancapupuseria.com/"
+      "website_url": ""
     },
     {
       "address": "9045 Atlanta Ave, Huntington Beach, CA 92646, USA",
@@ -120057,43 +120821,43 @@
         "friday": [
           {
             "close": "00:00",
-            "open": "12:30"
+            "open": "15:00"
           }
         ],
         "monday": [
           {
             "close": "00:00",
-            "open": "12:30"
+            "open": "15:00"
           }
         ],
         "saturday": [
           {
             "close": "00:00",
-            "open": "12:30"
+            "open": "15:00"
           }
         ],
         "sunday": [
           {
-            "close": "00:30",
-            "open": "12:30"
+            "close": "00:00",
+            "open": "15:00"
           }
         ],
         "thursday": [
           {
             "close": "00:00",
-            "open": "12:30"
+            "open": "15:00"
           }
         ],
         "tuesday": [
           {
             "close": "00:00",
-            "open": "12:30"
+            "open": "15:00"
           }
         ],
         "wednesday": [
           {
             "close": "00:00",
-            "open": "12:30"
+            "open": "15:00"
           }
         ]
       },
@@ -120343,7 +121107,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "https://www.facebook.com/QuanGio"
     },
     {
       "address": "3710 Westminster Ave, Santa Ana, CA 92703, USA",
@@ -120583,12 +121347,12 @@
       "types": [
         "restaurant",
         "diner",
+        "brunch_restaurant",
         "breakfast_restaurant",
         "dessert_restaurant",
-        "brunch_restaurant",
         "cafe",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://queenspancakes.com/"
@@ -122027,8 +122791,8 @@
       "types": [
         "thai_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.realthaifood.net/"
@@ -122794,6 +123558,30 @@
         "establishment"
       ],
       "website_url": "https://rh.com/us/en/newportbeach/restaurant"
+    },
+    {
+      "address": "11901 Westminster Ave Ste i, Garden Grove, CA 92843, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Garden Grove",
+      "google_maps_url": "https://maps.google.com/?cid=9966415532391545429&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.7606466,
+      "longitude": -117.9218704,
+      "name": "Retro Saigon X\u01b0a Restaurant",
+      "phone": "(714) 622-4411",
+      "place_id": "ChIJidFgswvY3IARVToiVB_ST4o",
+      "primary_type": "asian_fusion_restaurant",
+      "specials_pages": [],
+      "types": [
+        "asian_fusion_restaurant",
+        "fusion_restaurant",
+        "asian_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
     },
     {
       "address": "1500 Auto Mall Dr, Santa Ana, CA 92705, USA",
@@ -126345,11 +127133,11 @@
         "mexican_restaurant",
         "diner",
         "breakfast_restaurant",
-        "brunch_restaurant",
         "cafe",
+        "brunch_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -126667,69 +127455,29 @@
           }
         ]
       },
-      "latitude": 33.7731312,
-      "longitude": -117.9207352,
+      "latitude": 33.7732305,
+      "longitude": -117.9207541,
       "name": "Sabroso! Mexican Kitchen",
       "phone": "(714) 537-7080",
       "place_id": "ChIJUSYDtgbY3IARmmeSTnzB3gc",
       "primary_type": "mexican_restaurant",
-      "specials_checked_at": "2026-11-12T21:33:48Z",
-      "specials_discovery_version": 4,
-      "specials_pages": [
-        {
-          "confidence": "high",
-          "discovered_via": "known_path",
-          "label": "Daily Specials",
-          "url": "http://sabrosomexicankitchen.com/daily-specials"
-        },
-        {
-          "confidence": "high",
-          "discovered_via": "known_path",
-          "label": "Dailyspecials",
-          "url": "http://sabrosomexicankitchen.com/dailyspecials"
-        },
-        {
-          "confidence": "high",
-          "discovered_via": "known_path",
-          "label": "Specials",
-          "url": "http://sabrosomexicankitchen.com/specials"
-        },
-        {
-          "confidence": "high",
-          "discovered_via": "known_path",
-          "label": "Weekday Specials",
-          "url": "http://sabrosomexicankitchen.com/weekday-specials"
-        },
-        {
-          "confidence": "medium",
-          "discovered_via": "page_text",
-          "label": "Website specials",
-          "url": "http://sabrosomexicankitchen.com/"
-        },
-        {
-          "confidence": "medium",
-          "discovered_via": "site_link",
-          "label": "Specials",
-          "url": "http://sabrosomexicankitchen.com/garden-grove-anaheim-orange-county-sabroso-mexican-kitchen-happy-hours-specials"
-        }
-      ],
+      "specials_pages": [],
       "types": [
         "mexican_restaurant",
-        "breakfast_restaurant",
-        "taco_restaurant",
-        "catering_service",
-        "seafood_restaurant",
         "cocktail_bar",
-        "food_delivery",
-        "bar",
+        "taco_restaurant",
         "brunch_restaurant",
-        "service",
+        "catering_service",
+        "food_delivery",
+        "seafood_restaurant",
+        "bar",
         "restaurant",
         "food",
         "point_of_interest",
+        "service",
         "establishment"
       ],
-      "website_url": "http://sabrosomexicankitchen.com/"
+      "website_url": "https://sabrosomexicankitchen.com/"
     },
     {
       "address": "17441 Beach Blvd, Huntington Beach, CA 92647, USA",
@@ -129573,8 +130321,8 @@
       "types": [
         "bakery",
         "food_store",
-        "store",
         "food",
+        "store",
         "point_of_interest",
         "establishment"
       ],
@@ -130231,8 +130979,8 @@
       "types": [
         "peruvian_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -130590,8 +131338,8 @@
         "vietnamese_restaurant",
         "asian_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -132964,8 +133712,8 @@
       "specials_pages": [],
       "types": [
         "cafe",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://smokingtiger.com/"
@@ -133442,6 +134190,30 @@
       "website_url": "http://solgrill.com/"
     },
     {
+      "address": "12900 S Euclid St, Garden Grove, CA 92840, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Garden Grove",
+      "google_maps_url": "https://maps.google.com/?cid=1194596513060705327&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.775252699999996,
+      "longitude": -117.93763840000001,
+      "name": "Sol Haus Coffee",
+      "phone": "(657) 251-0143",
+      "place_id": "ChIJZe86_HMp3YARL1TnCjMPlBA",
+      "primary_type": "coffee_shop",
+      "specials_pages": [],
+      "types": [
+        "coffee_shop",
+        "cafe",
+        "food_store",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.instagram.com/solhauscoffeeco/"
+    },
+    {
       "address": "251 CA-1, Newport Beach, CA 92660, USA",
       "business_status": "OPERATIONAL",
       "city": "Newport Beach",
@@ -133897,9 +134669,9 @@
       "types": [
         "bakery",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://findaloco.com/en/directory/song-long-inc/"
@@ -134153,8 +134925,6 @@
       "phone": "(714) 590-1588",
       "place_id": "ChIJR_cNF4Up3YARpvGSOFCmc_c",
       "primary_type": "korean_barbecue_restaurant",
-      "specials_checked_at": "2026-11-12T21:33:48Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "korean_barbecue_restaurant",
@@ -134164,7 +134934,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://sookdal.com/"
+      "website_url": ""
     },
     {
       "address": "16507 Magnolia St, Westminster, CA 92683, USA",
@@ -134467,8 +135237,8 @@
         "japanese_restaurant",
         "sushi_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -135669,6 +136439,79 @@
       "website_url": "https://www.starbucks.com/store-locator/store/17222/"
     },
     {
+      "address": "11001 Chapman Ave A, Garden Grove, CA 92840, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Garden Grove",
+      "google_maps_url": "https://maps.google.com/?cid=1155610525401889137&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "05:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "22:00",
+            "open": "05:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "05:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "22:00",
+            "open": "05:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "22:00",
+            "open": "05:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "22:00",
+            "open": "05:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "22:00",
+            "open": "05:00"
+          }
+        ]
+      },
+      "latitude": 33.7889045,
+      "longitude": -117.9409283,
+      "name": "Starbucks Coffee Company",
+      "phone": "(714) 638-1716",
+      "place_id": "ChIJIa9qyhYo3YARcTlIcaaNCRA",
+      "primary_type": "coffee_shop",
+      "specials_checked_at": "2026-11-12T21:33:48Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "coffee_shop",
+        "internet_cafe",
+        "breakfast_restaurant",
+        "cafe",
+        "restaurant",
+        "food_store",
+        "food",
+        "store",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "website_url": "https://www.starbucks.com/store-locator/store/14727/"
+    },
+    {
       "address": "11162 W Garden Grove Blvd, Garden Grove, CA 92843, USA",
       "business_status": "OPERATIONAL",
       "city": "Garden Grove",
@@ -135728,15 +136571,15 @@
       "specials_pages": [],
       "types": [
         "coffee_shop",
-        "breakfast_restaurant",
         "internet_cafe",
         "cafe",
+        "breakfast_restaurant",
         "food_store",
         "service",
+        "store",
         "restaurant",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://www.starbucks.com/store-locator/store/1019048"
@@ -135829,8 +136672,8 @@
       "specials_pages": [],
       "types": [
         "coffee_shop",
-        "cafe",
         "food_store",
+        "cafe",
         "food",
         "point_of_interest",
         "store",
@@ -136115,15 +136958,15 @@
       "specials_pages": [],
       "types": [
         "coffee_shop",
-        "breakfast_restaurant",
         "internet_cafe",
+        "breakfast_restaurant",
         "cafe",
         "food_store",
-        "service",
         "restaurant",
         "food",
         "point_of_interest",
         "store",
+        "service",
         "establishment"
       ],
       "website_url": "https://www.starbucks.com/store-locator/store/94724/"
@@ -136261,15 +137104,15 @@
       "specials_pages": [],
       "types": [
         "coffee_shop",
-        "breakfast_restaurant",
         "internet_cafe",
+        "breakfast_restaurant",
         "cafe",
-        "food_store",
-        "service",
         "restaurant",
+        "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
+        "service",
         "establishment"
       ],
       "website_url": "https://www.starbucks.com/store-locator/store/6982/"
@@ -139149,79 +139992,6 @@
       "website_url": "https://www.starbucks.com/store-locator/store/16493/"
     },
     {
-      "address": "Chapman Retail Center, 11001 Chapman Ave, Garden Grove, CA 92840, USA",
-      "business_status": "OPERATIONAL",
-      "city": "Garden Grove",
-      "google_maps_url": "https://maps.google.com/?cid=1155610525401889137&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {
-        "friday": [
-          {
-            "close": "22:00",
-            "open": "05:00"
-          }
-        ],
-        "monday": [
-          {
-            "close": "22:00",
-            "open": "05:00"
-          }
-        ],
-        "saturday": [
-          {
-            "close": "22:00",
-            "open": "05:00"
-          }
-        ],
-        "sunday": [
-          {
-            "close": "22:00",
-            "open": "05:00"
-          }
-        ],
-        "thursday": [
-          {
-            "close": "22:00",
-            "open": "05:00"
-          }
-        ],
-        "tuesday": [
-          {
-            "close": "22:00",
-            "open": "05:00"
-          }
-        ],
-        "wednesday": [
-          {
-            "close": "22:00",
-            "open": "05:00"
-          }
-        ]
-      },
-      "latitude": 33.7889045,
-      "longitude": -117.9409283,
-      "name": "Starbucks Coffee Company",
-      "phone": "(714) 638-1716",
-      "place_id": "ChIJIa9qyhYo3YARcTlIcaaNCRA",
-      "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-12T21:33:48Z",
-      "specials_discovery_version": 4,
-      "specials_pages": [],
-      "types": [
-        "coffee_shop",
-        "breakfast_restaurant",
-        "internet_cafe",
-        "cafe",
-        "food_store",
-        "service",
-        "restaurant",
-        "food",
-        "point_of_interest",
-        "store",
-        "establishment"
-      ],
-      "website_url": "https://www.starbucks.com/store-locator/store/14727/"
-    },
-    {
       "address": "Costco Plaza, 17850 Newhope St, Fountain Valley, CA 92708, USA",
       "business_status": "OPERATIONAL",
       "city": "Fountain Valley",
@@ -140641,13 +141411,13 @@
         "fish_and_chips_restaurant",
         "british_restaurant",
         "farm",
-        "middle_eastern_restaurant",
         "japanese_restaurant",
+        "middle_eastern_restaurant",
         "european_restaurant",
         "restaurant",
+        "food",
         "point_of_interest",
         "service",
-        "food",
         "establishment"
       ],
       "website_url": "http://thesubmarinecrab.com/"
@@ -140724,44 +141494,44 @@
       "hours": {
         "friday": [
           {
-            "close": "23:00",
-            "open": "08:00"
+            "close": "22:00",
+            "open": "10:00"
           }
         ],
         "monday": [
           {
-            "close": "23:00",
-            "open": "08:00"
+            "close": "22:00",
+            "open": "10:00"
           }
         ],
         "saturday": [
           {
-            "close": "23:00",
-            "open": "08:00"
+            "close": "22:00",
+            "open": "10:00"
           }
         ],
         "sunday": [
           {
-            "close": "23:00",
-            "open": "08:00"
+            "close": "22:00",
+            "open": "10:00"
           }
         ],
         "thursday": [
           {
-            "close": "23:00",
-            "open": "08:00"
+            "close": "22:00",
+            "open": "10:00"
           }
         ],
         "tuesday": [
           {
-            "close": "23:00",
-            "open": "08:00"
+            "close": "22:00",
+            "open": "10:00"
           }
         ],
         "wednesday": [
           {
-            "close": "23:00",
-            "open": "08:00"
+            "close": "22:00",
+            "open": "10:00"
           }
         ]
       },
@@ -140781,9 +141551,9 @@
         "food_delivery",
         "meal_takeaway",
         "restaurant",
+        "food",
         "point_of_interest",
         "service",
-        "food",
         "establishment"
       ],
       "website_url": "https://restaurants.subway.com/united-states/ca/garden-grove/10120-garden-grove-bloulevard?utm_source=yxt-goog&utm_medium=local&utm_term=acq&utm_content=45419&utm_campaign=evergreen-2020&y_source=1_MTQ5MDMzNzItNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
@@ -140990,14 +141760,14 @@
       "specials_pages": [],
       "types": [
         "sandwich_shop",
-        "catering_service",
-        "meal_takeaway",
-        "food_delivery",
         "fast_food_restaurant",
+        "meal_takeaway",
+        "catering_service",
+        "food_delivery",
         "service",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://restaurants.subway.com/united-states/ca/garden-grove/12012-knott-st?utm_source=yxt-goog&utm_medium=local&utm_term=acq&utm_content=11378&utm_campaign=evergreen-2020&y_source=1_MTQ5MTA5MTEtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
@@ -141010,44 +141780,44 @@
       "hours": {
         "friday": [
           {
-            "close": "23:00",
-            "open": "09:00"
+            "close": "21:00",
+            "open": "10:30"
           }
         ],
         "monday": [
           {
-            "close": "23:00",
-            "open": "09:00"
+            "close": "21:00",
+            "open": "10:30"
           }
         ],
         "saturday": [
           {
-            "close": "23:00",
-            "open": "09:00"
+            "close": "21:00",
+            "open": "10:30"
           }
         ],
         "sunday": [
           {
-            "close": "23:00",
-            "open": "09:00"
+            "close": "21:00",
+            "open": "10:30"
           }
         ],
         "thursday": [
           {
-            "close": "23:00",
-            "open": "09:00"
+            "close": "21:00",
+            "open": "10:30"
           }
         ],
         "tuesday": [
           {
-            "close": "23:00",
-            "open": "09:00"
+            "close": "21:00",
+            "open": "10:30"
           }
         ],
         "wednesday": [
           {
-            "close": "23:00",
-            "open": "09:00"
+            "close": "21:00",
+            "open": "10:30"
           }
         ]
       },
@@ -141063,13 +141833,13 @@
       "types": [
         "sandwich_shop",
         "catering_service",
-        "fast_food_restaurant",
         "food_delivery",
+        "fast_food_restaurant",
         "meal_takeaway",
-        "service",
         "restaurant",
         "food",
         "point_of_interest",
+        "service",
         "establishment"
       ],
       "website_url": "https://restaurants.subway.com/united-states/ca/garden-grove/12089-s-euclid-street?utm_source=yxt-goog&utm_medium=local&utm_term=acq&utm_content=26130&utm_campaign=evergreen-2020&y_source=1_MTQ5MDUzOTEtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
@@ -141161,10 +141931,10 @@
       "specials_pages": [],
       "types": [
         "sandwich_shop",
-        "catering_service",
         "fast_food_restaurant",
-        "food_delivery",
         "meal_takeaway",
+        "catering_service",
+        "food_delivery",
         "service",
         "restaurant",
         "food",
@@ -143384,10 +144154,10 @@
       "specials_pages": [],
       "types": [
         "sandwich_shop",
-        "catering_service",
         "fast_food_restaurant",
-        "food_delivery",
         "meal_takeaway",
+        "catering_service",
+        "food_delivery",
         "service",
         "restaurant",
         "food",
@@ -143685,7 +144455,7 @@
       "website_url": "https://restaurants.subway.com/united-states/ca/seal-beach/914-pacific-coast-hwy?utm_source=yxt-goog&utm_medium=local&utm_term=acq&utm_content=11550&utm_campaign=evergreen-2020&y_source=1_MTQ5MDM1NTctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
     },
     {
-      "address": "9877 Chapman Ave Suite A, Garden Grove, CA 92841, USA",
+      "address": "9877 Chapman Ave A, Garden Grove, CA 92841, USA",
       "business_status": "OPERATIONAL",
       "city": "Garden Grove",
       "google_maps_url": "https://maps.google.com/?cid=13253517956794659472&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
@@ -143744,9 +144514,9 @@
       "specials_pages": [],
       "types": [
         "sandwich_shop",
-        "fast_food_restaurant",
         "catering_service",
         "food_delivery",
+        "fast_food_restaurant",
         "meal_takeaway",
         "restaurant",
         "food",
@@ -143957,12 +144727,12 @@
         "bar",
         "lounge_bar",
         "sports_bar",
+        "sports_complex",
         "night_club",
         "event_venue",
-        "sports_complex",
         "sports_activity_location",
-        "supplier",
         "point_of_interest",
+        "supplier",
         "establishment"
       ],
       "website_url": ""
@@ -146092,53 +146862,10 @@
     },
     {
       "address": "12900 S Euclid St Ste 135, Garden Grove, CA 92840, USA",
-      "business_status": "OPERATIONAL",
+      "business_status": "CLOSED_TEMPORARILY",
       "city": "Garden Grove",
       "google_maps_url": "https://maps.google.com/?cid=4444596975216927315&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {
-        "friday": [
-          {
-            "close": "21:00",
-            "open": "11:00"
-          }
-        ],
-        "monday": [
-          {
-            "close": "20:30",
-            "open": "11:00"
-          }
-        ],
-        "saturday": [
-          {
-            "close": "21:00",
-            "open": "11:00"
-          }
-        ],
-        "sunday": [
-          {
-            "close": "21:00",
-            "open": "11:00"
-          }
-        ],
-        "thursday": [
-          {
-            "close": "20:30",
-            "open": "11:00"
-          }
-        ],
-        "tuesday": [
-          {
-            "close": "20:30",
-            "open": "11:00"
-          }
-        ],
-        "wednesday": [
-          {
-            "close": "20:30",
-            "open": "11:00"
-          }
-        ]
-      },
+      "hours": {},
       "latitude": 33.7753467,
       "longitude": -117.93730289999999,
       "name": "Swagyu Burger (Steelcraft Garden Grove)",
@@ -146149,8 +146876,8 @@
       "types": [
         "american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -148479,7 +149206,7 @@
       "hours": {
         "friday": [
           {
-            "close": "02:00",
+            "close": "03:00",
             "open": "09:00"
           }
         ],
@@ -148491,7 +149218,7 @@
         ],
         "saturday": [
           {
-            "close": "02:00",
+            "close": "03:00",
             "open": "09:00"
           }
         ],
@@ -148539,14 +149266,14 @@
       "types": [
         "fast_food_restaurant",
         "taco_restaurant",
-        "burrito_restaurant",
-        "tex_mex_restaurant",
-        "american_restaurant",
         "mexican_restaurant",
+        "tex_mex_restaurant",
         "meal_takeaway",
+        "burrito_restaurant",
+        "american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://locations.tacobell.com/ca/garden-grove/8042-garden-grove.html?utm_source=yext&utm_campaign=googlelistings&utm_medium=referral&utm_term=021112&utm_content=website&y_source=1_NjE0MjA5Ni03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
@@ -151062,8 +151789,8 @@
       "types": [
         "mexican_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -151128,8 +151855,8 @@
       "specials_pages": [],
       "types": [
         "mexican_restaurant",
-        "breakfast_restaurant",
         "burrito_restaurant",
+        "breakfast_restaurant",
         "taco_restaurant",
         "restaurant",
         "food",
@@ -151520,7 +152247,7 @@
       "latitude": 33.8022555,
       "longitude": -117.97599459999999,
       "name": "Tacos Mexico",
-      "phone": "",
+      "phone": "(714) 539-0200",
       "place_id": "ChIJG70Y7f4o3YARlQEJvTAUWTU",
       "primary_type": "mexican_restaurant",
       "specials_checked_at": "2026-11-12T21:33:48Z",
@@ -151529,8 +152256,8 @@
       "types": [
         "mexican_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.tacosmexico.com/"
@@ -151623,7 +152350,7 @@
         "saturday": [
           {
             "close": "22:00",
-            "open": "08:00"
+            "open": "09:00"
           }
         ],
         "sunday": [
@@ -151836,8 +152563,8 @@
         "taco_restaurant",
         "mexican_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.facebook.com/tacostjstyle/"
@@ -152585,7 +153312,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "https://www.instagram.com/tairasushi/"
     },
     {
       "address": "891 Baker St B15, Costa Mesa, CA 92626, USA",
@@ -152701,8 +153428,8 @@
         "bakery",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -152832,8 +153559,8 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.instagram.com/tamales_mireya/"
@@ -152875,8 +153602,8 @@
       "specials_pages": [],
       "types": [
         "coffee_shop",
-        "cafe",
         "food_store",
+        "cafe",
         "food",
         "point_of_interest",
         "store",
@@ -153075,8 +153802,8 @@
       "types": [
         "mexican_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -153275,6 +154002,28 @@
       "types": [
         "mexican_restaurant",
         "latin_american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
+      "address": "9182 Chapman Ave, Garden Grove, CA 92841, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Garden Grove",
+      "google_maps_url": "https://maps.google.com/?cid=1453707993527900224&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.7881984,
+      "longitude": -117.97202819999998,
+      "name": "Taqueria El Burrion",
+      "phone": "",
+      "place_id": "ChIJxW0-fPUo3YARQFhg0bebLBQ",
+      "primary_type": "mexican_restaurant",
+      "specials_pages": [],
+      "types": [
+        "mexican_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -154565,10 +155314,10 @@
       "types": [
         "coffee_shop",
         "cafe",
-        "point_of_interest",
         "food_store",
         "store",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.tatyscoffee.com/"
@@ -154807,10 +155556,10 @@
       "specials_pages": [],
       "types": [
         "bakery",
-        "point_of_interest",
         "food_store",
-        "store",
         "food",
+        "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": ""
@@ -155307,12 +156056,6 @@
             "open": "11:30"
           }
         ],
-        "thursday": [
-          {
-            "close": "21:00",
-            "open": "11:30"
-          }
-        ],
         "tuesday": [
           {
             "close": "21:00",
@@ -155345,8 +156088,8 @@
       "types": [
         "thai_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://thaiavenuegardengrove.com/"
@@ -155912,37 +156655,37 @@
       "hours": {
         "friday": [
           {
-            "close": "23:00",
-            "open": "11:00"
+            "close": "21:00",
+            "open": "12:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:00",
+            "open": "12:00"
           }
         ],
         "saturday": [
           {
-            "close": "23:00",
-            "open": "11:00"
+            "close": "21:00",
+            "open": "12:00"
           }
         ],
         "sunday": [
           {
-            "close": "23:00",
-            "open": "11:00"
-          }
-        ],
-        "thursday": [
-          {
-            "close": "23:00",
-            "open": "11:00"
+            "close": "20:00",
+            "open": "12:00"
           }
         ],
         "tuesday": [
           {
-            "close": "00:00",
-            "open": "23:00"
+            "close": "20:00",
+            "open": "12:00"
           }
         ],
         "wednesday": [
           {
-            "close": "18:00",
+            "close": "20:00",
             "open": "12:00"
           }
         ]
@@ -155950,7 +156693,7 @@
       "latitude": 33.773716799999995,
       "longitude": -117.918596,
       "name": "Thai Princess Restaurant",
-      "phone": "(714) 873-9074",
+      "phone": "(714) 487-7290",
       "place_id": "ChIJb9bm-wPY3IARXijTZnW3FkY",
       "primary_type": "thai_restaurant",
       "specials_pages": [],
@@ -156209,8 +156952,8 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -156719,8 +157462,8 @@
         "bakery",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://thebakingfool.com/"
@@ -158580,18 +159323,18 @@
       ],
       "types": [
         "sports_bar",
-        "lounge_bar",
-        "hamburger_restaurant",
         "bar_and_grill",
+        "hamburger_restaurant",
         "cocktail_bar",
+        "american_restaurant",
+        "lounge_bar",
         "night_club",
-        "event_venue",
         "bar",
         "sports_complex",
         "sports_activity_location",
-        "american_restaurant",
         "restaurant",
         "food",
+        "event_venue",
         "point_of_interest",
         "establishment"
       ],
@@ -159269,13 +160012,13 @@
         "friday": [
           {
             "close": "18:00",
-            "open": "06:00"
+            "open": "05:30"
           }
         ],
         "monday": [
           {
             "close": "18:00",
-            "open": "06:00"
+            "open": "05:30"
           }
         ],
         "saturday": [
@@ -159293,19 +160036,19 @@
         "thursday": [
           {
             "close": "18:00",
-            "open": "06:00"
+            "open": "05:30"
           }
         ],
         "tuesday": [
           {
             "close": "18:00",
-            "open": "06:00"
+            "open": "05:30"
           }
         ],
         "wednesday": [
           {
             "close": "18:00",
-            "open": "06:00"
+            "open": "05:30"
           }
         ]
       },
@@ -159320,9 +160063,9 @@
         "coffee_shop",
         "cafe",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": ""
@@ -160220,13 +160963,13 @@
         "saturday": [
           {
             "close": "00:00",
-            "open": "10:00"
+            "open": "09:00"
           }
         ],
         "sunday": [
           {
             "close": "00:00",
-            "open": "10:00"
+            "open": "09:00"
           }
         ],
         "thursday": [
@@ -160258,11 +161001,11 @@
       "types": [
         "vietnamese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "https://www.facebook.com/TheMooEats"
     },
     {
       "address": "369 E 17th St Ste 12, Costa Mesa, CA 92627, USA",
@@ -161910,96 +162653,6 @@
       "website_url": "http://www.vibalboaisland.com/"
     },
     {
-      "address": "10110 Westminster Ave Ste A, Garden Grove, CA 92843, USA",
-      "business_status": "OPERATIONAL",
-      "city": "Garden Grove",
-      "google_maps_url": "https://maps.google.com/?cid=17677487522455404963&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {
-        "friday": [
-          {
-            "close": "21:00",
-            "open": "09:00"
-          }
-        ],
-        "monday": [
-          {
-            "close": "19:00",
-            "open": "11:00"
-          }
-        ],
-        "saturday": [
-          {
-            "close": "21:00",
-            "open": "09:00"
-          }
-        ],
-        "sunday": [
-          {
-            "close": "21:00",
-            "open": "09:00"
-          }
-        ],
-        "thursday": [
-          {
-            "close": "19:00",
-            "open": "11:00"
-          }
-        ],
-        "tuesday": [
-          {
-            "close": "19:00",
-            "open": "11:00"
-          }
-        ],
-        "wednesday": [
-          {
-            "close": "19:00",
-            "open": "11:00"
-          }
-        ]
-      },
-      "latitude": 33.7589414,
-      "longitude": -117.95290909999999,
-      "name": "The Vintage 1979",
-      "phone": "(657) 251-0132",
-      "place_id": "ChIJI6THgiUn3YARo8FaCT4NU_U",
-      "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-12T21:33:48Z",
-      "specials_discovery_version": 4,
-      "specials_pages": [
-        {
-          "confidence": "high",
-          "discovered_via": "site_link",
-          "label": "Deals by text",
-          "url": "https://vintagecafewestminster.com/join"
-        },
-        {
-          "confidence": "medium",
-          "discovered_via": "page_text",
-          "label": "Website specials",
-          "url": "https://vintagecafewestminster.com/"
-        }
-      ],
-      "types": [
-        "coffee_shop",
-        "cake_shop",
-        "tea_house",
-        "cafe",
-        "dessert_shop",
-        "confectionery",
-        "wholesaler",
-        "bakery",
-        "food_store",
-        "manufacturer",
-        "service",
-        "food",
-        "point_of_interest",
-        "store",
-        "establishment"
-      ],
-      "website_url": "https://vintagecafewestminster.com/"
-    },
-    {
       "address": "8550 Chapman Ave, Stanton, CA 90680, USA",
       "business_status": "OPERATIONAL",
       "city": "Stanton",
@@ -162557,8 +163210,8 @@
       "types": [
         "bakery",
         "food_store",
-        "store",
         "food",
+        "store",
         "point_of_interest",
         "establishment"
       ],
@@ -163762,13 +164415,13 @@
       "types": [
         "hamburger_restaurant",
         "diner",
-        "breakfast_restaurant",
         "family_restaurant",
-        "mexican_restaurant",
+        "breakfast_restaurant",
         "american_restaurant",
+        "mexican_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://fast-n-fresh.com/"
@@ -164308,7 +164961,7 @@
       },
       "latitude": 33.7966572,
       "longitude": -117.9751134,
-      "name": "TOUKHI'S TRUCK GRILL",
+      "name": "Toukhi's Truck Grill",
       "phone": "(657) 246-7750",
       "place_id": "ChIJx0uI-vYp3YARLfUYaQYHlnY",
       "primary_type": "halal_restaurant",
@@ -164318,11 +164971,11 @@
         "afghani_restaurant",
         "mediterranean_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "https://www.facebook.com/profile.php?id=61594847321942&mibextid=wwXIfr&mibextid=wwXIfr"
     },
     {
       "address": "142 W Central Ave, Santa Ana, CA 92707, USA",
@@ -164408,15 +165061,15 @@
       "specials_pages": [],
       "types": [
         "coffee_shop",
+        "juice_shop",
         "tea_store",
         "cafe",
-        "juice_shop",
         "vietnamese_restaurant",
-        "restaurant",
-        "point_of_interest",
         "food_store",
-        "store",
+        "restaurant",
         "food",
+        "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": "https://tramcreamcoffee.com/"
@@ -164481,8 +165134,8 @@
         "hamburger_restaurant",
         "american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -164882,7 +165535,7 @@
       "latitude": 33.7757527,
       "longitude": -117.94126709999999,
       "name": "Tribute Coffee House",
-      "phone": "(714) 852-3005",
+      "phone": "(657) 250-7849",
       "place_id": "ChIJpYWvggvY3IARGEnRfZ6ja40",
       "primary_type": "cafe",
       "specials_checked_at": "2026-11-12T21:33:48Z",
@@ -164890,20 +165543,20 @@
       "specials_pages": [],
       "types": [
         "cafe",
-        "bagel_shop",
-        "breakfast_restaurant",
-        "vegetarian_restaurant",
-        "family_restaurant",
-        "brunch_restaurant",
-        "soup_restaurant",
         "sandwich_shop",
         "coffee_shop",
+        "family_restaurant",
+        "bagel_shop",
+        "soup_restaurant",
+        "brunch_restaurant",
+        "breakfast_restaurant",
+        "vegetarian_restaurant",
+        "restaurant",
         "bakery",
         "food_store",
-        "store",
-        "restaurant",
-        "point_of_interest",
         "food",
+        "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://tributecoffeehouse.com/?utm_source=google"
@@ -166522,8 +167175,8 @@
       "types": [
         "sandwich_shop",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -166759,14 +167412,14 @@
         }
       ],
       "types": [
-        "pakistani_restaurant",
         "fine_dining_restaurant",
+        "cocktail_bar",
+        "pakistani_restaurant",
         "vegetarian_restaurant",
         "north_indian_restaurant",
-        "seafood_restaurant",
-        "cocktail_bar",
-        "bar",
         "indian_restaurant",
+        "seafood_restaurant",
+        "bar",
         "restaurant",
         "food",
         "point_of_interest",
@@ -167304,10 +167957,10 @@
         "mediterranean_restaurant",
         "middle_eastern_restaurant",
         "food_store",
+        "store",
         "restaurant",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://veganstops.com/"
@@ -167636,8 +168289,8 @@
       "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
-        "thai_restaurant",
         "family_restaurant",
+        "thai_restaurant",
         "mexican_restaurant",
         "restaurant",
         "food",
@@ -168769,9 +169422,9 @@
         "cafe",
         "coffee_shop",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": ""
@@ -169462,12 +170115,12 @@
       "specials_pages": [],
       "types": [
         "asian_fusion_restaurant",
-        "fast_food_restaurant",
         "fusion_restaurant",
         "asian_restaurant",
-        "meal_takeaway",
-        "korean_restaurant",
         "vegetarian_restaurant",
+        "korean_restaurant",
+        "fast_food_restaurant",
+        "meal_takeaway",
         "restaurant",
         "food",
         "point_of_interest",
@@ -170986,7 +171639,7 @@
         ],
         "thursday": [
           {
-            "close": "02:00",
+            "close": "22:00",
             "open": "06:00"
           }
         ],
@@ -172141,6 +172794,28 @@
       "website_url": "http://www.whatalottapizza.com/"
     },
     {
+      "address": "12945 Beach Blvd, Garden Grove, CA 92841, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Garden Grove",
+      "google_maps_url": "https://maps.google.com/?cid=18398438151393059921&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.7743347,
+      "longitude": -117.9941911,
+      "name": "Whip Dessert & Cafe",
+      "phone": "(714) 388-6948",
+      "place_id": "ChIJh4fyFpYo3YARUSTHAwViVP8",
+      "primary_type": "sandwich_shop",
+      "specials_pages": [],
+      "types": [
+        "sandwich_shop",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "10081 Adams Ave, Huntington Beach, CA 92646, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -172398,15 +173073,15 @@
       "types": [
         "fast_food_restaurant",
         "hot_dog_restaurant",
-        "american_restaurant",
         "ice_cream_shop",
         "dessert_shop",
+        "american_restaurant",
         "confectionery",
-        "restaurant",
-        "point_of_interest",
         "food_store",
-        "store",
+        "restaurant",
         "food",
+        "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": "http://www.wienerschnitzel.com/location/125-garden-grove-brookhurst-garden-grove-10192-garden-grove-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
@@ -172521,15 +173196,15 @@
       "types": [
         "fast_food_restaurant",
         "hot_dog_restaurant",
-        "american_restaurant",
         "ice_cream_shop",
         "dessert_shop",
+        "american_restaurant",
         "confectionery",
-        "restaurant",
-        "point_of_interest",
         "food_store",
-        "store",
+        "restaurant",
         "food",
+        "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
@@ -173456,6 +174131,39 @@
       "website_url": "http://www.wilmaspatio.com/"
     },
     {
+      "address": "12951 W Chapman Ave, Garden Grove, CA 92840, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Garden Grove",
+      "google_maps_url": "https://maps.google.com/?cid=7209498320595807663&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.789161500000006,
+      "longitude": -117.9072746,
+      "name": "Winchell's Donut House",
+      "phone": "(714) 750-0771",
+      "place_id": "ChIJg15T1PPX3IARr23jZ4ZIDWQ",
+      "primary_type": "donut_shop",
+      "specials_pages": [],
+      "types": [
+        "donut_shop",
+        "mexican_restaurant",
+        "bagel_shop",
+        "sandwich_shop",
+        "breakfast_restaurant",
+        "dessert_shop",
+        "coffee_shop",
+        "cafe",
+        "confectionery",
+        "bakery",
+        "food_store",
+        "store",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://locations.winchells.com/california/garden-grove/12951-w-chapman-ave/"
+    },
+    {
       "address": "17030 Magnolia St, Fountain Valley, CA 92708, USA",
       "business_status": "OPERATIONAL",
       "city": "Fountain Valley",
@@ -173743,7 +174451,7 @@
         ],
         "thursday": [
           {
-            "close": "00:00",
+            "close": "20:00",
             "open": "10:30"
           }
         ],
@@ -174276,7 +174984,7 @@
         ],
         "thursday": [
           {
-            "close": "00:00",
+            "close": "20:00",
             "open": "10:00"
           }
         ],
@@ -174305,8 +175013,8 @@
       "types": [
         "chicken_wings_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.wingstop.com/location/wingstop-1051-garden-grove-ca-92841/menu?y_source=1_NTUyMDc4MDAtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
@@ -175275,6 +175983,70 @@
       "website_url": "https://yamasteriyakihb.com/"
     },
     {
+      "address": "11042 Magnolia St, Garden Grove, CA 92841, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Garden Grove",
+      "google_maps_url": "https://maps.google.com/?cid=16900593588010476109&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "18:00",
+            "open": "07:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "18:00",
+            "open": "07:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "18:00",
+            "open": "07:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "18:00",
+            "open": "07:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "18:00",
+            "open": "07:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "18:00",
+            "open": "07:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "18:00",
+            "open": "07:00"
+          }
+        ]
+      },
+      "latitude": 33.8021958,
+      "longitude": -117.97547329999999,
+      "name": "Yen's Bakery & Cafe",
+      "phone": "(714) 625-2345",
+      "place_id": "ChIJDYwwwpcp3YARTeKbOlP4iuo",
+      "primary_type": "cafe",
+      "specials_pages": [],
+      "types": [
+        "cafe",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "1701 N Broadway C, Santa Ana, CA 92706, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -176070,8 +176842,8 @@
       "types": [
         "bakery",
         "food_store",
-        "store",
         "food",
+        "store",
         "point_of_interest",
         "establishment"
       ],
