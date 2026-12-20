@@ -24,6 +24,12 @@
       "restaurant_count": 496,
       "status": "active"
     },
+    "Los Alamitos": {
+      "activated_at": "2026-12-20T18:46:27Z",
+      "last_refreshed": "2026-12-20T18:46:27Z",
+      "restaurant_count": 63,
+      "status": "active"
+    },
     "Newport Beach": {
       "activated_at": "2026-10-01T19:48:50Z",
       "last_refreshed": "2026-12-11T02:37:45Z",
@@ -73,9 +79,18 @@
         "west": -118.035449
       },
       "city": "Stanton"
+    },
+    {
+      "bounds": {
+        "east": -118.019234,
+        "north": 33.832913,
+        "south": 33.760913,
+        "west": -118.103234
+      },
+      "city": "Los Alamitos"
     }
   ],
-  "catalog_checked_at": "2026-12-13T05:42:26Z",
+  "catalog_checked_at": "2026-12-20T18:45:50Z",
   "coverage": {
     "cities": [
       "Huntington Beach",
@@ -86,26 +101,27 @@
       "Newport Beach",
       "Garden Grove",
       "Santa Ana",
-      "Stanton"
+      "Stanton",
+      "Los Alamitos"
     ],
-    "closed_count": 119,
+    "closed_count": 121,
     "failed_map_cells": 0,
-    "last_scan_map_cells": 63,
+    "last_scan_map_cells": 49,
     "last_scanned_cities": [
-      "Garden Grove"
+      "Los Alamitos"
     ],
-    "last_source_scan_at": "2026-12-19T18:44:11Z",
-    "map_cells": 556,
-    "official_websites": 1982,
-    "operational_count": 2691,
+    "last_source_scan_at": "2026-12-20T18:46:27Z",
+    "map_cells": 605,
+    "official_websites": 2034,
+    "operational_count": 2752,
     "queued_cities": [],
-    "restaurant_count": 2810,
+    "restaurant_count": 2873,
     "source_sites_checked": 12,
-    "specials_pages_found": 472,
-    "successful_map_cells": 63
+    "specials_pages_found": 475,
+    "successful_map_cells": 49
   },
   "discovery_version": 4,
-  "generated_at": "2026-12-19T18:44:11Z",
+  "generated_at": "2026-12-20T18:46:27Z",
   "refresh_after": "2026-12-24T22:27:39Z",
   "restaurants": [
     {
@@ -2411,6 +2427,80 @@
       "website_url": ""
     },
     {
+      "address": "4240 Katella Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=18214613849080793257&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "00:00",
+            "open": "06:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "23:00",
+            "open": "06:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "00:00",
+            "open": "06:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "23:00",
+            "open": "06:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "23:00",
+            "open": "06:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "23:00",
+            "open": "06:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "23:00",
+            "open": "06:00"
+          }
+        ]
+      },
+      "latitude": 33.8027203,
+      "longitude": -118.0586118,
+      "name": "Adalberto's Mexican Food",
+      "phone": "(562) 430-7702",
+      "place_id": "ChIJawAOl_Mu3YARqQhfY8pOx_w",
+      "primary_type": "mexican_restaurant",
+      "specials_checked_at": "2026-12-20T18:45:58Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "high",
+          "discovered_via": "known_path",
+          "label": "Happy Hour",
+          "url": "http://adalbertos-food-los-alamitos.keeq.io/happy-hour"
+        }
+      ],
+      "types": [
+        "mexican_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://adalbertos-food-los-alamitos.keeq.io/"
+    },
+    {
       "address": "9015 Adams Ave, Huntington Beach, CA 92646, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -4411,6 +4501,98 @@
       "website_url": "https://order.toasttab.com/online/kitchen"
     },
     {
+      "address": "10692 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=2240541776305686203&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "15:00",
+            "open": "10:30"
+          },
+          {
+            "close": "22:00",
+            "open": "17:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "15:00",
+            "open": "10:30"
+          },
+          {
+            "close": "22:00",
+            "open": "17:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "15:00",
+            "open": "10:30"
+          },
+          {
+            "close": "22:00",
+            "open": "17:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "15:00",
+            "open": "10:30"
+          },
+          {
+            "close": "22:00",
+            "open": "17:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "15:00",
+            "open": "10:30"
+          },
+          {
+            "close": "22:00",
+            "open": "17:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "15:00",
+            "open": "10:30"
+          },
+          {
+            "close": "22:00",
+            "open": "17:00"
+          }
+        ]
+      },
+      "latitude": 33.8072894,
+      "longitude": -118.07108819999998,
+      "name": "Amaravati Indian Restaurant",
+      "phone": "(562) 240-5070",
+      "place_id": "ChIJ13_FaTsv3YARu4Yf6d8AGB8",
+      "primary_type": "indian_restaurant",
+      "specials_checked_at": "2026-12-20T18:45:58Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://www.amaravaticuisine.com/deals"
+        }
+      ],
+      "types": [
+        "indian_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.amaravaticuisine.com/"
+    },
+    {
       "address": "12902 Brookhurst St # C, Garden Grove, CA 92840, USA",
       "business_status": "OPERATIONAL",
       "city": "Garden Grove",
@@ -4566,6 +4748,70 @@
       "website_url": "http://amarithfarmhouse.com/"
     },
     {
+      "address": "10893 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=1983483746544225990&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "20:00",
+            "open": "10:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:00",
+            "open": "10:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:00",
+            "open": "10:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:00",
+            "open": "10:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:00",
+            "open": "10:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:00",
+            "open": "10:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:00",
+            "open": "10:30"
+          }
+        ]
+      },
+      "latitude": 33.8043646,
+      "longitude": -118.07278439999999,
+      "name": "Amaze Noodles",
+      "phone": "(714) 766-2400",
+      "place_id": "ChIJ2VKZN3Av3YARxo6HYvW_hhs",
+      "primary_type": "restaurant",
+      "specials_pages": [],
+      "types": [
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "401 Main St Ste 109, Huntington Beach, CA 92648, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -4640,6 +4886,83 @@
         "establishment"
       ],
       "website_url": "http://www.amazoniabowl.com/"
+    },
+    {
+      "address": "10847 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=12415972471861986236&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "10:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:30",
+            "open": "10:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "10:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:30",
+            "open": "10:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:30",
+            "open": "10:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:30",
+            "open": "10:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:30",
+            "open": "10:30"
+          }
+        ]
+      },
+      "latitude": 33.805222,
+      "longitude": -118.07242199999999,
+      "name": "Ameci Pizza & Pasta",
+      "phone": "(562) 594-7277",
+      "place_id": "ChIJwSj92GYu3YARvMNcNi5lTqw",
+      "primary_type": "pizza_restaurant",
+      "specials_checked_at": "2026-12-20T18:45:58Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "pizza_restaurant",
+        "pizza_delivery",
+        "meal_takeaway",
+        "meal_delivery",
+        "sandwich_shop",
+        "italian_restaurant",
+        "food_delivery",
+        "salad_shop",
+        "european_restaurant",
+        "food_store",
+        "restaurant",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://amecilosal.com/"
     },
     {
       "address": "17910 Magnolia St, Fountain Valley, CA 92708, USA",
@@ -4887,6 +5210,73 @@
         "establishment"
       ],
       "website_url": "https://www.amorelia.com/"
+    },
+    {
+      "address": "10893 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=7499794472290366473&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "20:30",
+            "open": "10:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:30",
+            "open": "10:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:30",
+            "open": "10:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:30",
+            "open": "10:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:30",
+            "open": "10:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:30",
+            "open": "10:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:30",
+            "open": "10:30"
+          }
+        ]
+      },
+      "latitude": 33.8043646,
+      "longitude": -118.07278439999999,
+      "name": "An Noodles",
+      "phone": "(562) 430-8639",
+      "place_id": "ChIJhS-zJZcv3YARCTROQVafFGg",
+      "primary_type": "vietnamese_restaurant",
+      "specials_checked_at": "2026-12-20T18:45:58Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "vietnamese_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://annoodleslosalamitos.com/"
     },
     {
       "address": "3520 W 1st St, Santa Ana, CA 92703, USA",
@@ -5305,6 +5695,73 @@
         "establishment"
       ],
       "website_url": "https://findaloco.com/en/directory/angelfood-donuts-n-such/"
+    },
+    {
+      "address": "3638 Katella Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=9894735125770960362&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:30",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:30",
+            "open": "12:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:30",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:30",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:30",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.8027213,
+      "longitude": -118.06985680000001,
+      "name": "Angelina\u2019s Famous Pizza",
+      "phone": "(562) 342-9300",
+      "place_id": "ChIJdz20JAsv3YAR6n0oHiwpUYk",
+      "primary_type": "pizza_restaurant",
+      "specials_checked_at": "2026-12-20T18:45:58Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "pizza_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://www.angelinasfamouspizza.com/"
     },
     {
       "address": "11511 Westminster Ave, Garden Grove, CA 92843, USA",
@@ -6443,6 +6900,27 @@
       "website_url": ""
     },
     {
+      "address": "Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=2678446708418064696&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.808180199999995,
+      "longitude": -118.07245320000001,
+      "name": "Arbor Village Restaurant & Shops",
+      "phone": "",
+      "place_id": "ChIJkwXyGWQu3YAROLESHRfBKyU",
+      "primary_type": "restaurant",
+      "specials_pages": [],
+      "types": [
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "19051 Brookhurst St, Huntington Beach, CA 92646, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -7117,6 +7595,29 @@
         "establishment"
       ],
       "website_url": "https://artisan.7leavescafe.com/"
+    },
+    {
+      "address": "10762 Noel St, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=17314357099805043665&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.8059156,
+      "longitude": -118.058306,
+      "name": "ASGE Venmark",
+      "phone": "(714) 252-0010",
+      "place_id": "ChIJOWOwtIwu3YAR0WskAAz0SPA",
+      "primary_type": "restaurant",
+      "specials_checked_at": "2026-12-20T18:45:58Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://asgevmk.es/contacto/"
     },
     {
       "address": "9878 Bolsa Ave, Westminster, CA 92683, USA",
@@ -13124,6 +13625,77 @@
       "website_url": ""
     },
     {
+      "address": "4272 Katella Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=2186408965652644418&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "20:30",
+            "open": "10:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:30",
+            "open": "10:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:30",
+            "open": "10:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:30",
+            "open": "10:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:30",
+            "open": "10:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:30",
+            "open": "10:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:30",
+            "open": "10:30"
+          }
+        ]
+      },
+      "latitude": 33.8026159,
+      "longitude": -118.05787569999998,
+      "name": "Best Teriyaki & Sushi",
+      "phone": "(562) 446-0050",
+      "place_id": "ChIJX2vjz0Ev3YARQoJ0w16vVx4",
+      "primary_type": "japanese_restaurant",
+      "specials_checked_at": "2026-12-20T18:45:58Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "japanese_restaurant",
+        "sushi_restaurant",
+        "asian_restaurant",
+        "fast_food_restaurant",
+        "meal_takeaway",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://teriyaki.best/"
+    },
+    {
       "address": "1601 N Bristol St, Santa Ana, CA 92706, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -17467,6 +18039,145 @@
       "website_url": ""
     },
     {
+      "address": "10696 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=18309880920031148300&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "15:00",
+            "open": "05:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "15:00",
+            "open": "05:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "14:00",
+            "open": "06:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "14:00",
+            "open": "06:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "15:00",
+            "open": "05:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "15:00",
+            "open": "05:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "15:00",
+            "open": "05:30"
+          }
+        ]
+      },
+      "latitude": 33.8072403,
+      "longitude": -118.07121020000001,
+      "name": "Bonjour Bagel Cafe",
+      "phone": "(562) 795-5862",
+      "place_id": "ChIJQVk7sGYu3YARDLko1q_DGf4",
+      "primary_type": "bagel_shop",
+      "specials_pages": [],
+      "types": [
+        "bagel_shop",
+        "coffee_shop",
+        "breakfast_restaurant",
+        "bakery",
+        "cafe",
+        "food_store",
+        "restaurant",
+        "store",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
+      "address": "11142 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=1292563357204870205&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "02:00",
+            "open": "06:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "02:00",
+            "open": "06:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "02:00",
+            "open": "06:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "02:00",
+            "open": "06:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "02:00",
+            "open": "06:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "02:00",
+            "open": "06:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "02:00",
+            "open": "06:00"
+          }
+        ]
+      },
+      "latitude": 33.8008302,
+      "longitude": -118.07167739999998,
+      "name": "Boon Docks Cocktails",
+      "phone": "(562) 431-3427",
+      "place_id": "ChIJ4Zct2l0u3YARPfTha4Yb8BE",
+      "primary_type": "cocktail_bar",
+      "specials_pages": [],
+      "types": [
+        "cocktail_bar",
+        "event_venue",
+        "sports_complex",
+        "sports_activity_location",
+        "sports_bar",
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "Costa Mesa, CA 92626, USA",
       "business_status": "OPERATIONAL",
       "city": "Costa Mesa",
@@ -19535,6 +20246,76 @@
       "website_url": "http://www.buongustohb.com/"
     },
     {
+      "address": "4961 Katella Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=16570556222990111132&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "02:00",
+            "open": "09:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "02:00",
+            "open": "09:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "02:00",
+            "open": "09:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "02:00",
+            "open": "09:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "02:00",
+            "open": "09:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "02:00",
+            "open": "09:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "02:00",
+            "open": "09:30"
+          }
+        ]
+      },
+      "latitude": 33.8072537,
+      "longitude": -118.04377059999999,
+      "name": "Burgart's Sports Bar",
+      "phone": "(714) 820-2800",
+      "place_id": "ChIJv-xAOiUv3YARnNH2GRdx9uU",
+      "primary_type": "bar",
+      "specials_checked_at": "2026-12-20T18:45:58Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "bar",
+        "event_venue",
+        "sports_complex",
+        "sports_activity_location",
+        "sports_bar",
+        "lodging",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://losalamitos.com/"
+    },
+    {
       "address": "16331 Beach Blvd, Huntington Beach, CA 92647, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -20239,6 +21020,66 @@
         "establishment"
       ],
       "website_url": "https://www.butchershouse.com/"
+    },
+    {
+      "address": "11196 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=10418562471225604530&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "17:00",
+            "open": "09:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "17:00",
+            "open": "09:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "17:00",
+            "open": "09:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "17:00",
+            "open": "09:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "17:00",
+            "open": "09:00"
+          }
+        ]
+      },
+      "latitude": 33.7999091,
+      "longitude": -118.0714792,
+      "name": "Butter + Cream Bakery",
+      "phone": "(562) 493-6899",
+      "place_id": "ChIJywZs0l0u3YARsjmeH14rlpA",
+      "primary_type": "bakery",
+      "specials_checked_at": "2026-12-20T18:45:58Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "bakery",
+        "cake_shop",
+        "food_store",
+        "wholesaler",
+        "store",
+        "service",
+        "food",
+        "point_of_interest",
+        "manufacturer",
+        "establishment"
+      ],
+      "website_url": "http://www.buttercreambakeries.com/"
     },
     {
       "address": "10483 Bolsa Ave, Westminster, CA 92683, USA",
@@ -22498,6 +23339,64 @@
         "establishment"
       ],
       "website_url": ""
+    },
+    {
+      "address": "3771 Katella Ave Unit 115, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=16739384909567664726&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "17:00",
+            "open": "07:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "17:00",
+            "open": "07:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "17:00",
+            "open": "07:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "17:00",
+            "open": "07:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "17:00",
+            "open": "07:00"
+          }
+        ]
+      },
+      "latitude": 33.803748399999996,
+      "longitude": -118.0674369,
+      "name": "Cafe Niko",
+      "phone": "(562) 795-0181",
+      "place_id": "ChIJ2TvRwl8u3YARVqJQ3eI9Tug",
+      "primary_type": "coffee_shop",
+      "specials_checked_at": "2026-12-20T18:45:58Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "coffee_shop",
+        "cafe",
+        "food_store",
+        "restaurant",
+        "store",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://cafeniko.com/"
     },
     {
       "address": "13748 Goldenwest St, Westminster, CA 92683, USA",
@@ -28122,6 +29021,65 @@
       "name": "Casita La Salsa Brava",
       "phone": "(657) 214-2439",
       "place_id": "ChIJ584nwVIp3YARSD1sn_Gbgtw",
+      "primary_type": "mexican_restaurant",
+      "specials_pages": [],
+      "types": [
+        "mexican_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
+      "address": "10513 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=467326123396568395&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "18:00",
+            "open": "07:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "18:00",
+            "open": "07:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "16:00",
+            "open": "07:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "18:00",
+            "open": "07:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "18:00",
+            "open": "07:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "18:00",
+            "open": "07:00"
+          }
+        ]
+      },
+      "latitude": 33.8101261,
+      "longitude": -118.0724299,
+      "name": "Casitas De Amigos",
+      "phone": "(562) 594-5655",
+      "place_id": "ChIJ63JDfGQu3YARSxVQG6JGfAY",
       "primary_type": "mexican_restaurant",
       "specials_pages": [],
       "types": [
@@ -34270,6 +35228,91 @@
       "website_url": ""
     },
     {
+      "address": "4280 Katella Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=11531991165933855091&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "15:00",
+            "open": "11:30"
+          },
+          {
+            "close": "20:45",
+            "open": "16:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "15:00",
+            "open": "11:30"
+          },
+          {
+            "close": "20:45",
+            "open": "16:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "15:00",
+            "open": "11:30"
+          },
+          {
+            "close": "20:45",
+            "open": "16:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "15:00",
+            "open": "11:30"
+          },
+          {
+            "close": "20:45",
+            "open": "16:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "15:00",
+            "open": "11:30"
+          },
+          {
+            "close": "20:45",
+            "open": "16:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "15:00",
+            "open": "11:30"
+          },
+          {
+            "close": "20:45",
+            "open": "16:30"
+          }
+        ]
+      },
+      "latitude": 33.8026371,
+      "longitude": -118.05771379999999,
+      "name": "Coconut Rabbit Thai Bistro",
+      "phone": "(562) 342-9999",
+      "place_id": "ChIJ0bVPi_Qu3YARcyFuxt3cCaA",
+      "primary_type": "thai_restaurant",
+      "specials_checked_at": "2026-12-20T18:45:58Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "thai_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://www.coconutrabbit.com/"
+    },
+    {
       "address": "11891 S Euclid St, Garden Grove, CA 92840, USA",
       "business_status": "OPERATIONAL",
       "city": "Garden Grove",
@@ -38661,6 +39704,80 @@
       "website_url": ""
     },
     {
+      "address": "10708 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=4360555150414239795&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "15:00",
+            "open": "07:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "15:00",
+            "open": "07:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "15:00",
+            "open": "07:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "15:00",
+            "open": "07:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "15:00",
+            "open": "07:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "15:00",
+            "open": "07:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "15:00",
+            "open": "07:00"
+          }
+        ]
+      },
+      "latitude": 33.8072689,
+      "longitude": -118.07159539999999,
+      "name": "Dairy Market by Breezys",
+      "phone": "(562) 240-5641",
+      "place_id": "ChIJzZFIJA4v3YARM9jwW87Ngzw",
+      "primary_type": "brunch_restaurant",
+      "specials_checked_at": "2026-12-20T18:45:58Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "medium",
+          "discovered_via": "site_link",
+          "label": "Specials",
+          "url": "https://dairymarketbybreezys.com/specials"
+        }
+      ],
+      "types": [
+        "brunch_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://dairymarketbybreezys.com/"
+    },
+    {
       "address": "102 Pacific Coast Hwy, Huntington Beach, CA 92648, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -42917,6 +44034,75 @@
       "website_url": "https://unitedautismthereapy.com/"
     },
     {
+      "address": "3381 Katella Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=7099427511553858683&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "17:00",
+            "open": "05:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "17:00",
+            "open": "05:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "13:00",
+            "open": "06:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "13:00",
+            "open": "06:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "17:00",
+            "open": "05:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "17:00",
+            "open": "05:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "17:00",
+            "open": "05:30"
+          }
+        ]
+      },
+      "latitude": 33.8033759,
+      "longitude": -118.07372459999999,
+      "name": "Donut Boss Cafe",
+      "phone": "(562) 248-6112",
+      "place_id": "ChIJxyAgc2cu3YARe5zNFrU7hmI",
+      "primary_type": "coffee_shop",
+      "specials_pages": [],
+      "types": [
+        "coffee_shop",
+        "cafe",
+        "donut_shop",
+        "bakery",
+        "food_store",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://donutbosslosalamitos.square.site/"
+    },
+    {
       "address": "1210 CA-1, Seal Beach, CA 90740, USA",
       "business_status": "OPERATIONAL",
       "city": "Seal Beach",
@@ -43118,6 +44304,73 @@
         "establishment"
       ],
       "website_url": "https://www.instagram.com/donutderelicts?igsh=MzRlODBiNWFlZA=="
+    },
+    {
+      "address": "10851 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=11482210834436059812&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "17:00",
+            "open": "05:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "17:00",
+            "open": "05:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "17:00",
+            "open": "05:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "16:00",
+            "open": "06:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "17:00",
+            "open": "05:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "17:00",
+            "open": "05:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "17:00",
+            "open": "05:00"
+          }
+        ]
+      },
+      "latitude": 33.805147,
+      "longitude": -118.07235929999999,
+      "name": "Donut House",
+      "phone": "(562) 760-9271",
+      "place_id": "ChIJ50caKGcu3YARpPKzJusBWZ8",
+      "primary_type": "donut_shop",
+      "specials_pages": [],
+      "types": [
+        "donut_shop",
+        "bakery",
+        "food_store",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
     },
     {
       "address": "12052 Chapman Ave, Garden Grove, CA 92840, USA",
@@ -49292,6 +50545,76 @@
       "website_url": "http://elpolloloco.com/locations/store/3969?utm_source=gmb&utm_medium=yext"
     },
     {
+      "address": "3502 Cerritos Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=1878338967539374436&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ]
+      },
+      "latitude": 33.8101027,
+      "longitude": -118.07122430000001,
+      "name": "El Pollo Loco",
+      "phone": "(562) 626-8388",
+      "place_id": "ChIJ2-6WeGQu3YARZFn1z1YzERo",
+      "primary_type": "mexican_restaurant",
+      "specials_pages": [],
+      "types": [
+        "mexican_restaurant",
+        "catering_service",
+        "food_delivery",
+        "chicken_restaurant",
+        "fast_food_restaurant",
+        "restaurant",
+        "food",
+        "service",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://restaurants.elpolloloco.com/ca/los-alamitos/3502-cerritos-blvd?utm_source=gmb&utm_medium=yext"
+    },
+    {
       "address": "13185 Harbor Blvd, Garden Grove, CA 92843, USA",
       "business_status": "OPERATIONAL",
       "city": "Garden Grove",
@@ -52672,6 +53995,72 @@
       "website_url": "https://fireflyburgersca.us/"
     },
     {
+      "address": "3858 W Cerritos Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=16786100523902827663&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "14:00",
+            "open": "07:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "14:00",
+            "open": "07:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "14:00",
+            "open": "07:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "14:00",
+            "open": "08:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "14:00",
+            "open": "07:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "14:00",
+            "open": "07:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "14:00",
+            "open": "07:00"
+          }
+        ]
+      },
+      "latitude": 33.8100723,
+      "longitude": -118.06519989999998,
+      "name": "Firehouse Cafe",
+      "phone": "(562) 596-7532",
+      "place_id": "ChIJYX_UjYku3YARj_w5a3019Og",
+      "primary_type": "breakfast_restaurant",
+      "specials_pages": [],
+      "types": [
+        "breakfast_restaurant",
+        "cafe",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.facebook.com/209274665775825"
+    },
+    {
       "address": "7251 Warner Ave Ste L, Huntington Beach, CA 92647, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -52967,6 +54356,74 @@
         "establishment"
       ],
       "website_url": ""
+    },
+    {
+      "address": "11182 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=15838294850943268283&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ]
+      },
+      "latitude": 33.8002695,
+      "longitude": -118.0715382,
+      "name": "Flame Broiler",
+      "phone": "(562) 296-5573",
+      "place_id": "ChIJmcQvK1wu3YARuzVfhkDtzNs",
+      "primary_type": "korean_restaurant",
+      "specials_pages": [],
+      "types": [
+        "korean_restaurant",
+        "fast_food_restaurant",
+        "meal_takeaway",
+        "asian_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://flamebroilerusa.com/locations/los-alamitos/"
     },
     {
       "address": "1175 Baker St E24, Costa Mesa, CA 92626, USA",
@@ -55159,6 +56616,67 @@
         "establishment"
       ],
       "website_url": "https://www.fujigrill.com/teriyaki-huntington-beach-ca"
+    },
+    {
+      "address": "5373 Katella Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=12102179959140037804&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.8033463,
+      "longitude": -118.04036020000001,
+      "name": "Fuji Revolving Sushi Bar",
+      "phone": "(714) 828-1888",
+      "place_id": "ChIJQ5EmQ8Iu3YARrLRkgI2U86c",
+      "primary_type": "sushi_restaurant",
+      "specials_pages": [],
+      "types": [
+        "sushi_restaurant",
+        "asian_restaurant",
+        "japanese_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.fujisushi-oc.com/"
     },
     {
       "address": "4511 West Coast Hwy, Newport Beach, CA 92663, USA",
@@ -57623,6 +59141,76 @@
       "website_url": "https://doordash.com/thecupcakery!"
     },
     {
+      "address": "5350 Katella Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=14309627084654672649&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:30",
+            "open": "08:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:30",
+            "open": "07:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "07:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ]
+      },
+      "latitude": 33.802653299999996,
+      "longitude": -118.03933449999998,
+      "name": "Gourmet Pie & Caf\u00e9",
+      "phone": "(562) 546-0055",
+      "place_id": "ChIJ93EQ_8Iu3YARCXsmkQQClsY",
+      "primary_type": "american_restaurant",
+      "specials_pages": [],
+      "types": [
+        "american_restaurant",
+        "breakfast_restaurant",
+        "bakery",
+        "food_store",
+        "bar",
+        "restaurant",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://www.gourmetpieandcafe.com/"
+    },
+    {
       "address": "7561 Center Ave, Huntington Beach, CA 92647, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -58764,6 +60352,72 @@
         "food_store",
         "food",
         "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
+      "address": "11272 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=14162446125156415358&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "01:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "00:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "01:00",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "00:00",
+            "open": "09:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "00:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "00:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "00:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.798915099999995,
+      "longitude": -118.07077220000001,
+      "name": "Griffins Sports Bar & Grill",
+      "phone": "(562) 794-9337",
+      "place_id": "ChIJI-NFol4u3YARfjeOCLcdi8Q",
+      "primary_type": "bar_and_grill",
+      "specials_pages": [],
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -68892,6 +70546,43 @@
       "website_url": "http://www.instagram.com/jjbakerysa"
     },
     {
+      "address": "11250 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=2145743422170712846&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "17:00",
+            "open": "04:00"
+          }
+        ]
+      },
+      "latitude": 33.799171799999996,
+      "longitude": -118.0715623,
+      "name": "Jack in the Box",
+      "phone": "(562) 598-6302",
+      "place_id": "ChIJt8g0JFwu3YARDsudGUY2xx0",
+      "primary_type": "fast_food_restaurant",
+      "specials_pages": [],
+      "types": [
+        "fast_food_restaurant",
+        "breakfast_restaurant",
+        "hamburger_restaurant",
+        "chicken_restaurant",
+        "dessert_restaurant",
+        "mexican_restaurant",
+        "meal_delivery",
+        "food_delivery",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://locations.jackinthebox.com/us/ca/los-alamitos/11250-los-alamitos-blvd?utm_source=google&utm_medium=local&utm_campaign=google-local"
+    },
+    {
       "address": "1205 Baker St, Costa Mesa, CA 92626, USA",
       "business_status": "OPERATIONAL",
       "city": "Costa Mesa",
@@ -71495,6 +73186,73 @@
         "restaurant",
         "point_of_interest",
         "food",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
+      "address": "3251 Katella Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=7442115554983111065&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "07:45",
+            "open": "10:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "19:45",
+            "open": "10:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "19:45",
+            "open": "10:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "19:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "19:45",
+            "open": "10:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "19:45",
+            "open": "10:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "19:45",
+            "open": "10:30"
+          }
+        ]
+      },
+      "latitude": 33.803545,
+      "longitude": -118.0756196,
+      "name": "Jireh Hawaiian BBQ",
+      "phone": "(562) 240-5665",
+      "place_id": "ChIJSWrAdvUv3YARmWkt0Kq0R2c",
+      "primary_type": "family_restaurant",
+      "specials_pages": [],
+      "types": [
+        "family_restaurant",
+        "hawaiian_restaurant",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -74183,6 +75941,75 @@
         "establishment"
       ],
       "website_url": "https://www.kasillasfusion.com/"
+    },
+    {
+      "address": "4470 Katella Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=7486970062151247904&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "07:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "07:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "07:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "07:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "07:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "07:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "07:00"
+          }
+        ]
+      },
+      "latitude": 33.8027114,
+      "longitude": -118.05485409999999,
+      "name": "Katella Bakery, Deli and Restaurant",
+      "phone": "(562) 594-8611",
+      "place_id": "ChIJMX-5FfIu3YARIGiClpoP52c",
+      "primary_type": "bakery",
+      "specials_pages": [],
+      "types": [
+        "bakery",
+        "deli",
+        "meal_takeaway",
+        "food_store",
+        "restaurant",
+        "store",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://www.katellabakery.com/"
     },
     {
       "address": "6622 Lakeview Dr, Huntington Beach, CA 92648, USA",
@@ -84626,6 +86453,73 @@
       "website_url": ""
     },
     {
+      "address": "10612 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=6353058951505638262&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "16:00",
+            "open": "06:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "16:00",
+            "open": "06:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "16:00",
+            "open": "07:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "16:00",
+            "open": "07:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "16:00",
+            "open": "06:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "16:00",
+            "open": "06:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "16:00",
+            "open": "06:00"
+          }
+        ]
+      },
+      "latitude": 33.8087181,
+      "longitude": -118.07159030000001,
+      "name": "Local Grind Coffee + Cafe",
+      "phone": "(562) 296-5173",
+      "place_id": "ChIJL26BLCkv3YARdvOb2XSZKlg",
+      "primary_type": "coffee_shop",
+      "specials_pages": [],
+      "types": [
+        "coffee_shop",
+        "cafe",
+        "food_store",
+        "store",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.localgrindcoffee.com/"
+    },
+    {
       "address": "Great Wolf Lodge | Southern California, 12681 S Harbor Blvd, Garden Grove, CA 92840, USA",
       "business_status": "OPERATIONAL",
       "city": "Garden Grove",
@@ -85324,6 +87218,75 @@
         "establishment"
       ],
       "website_url": "https://los7mareschapinastanton.com/"
+    },
+    {
+      "address": "10531 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=2723337914053777578&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "17:00",
+            "open": "04:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "17:00",
+            "open": "04:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "14:00",
+            "open": "04:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "14:00",
+            "open": "04:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "16:30",
+            "open": "04:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "17:00",
+            "open": "04:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "16:30",
+            "open": "04:00"
+          }
+        ]
+      },
+      "latitude": 33.8099005,
+      "longitude": -118.07226510000001,
+      "name": "Los Alamitos Donuts",
+      "phone": "(562) 430-1335",
+      "place_id": "ChIJP3tOemQu3YARqliHamc9yyU",
+      "primary_type": "donut_shop",
+      "specials_pages": [],
+      "types": [
+        "donut_shop",
+        "dessert_shop",
+        "confectionery",
+        "bakery",
+        "food_store",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://yuvatej2808.wixstudio.io/losaldonuts"
     },
     {
       "address": "622 S Harbor Blvd, Santa Ana, CA 92704, USA",
@@ -88539,6 +90502,74 @@
       "website_url": ""
     },
     {
+      "address": "3642 Katella Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=10065069160534643670&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.8028243,
+      "longitude": -118.0695159,
+      "name": "Maderas Steak & Ribs",
+      "phone": "(562) 598-0401",
+      "place_id": "ChIJJ8hCIV4u3YAR1hNoERNPros",
+      "primary_type": "steak_house",
+      "specials_pages": [],
+      "types": [
+        "steak_house",
+        "barbecue_restaurant",
+        "vegetarian_restaurant",
+        "brunch_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://www.maderassteakandribs.com/"
+    },
+    {
       "address": "7811 Shaffer Cir Unit 3, Huntington Beach, CA 92648, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -89696,6 +91727,71 @@
         "establishment"
       ],
       "website_url": "http://www.mamaonmain.com/"
+    },
+    {
+      "address": "11122 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=3984075058355497350&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "08:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "08:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "08:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "08:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "08:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "08:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "08:30"
+          }
+        ]
+      },
+      "latitude": 33.8011931,
+      "longitude": -118.07154740000001,
+      "name": "Mama's Comfort Food & Cocktails",
+      "phone": "(562) 357-6970",
+      "place_id": "ChIJDdFJGEEv3YARhunFMyhHSjc",
+      "primary_type": "american_restaurant",
+      "specials_pages": [],
+      "types": [
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.mamason39.com/"
     },
     {
       "address": "21022 Beach Blvd, Huntington Beach, CA 92648, USA",
@@ -95294,6 +97390,79 @@
       "website_url": "https://www.mcdonalds.com/us/en-us/location/CA/COSTA-MESA/3141-HARBOR-BLVD/803.html?cid=RF:YXT:GMB::Clicks"
     },
     {
+      "address": "3562 Katella Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=1276305933204499834&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "23:45",
+            "open": "05:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "22:45",
+            "open": "05:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "23:45",
+            "open": "05:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "22:45",
+            "open": "05:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "22:45",
+            "open": "05:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "22:45",
+            "open": "05:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "22:45",
+            "open": "05:00"
+          }
+        ]
+      },
+      "latitude": 33.802771,
+      "longitude": -118.070621,
+      "name": "McDonald's",
+      "phone": "(562) 799-9232",
+      "place_id": "ChIJPS9NqGAu3YAReq1g7XtZthE",
+      "primary_type": "fast_food_restaurant",
+      "specials_pages": [],
+      "types": [
+        "fast_food_restaurant",
+        "hamburger_restaurant",
+        "sandwich_shop",
+        "breakfast_restaurant",
+        "coffee_shop",
+        "cafe",
+        "american_restaurant",
+        "food_store",
+        "restaurant",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.mcdonalds.com/us/en-us/location/CA/LOS-ALAMITOS/3562-KATELLA-AVE/2477.html?cid=RF:YXT:GMB::Clicks"
+    },
+    {
       "address": "3600 W McFadden Ave, Santa Ana, CA 92704, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -100816,6 +102985,74 @@
       "website_url": "http://www.munchiespizzahb.com/"
     },
     {
+      "address": "3630 Katella Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=6971717624281849662&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "18:00",
+            "open": "10:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ]
+      },
+      "latitude": 33.8026504,
+      "longitude": -118.0700226,
+      "name": "Mustard's Chicago Style Eatery",
+      "phone": "(562) 598-1662",
+      "place_id": "ChIJQYN4Wmcu3YARPl-m1T2EwGA",
+      "primary_type": "hot_dog_restaurant",
+      "specials_pages": [],
+      "types": [
+        "hot_dog_restaurant",
+        "hamburger_restaurant",
+        "sandwich_shop",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.mustardshotdog.com/"
+    },
+    {
       "address": "2531 Eastbluff Dr, Newport Beach, CA 92660, USA",
       "business_status": "OPERATIONAL",
       "city": "Newport Beach",
@@ -106212,6 +108449,59 @@
       "website_url": "https://oebkitchen.com/?utm_source=google"
     },
     {
+      "address": "11061 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=12604718401285207370&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.801850099999996,
+      "longitude": -118.07257039999999,
+      "name": "Off The Hook at the Original Fish Co.",
+      "phone": "(562) 330-1310",
+      "place_id": "ChIJT3XBUsMv3YARSjVvcpr07K4",
+      "primary_type": "seafood_restaurant",
+      "specials_pages": [],
+      "types": [
+        "seafood_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.offthehookatfishco.net/"
+    },
+    {
       "address": "21100 Pacific Coast Hwy, Huntington Beach, CA 92648, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -107660,6 +109950,71 @@
         "establishment"
       ],
       "website_url": "https://orangethai.net/"
+    },
+    {
+      "address": "11061 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=15093269685033914878&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.8019649,
+      "longitude": -118.0725094,
+      "name": "Original Fish Co.",
+      "phone": "(562) 594-4553",
+      "place_id": "ChIJhQU1910u3YAR_lGem88QdtE",
+      "primary_type": "seafood_restaurant",
+      "specials_pages": [],
+      "types": [
+        "seafood_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://www.originalfishcompany.com/"
     },
     {
       "address": "3100 Irvine Ave, Newport Beach, CA 92660, USA",
@@ -111476,6 +113831,65 @@
       "website_url": "http://eatatpastykitchen.com/"
     },
     {
+      "address": "3641 Katella Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=1751723730659883511&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "18:30",
+            "open": "10:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "18:30",
+            "open": "10:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "18:30",
+            "open": "10:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "18:30",
+            "open": "10:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "18:30",
+            "open": "10:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "18:30",
+            "open": "10:00"
+          }
+        ]
+      },
+      "latitude": 33.8032567,
+      "longitude": -118.06908779999999,
+      "name": "Pasty Kitchen",
+      "phone": "(562) 431-9747",
+      "place_id": "ChIJWx8DKF4u3YAR97matnNfTxg",
+      "primary_type": "meal_takeaway",
+      "specials_pages": [],
+      "types": [
+        "meal_takeaway",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://eatatpastykitchen.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=7554375644970559946"
+    },
+    {
       "address": "2645 Harbor Blvd, Costa Mesa, CA 92626, USA",
       "business_status": "OPERATIONAL",
       "city": "Costa Mesa",
@@ -111771,6 +114185,72 @@
         "establishment"
       ],
       "website_url": "https://paulsdeli.gimmegrub.com/"
+    },
+    {
+      "address": "10821 Los Alamitos Blvd #2332, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=12510066977002933557&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ]
+      },
+      "latitude": 33.8054528,
+      "longitude": -118.07220559999999,
+      "name": "Paul's Place",
+      "phone": "(562) 596-1411",
+      "place_id": "ChIJ1Ro-2mYu3YARNc2aaKKvnK0",
+      "primary_type": "american_restaurant",
+      "specials_pages": [],
+      "types": [
+        "american_restaurant",
+        "fast_food_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://www.paulsplaceoc.com/"
     },
     {
       "address": "1000 Bayside Dr, Newport Beach, CA 92660, USA",
@@ -113285,6 +115765,72 @@
         "establishment"
       ],
       "website_url": ""
+    },
+    {
+      "address": "3620 Katella Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=14813407703157438160&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "10:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "10:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "10:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:30",
+            "open": "10:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "10:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "10:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "10:30"
+          }
+        ]
+      },
+      "latitude": 33.802643499999995,
+      "longitude": -118.07031490000001,
+      "name": "Pho 99 Plus (Best Meal Plus)",
+      "phone": "(562) 588-3860",
+      "place_id": "ChIJ8wJq-zAv3YAR0Pa7O9LLk80",
+      "primary_type": "vietnamese_restaurant",
+      "specials_pages": [],
+      "types": [
+        "vietnamese_restaurant",
+        "fast_food_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.pho99plus.com/"
     },
     {
       "address": "13220 Harbor Blvd, Garden Grove, CA 92843, USA",
@@ -116266,6 +118812,59 @@
       "website_url": ""
     },
     {
+      "address": "5262 Katella Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=4232042361055917307&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "11:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "16:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "16:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "11:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "11:30"
+          }
+        ]
+      },
+      "latitude": 33.8026753,
+      "longitude": -118.0409381,
+      "name": "Pietrini Pizza Napoletana",
+      "phone": "(562) 318-3050",
+      "place_id": "ChIJA8mAQJwv3YAR-7Qk5Ro8uzo",
+      "primary_type": "pizza_restaurant",
+      "specials_pages": [],
+      "types": [
+        "pizza_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.pietrinipizza.com/"
+    },
+    {
       "address": "9741 Bolsa Ave Ste 101, Westminster, CA 92683, USA",
       "business_status": "OPERATIONAL",
       "city": "Westminster",
@@ -116495,6 +119094,65 @@
       "specials_pages": [],
       "types": [
         "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
+      "address": "3671 Katella Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=11585260284720127625&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "19:30",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "19:30",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "19:30",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "19:30",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "19:30",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "19:30",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.8033023,
+      "longitude": -118.0688564,
+      "name": "Pittsburgh Broasted Chicken",
+      "phone": "(562) 594-0140",
+      "place_id": "ChIJrRDtKV4u3YARiR4v_dgcx6A",
+      "primary_type": "restaurant",
+      "specials_pages": [],
+      "types": [
+        "restaurant",
+        "chicken_restaurant",
         "food",
         "point_of_interest",
         "establishment"
@@ -118739,6 +121397,78 @@
         "store",
         "point_of_interest",
         "service",
+        "establishment"
+      ],
+      "website_url": "https://www.pollyspies.com/"
+    },
+    {
+      "address": "3464 Katella Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=8822847583176821759&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "06:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "06:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "06:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "06:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "06:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "06:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "06:30"
+          }
+        ]
+      },
+      "latitude": 33.802579699999995,
+      "longitude": -118.07338569999999,
+      "name": "Polly's Pies Restaurant & Bakery",
+      "phone": "(562) 430-4541",
+      "place_id": "ChIJoXmnZGcu3YAR_wurpiENcXo",
+      "primary_type": "american_restaurant",
+      "specials_pages": [],
+      "types": [
+        "american_restaurant",
+        "brunch_restaurant",
+        "catering_service",
+        "food_delivery",
+        "bakery",
+        "food_store",
+        "restaurant",
+        "food",
+        "store",
+        "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.pollyspies.com/"
@@ -125489,6 +128219,73 @@
       "website_url": "http://rosetykitchen.com/"
     },
     {
+      "address": "11192 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=6516584914772098029&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "14:00",
+            "open": "05:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "14:00",
+            "open": "05:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "14:00",
+            "open": "05:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "14:00",
+            "open": "05:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "14:00",
+            "open": "05:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "14:00",
+            "open": "05:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "14:00",
+            "open": "05:00"
+          }
+        ]
+      },
+      "latitude": 33.8001212,
+      "longitude": -118.07147660000001,
+      "name": "Rossmoor Donuts & Coffee",
+      "phone": "(657) 799-0026",
+      "place_id": "ChIJZbVmEH8v3YAR7fuoIXSPb1o",
+      "primary_type": "donut_shop",
+      "specials_pages": [],
+      "types": [
+        "donut_shop",
+        "bakery",
+        "food_store",
+        "store",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://www.rossmoordonuts.com/"
+    },
+    {
       "address": "1212 17th St, Santa Ana, CA 92701, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -130294,6 +133091,28 @@
       "website_url": "http://semitropicwines.com/"
     },
     {
+      "address": "10879 Portal Dr B, Los Alamitos, CA 90720, USA",
+      "business_status": "CLOSED_TEMPORARILY",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=2528501174904202599&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.8056134,
+      "longitude": -118.0602325,
+      "name": "Sempio Food Services",
+      "phone": "(714) 828-1108",
+      "place_id": "ChIJT6wHrfQu3YARZ6VSCGwKFyM",
+      "primary_type": "korean_restaurant",
+      "specials_pages": [],
+      "types": [
+        "korean_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://en.sempio.com/"
+    },
+    {
       "address": "13220 Harbor Blvd, Garden Grove, CA 92843, USA",
       "business_status": "OPERATIONAL",
       "city": "Garden Grove",
@@ -130868,6 +133687,65 @@
         "establishment"
       ],
       "website_url": ""
+    },
+    {
+      "address": "11151 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=9377985073225879995&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.8007547,
+      "longitude": -118.0724032,
+      "name": "Se\u00f1or Birria",
+      "phone": "(562) 240-5187",
+      "place_id": "ChIJKUSKFecv3YARu1GLxrxLJYI",
+      "primary_type": "mexican_restaurant",
+      "specials_pages": [],
+      "types": [
+        "mexican_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://senorbirriaa.com/"
     },
     {
       "address": "1301 S Bristol St, Santa Ana, CA 92704, USA",
@@ -131881,6 +134759,99 @@
       "website_url": "https://www.ordershawarmahouse.com/"
     },
     {
+      "address": "10631 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=13398139258354911224&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "15:00",
+            "open": "11:00"
+          },
+          {
+            "close": "20:30",
+            "open": "17:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "15:00",
+            "open": "11:00"
+          },
+          {
+            "close": "20:00",
+            "open": "17:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "15:00",
+            "open": "11:00"
+          },
+          {
+            "close": "20:30",
+            "open": "17:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "15:00",
+            "open": "11:00"
+          },
+          {
+            "close": "20:00",
+            "open": "17:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "15:00",
+            "open": "11:00"
+          },
+          {
+            "close": "20:00",
+            "open": "17:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "15:00",
+            "open": "11:00"
+          },
+          {
+            "close": "20:00",
+            "open": "17:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "15:00",
+            "open": "11:00"
+          },
+          {
+            "close": "20:00",
+            "open": "17:00"
+          }
+        ]
+      },
+      "latitude": 33.808252599999996,
+      "longitude": -118.0721492,
+      "name": "Shenandoah At the Arbor",
+      "phone": "(562) 431-1990",
+      "place_id": "ChIJ_xQjBWQu3YAR-Md1SavA77k",
+      "primary_type": "american_restaurant",
+      "specials_pages": [],
+      "types": [
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://eatatthearbor.com/"
+    },
+    {
       "address": "10076 Adams Ave Unit 9, Huntington Beach, CA 92646, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -132779,6 +135750,71 @@
       "website_url": "http://www.shunkasushi.com/"
     },
     {
+      "address": "11322 Los Alamitos Blvd Ste b, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=6510097612109152957&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "06:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "22:00",
+            "open": "06:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "06:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "22:00",
+            "open": "06:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "22:00",
+            "open": "06:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "22:00",
+            "open": "06:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "22:00",
+            "open": "06:00"
+          }
+        ]
+      },
+      "latitude": 33.7978673,
+      "longitude": -118.07089119999999,
+      "name": "Signature Caf\u00e9",
+      "phone": "(562) 493-3567",
+      "place_id": "ChIJeTsNq14u3YARvYLiRkmDWFo",
+      "primary_type": "fast_food_restaurant",
+      "specials_pages": [],
+      "types": [
+        "fast_food_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "Huntington Beach, CA 92649, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -133372,6 +136408,76 @@
       "website_url": ""
     },
     {
+      "address": "10471 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=2350558323915459306&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.8106541,
+      "longitude": -118.07218929999998,
+      "name": "Sizzler",
+      "phone": "(562) 598-4497",
+      "place_id": "ChIJQQPjkWQu3YAR6orRgFfcniA",
+      "primary_type": "restaurant",
+      "specials_pages": [],
+      "types": [
+        "restaurant",
+        "steak_house",
+        "cafeteria",
+        "seafood_restaurant",
+        "family_restaurant",
+        "buffet_restaurant",
+        "salad_shop",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://sizzler.com/locations/sizzler-los-alamitos/"
+    },
+    {
       "address": "9480 Warner Ave, Fountain Valley, CA 92708, USA",
       "business_status": "OPERATIONAL",
       "city": "Fountain Valley",
@@ -133682,6 +136788,70 @@
         "establishment"
       ],
       "website_url": ""
+    },
+    {
+      "address": "4348 Katella Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=12721543984702037993&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "19:00",
+            "open": "07:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "19:00",
+            "open": "07:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "19:00",
+            "open": "07:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "16:00",
+            "open": "07:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "19:00",
+            "open": "07:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "19:00",
+            "open": "07:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "19:00",
+            "open": "07:00"
+          }
+        ]
+      },
+      "latitude": 33.802596199999996,
+      "longitude": -118.05686510000001,
+      "name": "Smoking Tiger Coffee Lab",
+      "phone": "(562) 596-7771",
+      "place_id": "ChIJS6-ptYsv3YAR6R-sOtoAjLA",
+      "primary_type": "cafe",
+      "specials_pages": [],
+      "types": [
+        "cafe",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://smokingtiger.com/"
     },
     {
       "address": "9828 Chapman Ave, Garden Grove, CA 92841, USA",
@@ -136298,6 +139468,77 @@
         "establishment"
       ],
       "website_url": ""
+    },
+    {
+      "address": "5252 Katella Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=11590197362416806698&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "20:30",
+            "open": "04:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:30",
+            "open": "04:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:30",
+            "open": "04:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:30",
+            "open": "04:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:30",
+            "open": "04:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:30",
+            "open": "04:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:30",
+            "open": "04:00"
+          }
+        ]
+      },
+      "latitude": 33.802769999999995,
+      "longitude": -118.04104999999998,
+      "name": "Starbucks",
+      "phone": "(562) 430-9717",
+      "place_id": "ChIJWb9Y2rMv3YARKuuF9xen2KA",
+      "primary_type": "coffee_shop",
+      "specials_pages": [],
+      "types": [
+        "coffee_shop",
+        "internet_cafe",
+        "breakfast_restaurant",
+        "cafe",
+        "food_store",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "store",
+        "service",
+        "establishment"
+      ],
+      "website_url": "https://www.starbucks.com/store-locator/store/1025887"
     },
     {
       "address": "6100 Warner Ave, Huntington Beach, CA 92647, USA",
@@ -140502,6 +143743,29 @@
       "website_url": "https://starfishcalifornia.com/newportbeach/"
     },
     {
+      "address": "5052 Katella Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "CLOSED_TEMPORARILY",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=15671172673258826663&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.8025452,
+      "longitude": -118.04498830000001,
+      "name": "Starting Gate",
+      "phone": "(562) 598-8957",
+      "place_id": "ChIJI-jQJ-wu3YARp6tmU4Qwe9k",
+      "primary_type": "bar",
+      "specials_pages": [],
+      "types": [
+        "bar",
+        "live_music_venue",
+        "event_venue",
+        "sports_bar",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.facebook.com/StartingGate/"
+    },
+    {
       "address": "1430 E McFadden Ave, Santa Ana, CA 92705, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -141658,6 +144922,76 @@
         "establishment"
       ],
       "website_url": "https://restaurants.subway.com/united-states/ca/santa-ana/1015-s-main-st?utm_source=yxt-goog&utm_medium=local&utm_term=acq&utm_content=22771&utm_campaign=evergreen-2020&y_source=1_MTQ5MDcwOTEtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+    },
+    {
+      "address": "10535 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=12277840691035319002&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "06:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "06:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:00",
+            "open": "09:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "06:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "06:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "06:00"
+          }
+        ]
+      },
+      "latitude": 33.8099255,
+      "longitude": -118.0721067,
+      "name": "Subway",
+      "phone": "(562) 430-9774",
+      "place_id": "ChIJu1ecZGQu3YAR2ir_xQ6nY6o",
+      "primary_type": "sandwich_shop",
+      "specials_pages": [],
+      "types": [
+        "sandwich_shop",
+        "fast_food_restaurant",
+        "meal_takeaway",
+        "catering_service",
+        "food_delivery",
+        "restaurant",
+        "food",
+        "service",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://restaurants.subway.com/united-states/ca/los-alamitos/10535-los-alamitos-blvd?utm_source=yxt-goog&utm_medium=local&utm_term=acq&utm_content=4801&utm_campaign=evergreen-2020&y_source=1_MTQ5MTE4NTUtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
     },
     {
       "address": "1175 Baker St Spc E23, Costa Mesa, CA 92626, USA",
@@ -143856,6 +147190,76 @@
         "establishment"
       ],
       "website_url": "https://restaurants.subway.com/united-states/ca/newport-beach/401-newport-center-drive?utm_source=yxt-goog&utm_medium=local&utm_term=acq&utm_content=13511&utm_campaign=evergreen-2020&y_source=1_MTQ5MDIwNDEtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+    },
+    {
+      "address": "4216 Katella Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=2859976126321501770&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "19:00",
+            "open": "08:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "19:00",
+            "open": "08:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "17:00",
+            "open": "09:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "17:00",
+            "open": "09:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "19:00",
+            "open": "08:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "19:00",
+            "open": "08:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "19:00",
+            "open": "08:00"
+          }
+        ]
+      },
+      "latitude": 33.8027606,
+      "longitude": -118.0600683,
+      "name": "Subway",
+      "phone": "(562) 375-6494",
+      "place_id": "ChIJzyW0fvQu3YARSqZ9UyKtsCc",
+      "primary_type": "sandwich_shop",
+      "specials_pages": [],
+      "types": [
+        "sandwich_shop",
+        "catering_service",
+        "food_delivery",
+        "fast_food_restaurant",
+        "meal_takeaway",
+        "restaurant",
+        "food",
+        "service",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://restaurants.subway.com/united-states/ca/los-alamitos/4216-katella-ave?utm_source=yxt-goog&utm_medium=local&utm_term=acq&utm_content=50380&utm_campaign=evergreen-2020&y_source=1_MTQ5MDYwNTgtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
     },
     {
       "address": "600 S Grand Ave Unit 106, Santa Ana, CA 92705, USA",
@@ -149878,6 +153282,71 @@
         "establishment"
       ],
       "website_url": "http://www.tacorosa.com/"
+    },
+    {
+      "address": "10542 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=17389160878181343941&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.8097365,
+      "longitude": -118.07159390000001,
+      "name": "Taco Surf Los Alamitos",
+      "phone": "(562) 598-3088",
+      "place_id": "ChIJQ6fBcGQu3YARxWIe3q-1UvE",
+      "primary_type": "mexican_restaurant",
+      "specials_pages": [],
+      "types": [
+        "mexican_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://tacosurf.com/"
     },
     {
       "address": "115 Main St, Seal Beach, CA 90740, USA",
@@ -161793,6 +165262,137 @@
       "website_url": "https://www.thepokeco.com/"
     },
     {
+      "address": "5008 Katella Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=2707492657563494923&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "13:00",
+            "open": "08:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "13:00",
+            "open": "08:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "14:00",
+            "open": "08:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "14:00",
+            "open": "08:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "13:00",
+            "open": "08:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "13:00",
+            "open": "08:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "13:00",
+            "open": "08:00"
+          }
+        ]
+      },
+      "latitude": 33.8027106,
+      "longitude": -118.04569269999999,
+      "name": "The Potholder Cafe Los Alamitos",
+      "phone": "(562) 431-1165",
+      "place_id": "ChIJkxVgbeku3YARC-oMJjrykiU",
+      "primary_type": "breakfast_restaurant",
+      "specials_pages": [],
+      "types": [
+        "breakfast_restaurant",
+        "family_restaurant",
+        "diner",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.thepotholdercafe.com/"
+    },
+    {
+      "address": "4745 Yorktown Ave Bldg 19, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=12931032358768437305&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "19:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.7950753,
+      "longitude": -118.04979990000001,
+      "name": "The Pub at Fiddlers Green",
+      "phone": "(562) 795-2168",
+      "place_id": "ChIJ1XDgTeQu3YAROWh5M2tBdLM",
+      "primary_type": "bar_and_grill",
+      "specials_pages": [],
+      "types": [
+        "bar_and_grill",
+        "banquet_hall",
+        "pub",
+        "bar",
+        "event_venue",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://pubatfiddlersgreen.com/"
+    },
+    {
       "address": "2950 Grace Ln Ste A, Costa Mesa, CA 92626, USA",
       "business_status": "CLOSED_TEMPORARILY",
       "city": "Costa Mesa",
@@ -162378,6 +165978,69 @@
         "establishment"
       ],
       "website_url": "https://thesmokingribs.com/?utm_source=google"
+    },
+    {
+      "address": "11133 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=4121609804423835899&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "02:00",
+            "open": "06:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "02:00",
+            "open": "06:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "02:00",
+            "open": "06:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "02:00",
+            "open": "06:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "02:00",
+            "open": "06:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "02:00",
+            "open": "06:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "02:00",
+            "open": "06:00"
+          }
+        ]
+      },
+      "latitude": 33.8011249,
+      "longitude": -118.072372,
+      "name": "The Sportsman",
+      "phone": "(562) 596-7360",
+      "place_id": "ChIJO5JIwl0u3YAR-zBzp0fmMjk",
+      "primary_type": "bar",
+      "specials_pages": [],
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
     },
     {
       "address": "1332 Bison Ave, Newport Beach, CA 92660, USA",
@@ -164456,6 +168119,73 @@
         "establishment"
       ],
       "website_url": "http://fast-n-fresh.com/"
+    },
+    {
+      "address": "10525 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=9433834160582290633&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "07:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:00",
+            "open": "07:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:00",
+            "open": "08:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:00",
+            "open": "07:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:00",
+            "open": "07:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:00",
+            "open": "07:30"
+          }
+        ]
+      },
+      "latitude": 33.809927699999996,
+      "longitude": -118.0723385,
+      "name": "TONLE Coffee and Tea",
+      "phone": "(562) 303-7463",
+      "place_id": "ChIJfx0FEX0v3YARyexzuy-264I",
+      "primary_type": "coffee_shop",
+      "specials_pages": [],
+      "types": [
+        "coffee_shop",
+        "cafe",
+        "food_store",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://order.online/store/-34134103?hideModal=true"
     },
     {
       "address": "10964 Warner Ave, Fountain Valley, CA 92708, USA",
@@ -167601,6 +171331,74 @@
       "website_url": "http://www.vacancycoffee.com/"
     },
     {
+      "address": "10511 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=17859122182151865799&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "23:00",
+            "open": "10:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "23:00",
+            "open": "10:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ]
+      },
+      "latitude": 33.8101261,
+      "longitude": -118.0724299,
+      "name": "Valentino's Pizza",
+      "phone": "(562) 795-0400",
+      "place_id": "ChIJN6CyY2Qu3YARxwV2wwBZ2Pc",
+      "primary_type": "pizza_restaurant",
+      "specials_pages": [],
+      "types": [
+        "pizza_restaurant",
+        "catering_service",
+        "food_delivery",
+        "restaurant",
+        "food",
+        "service",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.valentinospizzalosalamitos.com/"
+    },
+    {
       "address": "6987 W Cerritos Ave, Stanton, CA 90680, USA",
       "business_status": "OPERATIONAL",
       "city": "Stanton",
@@ -168982,6 +172780,138 @@
         "establishment"
       ],
       "website_url": ""
+    },
+    {
+      "address": "3652 W Cerritos Ave, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=17040529484457455100&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ]
+      },
+      "latitude": 33.810156,
+      "longitude": -118.06872829999999,
+      "name": "Volcano Burgers",
+      "phone": "(562) 430-6004",
+      "place_id": "ChIJu7WitmMu3YAR_C2oEUgffOw",
+      "primary_type": "hamburger_restaurant",
+      "specials_pages": [],
+      "types": [
+        "hamburger_restaurant",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://volcanoburgers.shop/"
+    },
+    {
+      "address": "11322 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=5293898973123849376&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "19:00",
+            "open": "07:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "19:00",
+            "open": "07:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "19:00",
+            "open": "07:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "19:00",
+            "open": "07:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "19:00",
+            "open": "07:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "19:00",
+            "open": "07:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "19:00",
+            "open": "07:00"
+          }
+        ]
+      },
+      "latitude": 33.797892399999995,
+      "longitude": -118.07077299999999,
+      "name": "Vons Bakery",
+      "phone": "(562) 493-3567",
+      "place_id": "ChIJnS9QkIgv3YARoCzaWRG1d0k",
+      "primary_type": "bakery",
+      "specials_pages": [],
+      "types": [
+        "bakery",
+        "food_store",
+        "store",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://local.vons.com/ca/los-alamitos/11322-los-alamitos-blvd/bakery.html"
     },
     {
       "address": "12961 W Chapman Ave, Garden Grove, CA 92840, USA",
@@ -171713,6 +175643,73 @@
         "establishment"
       ],
       "website_url": "https://locations.wendys.com/united-states/ca/garden-grove/10040-chapman-ave?utm_source=Yext&utm_medium=Google_My_Business&utm_campaign=Local_Search"
+    },
+    {
+      "address": "11254 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=6393681103834764597&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "01:00",
+            "open": "08:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "01:00",
+            "open": "08:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "01:00",
+            "open": "08:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "01:00",
+            "open": "08:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "22:00",
+            "open": "06:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "01:00",
+            "open": "08:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "01:00",
+            "open": "08:00"
+          }
+        ]
+      },
+      "latitude": 33.7988074,
+      "longitude": -118.07151680000001,
+      "name": "Wendy's",
+      "phone": "(562) 493-5666",
+      "place_id": "ChIJB_irGFwu3YARNdUyuRbrulg",
+      "primary_type": "fast_food_restaurant",
+      "specials_pages": [],
+      "types": [
+        "fast_food_restaurant",
+        "hamburger_restaurant",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://locations.wendys.com/united-states/ca/los-alamitos/11254-los-alamitos-blvd?utm_source=Yext&utm_medium=Google_My_Business&utm_campaign=Local_Search"
     },
     {
       "address": "11430 Beach Blvd, Stanton, CA 90680, USA",
@@ -175825,6 +179822,73 @@
         "establishment"
       ],
       "website_url": ""
+    },
+    {
+      "address": "10533 Los Alamitos Blvd, Los Alamitos, CA 90720, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Los Alamitos",
+      "google_maps_url": "https://maps.google.com/?cid=2903366443237536162&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "18:00",
+            "open": "08:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "18:00",
+            "open": "08:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "18:00",
+            "open": "08:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "16:00",
+            "open": "09:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "18:00",
+            "open": "08:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "18:00",
+            "open": "08:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "18:00",
+            "open": "08:00"
+          }
+        ]
+      },
+      "latitude": 33.809947099999995,
+      "longitude": -118.07223540000001,
+      "name": "Yago Juice",
+      "phone": "(562) 357-4007",
+      "place_id": "ChIJ3yFMbKUv3YARonH2vWXUSig",
+      "primary_type": "acai_shop",
+      "specials_pages": [],
+      "types": [
+        "acai_shop",
+        "juice_shop",
+        "brazilian_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://yagojuice.revelup.online/store/1/category/1/subcategory/2?fbclid=PAZXh0bgNhZW0CMTEAAabbtTnzE5qamMFGp-4eWP6E0UnUsNF4QUDtj4-ws5hC2g52Xoy0EQ3fAws_aem_e9LYu6sUQtlN-KXp3J4c8w"
     },
     {
       "address": "Fair Dr, Costa Mesa, CA 92626, USA",
