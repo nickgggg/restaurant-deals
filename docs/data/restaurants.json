@@ -20,8 +20,8 @@
     },
     "Huntington Beach": {
       "activated_at": "2026-09-10T01:26:14Z",
-      "last_refreshed": "2026-11-19T22:27:39Z",
-      "restaurant_count": 496,
+      "last_refreshed": "2026-12-25T20:03:28Z",
+      "restaurant_count": 503,
       "status": "active"
     },
     "Los Alamitos": {
@@ -104,25 +104,25 @@
       "Stanton",
       "Los Alamitos"
     ],
-    "closed_count": 121,
+    "closed_count": 123,
     "failed_map_cells": 0,
-    "last_scan_map_cells": 49,
+    "last_scan_map_cells": 110,
     "last_scanned_cities": [
-      "Los Alamitos"
+      "Huntington Beach"
     ],
-    "last_source_scan_at": "2026-12-24T20:12:05Z",
+    "last_source_scan_at": "2026-12-25T20:03:28Z",
     "map_cells": 605,
-    "official_websites": 2034,
-    "operational_count": 2752,
+    "official_websites": 2035,
+    "operational_count": 2757,
     "queued_cities": [],
-    "restaurant_count": 2873,
+    "restaurant_count": 2880,
     "source_sites_checked": 12,
-    "specials_pages_found": 490,
-    "successful_map_cells": 49
+    "specials_pages_found": 491,
+    "successful_map_cells": 110
   },
   "discovery_version": 4,
-  "generated_at": "2026-12-24T20:12:05Z",
-  "refresh_after": "2026-12-24T22:27:39Z",
+  "generated_at": "2026-12-25T20:03:28Z",
+  "refresh_after": "2026-12-25T21:57:06Z",
   "restaurants": [
     {
       "address": "12885 Beach Blvd #1, Stanton, CA 90680, USA",
@@ -889,18 +889,18 @@
       "specials_pages": [],
       "types": [
         "bagel_shop",
-        "juice_shop",
-        "breakfast_restaurant",
+        "sandwich_shop",
         "acai_shop",
         "coffee_shop",
-        "cafe",
-        "sandwich_shop",
         "bakery",
+        "juice_shop",
         "brazilian_restaurant",
+        "cafe",
+        "breakfast_restaurant",
         "food_store",
+        "store",
         "restaurant",
         "food",
-        "store",
         "point_of_interest",
         "establishment"
       ],
@@ -1790,7 +1790,7 @@
       "phone": "(714) 846-1900",
       "place_id": "ChIJS9S1Wrol3YAR5EySGFUIjfs",
       "primary_type": "pizza_restaurant",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
+      "specials_checked_at": "2026-12-25T20:03:16Z",
       "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
@@ -1800,7 +1800,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://www.thebestsliceofnewyork.com/"
+      "website_url": "https://www.sliceofnewyorkca.com/"
     },
     {
       "address": "4000 MacArthur Blvd Suite 600, Newport Beach, CA 92660, USA",
@@ -2141,9 +2141,9 @@
       "types": [
         "restaurant",
         "acai_shop",
+        "brazilian_restaurant",
         "ice_cream_shop",
         "dessert_shop",
-        "brazilian_restaurant",
         "confectionery",
         "food_store",
         "food",
@@ -2213,14 +2213,14 @@
       "specials_pages": [],
       "types": [
         "acai_shop",
-        "juice_shop",
-        "breakfast_restaurant",
         "bakery",
+        "juice_shop",
         "brazilian_restaurant",
+        "breakfast_restaurant",
         "food_store",
+        "store",
         "restaurant",
         "food",
-        "store",
         "point_of_interest",
         "establishment"
       ],
@@ -2562,9 +2562,9 @@
         "donut_shop",
         "bakery",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "http://adams-avenue-donuts.local-cafes.com/"
@@ -3523,8 +3523,8 @@
       "types": [
         "bakery",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -4212,6 +4212,27 @@
       "website_url": ""
     },
     {
+      "address": "19171 Magnolia St #5, Huntington Beach, CA 92646, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Huntington Beach",
+      "google_maps_url": "https://maps.google.com/?cid=3187480733655139267&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.683915899999995,
+      "longitude": -117.9724764,
+      "name": "Alohana Acai Bowls & Coffee / Huntington Beach",
+      "phone": "",
+      "place_id": "ChIJJ82EevYn3YARw4Pq2dY0PCw",
+      "primary_type": "cafe",
+      "specials_pages": [],
+      "types": [
+        "cafe",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "9592 Hamilton Ave, Huntington Beach, CA 92646, USA",
       "business_status": "CLOSED_TEMPORARILY",
       "city": "Huntington Beach",
@@ -4240,7 +4261,7 @@
       "latitude": 33.6949823,
       "longitude": -118.0002644,
       "name": "AlpineHaus",
-      "phone": "",
+      "phone": "(714) 584-7501",
       "place_id": "ChIJLYV9KAAn3YARMVeDHrHLre0",
       "primary_type": "family_restaurant",
       "specials_checked_at": "2026-11-19T22:24:26Z",
@@ -4417,44 +4438,44 @@
       "hours": {
         "friday": [
           {
-            "close": "19:00",
-            "open": "07:00"
+            "close": "17:00",
+            "open": "06:00"
           }
         ],
         "monday": [
           {
-            "close": "19:00",
-            "open": "07:00"
+            "close": "17:00",
+            "open": "06:00"
           }
         ],
         "saturday": [
           {
-            "close": "19:00",
-            "open": "08:00"
+            "close": "17:00",
+            "open": "07:00"
           }
         ],
         "sunday": [
           {
-            "close": "19:00",
-            "open": "08:00"
+            "close": "17:00",
+            "open": "07:00"
           }
         ],
         "thursday": [
           {
-            "close": "19:00",
-            "open": "07:00"
+            "close": "17:00",
+            "open": "06:00"
           }
         ],
         "tuesday": [
           {
-            "close": "19:00",
-            "open": "07:00"
+            "close": "17:00",
+            "open": "06:00"
           }
         ],
         "wednesday": [
           {
-            "close": "19:00",
-            "open": "07:00"
+            "close": "17:00",
+            "open": "06:00"
           }
         ]
       },
@@ -4470,9 +4491,10 @@
       "types": [
         "coffee_shop",
         "cafe",
+        "tea_house",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -4871,18 +4893,18 @@
       "specials_pages": [],
       "types": [
         "acai_shop",
-        "coffee_shop",
-        "breakfast_restaurant",
-        "cafe",
         "juice_shop",
         "vegan_restaurant",
-        "vegetarian_restaurant",
         "brazilian_restaurant",
-        "food_store",
+        "vegetarian_restaurant",
+        "coffee_shop",
+        "cafe",
+        "breakfast_restaurant",
         "restaurant",
+        "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.amazoniabowl.com/"
@@ -6484,9 +6506,9 @@
         "donut_shop",
         "bakery",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": ""
@@ -6738,12 +6760,6 @@
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=876807401577594017&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
       "hours": {
-        "friday": [
-          {
-            "close": "16:00",
-            "open": "07:00"
-          }
-        ],
         "monday": [
           {
             "close": "16:00",
@@ -6764,7 +6780,7 @@
         ],
         "thursday": [
           {
-            "close": "16:00",
+            "close": "13:00",
             "open": "07:00"
           }
         ],
@@ -6795,16 +6811,16 @@
         "coffee_roastery",
         "acai_shop",
         "pastry_shop",
-        "cafe",
-        "dessert_shop",
         "bakery",
-        "tea_house",
         "brazilian_restaurant",
+        "dessert_shop",
+        "cafe",
+        "tea_house",
         "confectionery",
         "food_store",
+        "store",
         "restaurant",
         "food",
-        "store",
         "point_of_interest",
         "establishment"
       ],
@@ -6987,15 +7003,17 @@
       ],
       "types": [
         "fast_food_restaurant",
-        "deli",
-        "sandwich_shop",
+        "chicken_restaurant",
+        "dessert_restaurant",
+        "hamburger_restaurant",
         "meal_takeaway",
-        "food_delivery",
+        "sandwich_shop",
+        "deli",
         "american_restaurant",
-        "food_store",
         "restaurant",
-        "food",
+        "food_store",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -7507,21 +7525,23 @@
       "latitude": 33.686490899999995,
       "longitude": -117.9695671,
       "name": "Arsenio's Mexican Food",
-      "phone": "(714) 965-4107",
+      "phone": "(657) 300-6335",
       "place_id": "ChIJXeNUqysn3YARYLA_rQpwMuU",
       "primary_type": "mexican_restaurant",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
+      "specials_checked_at": "2026-12-25T20:03:16Z",
       "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "mexican_restaurant",
         "fast_food_restaurant",
+        "taco_restaurant",
+        "burrito_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "http://website.uniquemobileapps.com/free/rios12345/arsenios_mex_food_hb"
+      "website_url": "https://arseniosmexfoodhb.com/?utm_source=google"
     },
     {
       "address": "10065 Garfield Ave, Fountain Valley, CA 92708, USA",
@@ -7761,8 +7781,8 @@
         "coffee_shop",
         "cafe",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -7828,9 +7848,9 @@
       "specials_pages": [],
       "types": [
         "greek_restaurant",
-        "salad_shop",
         "mediterranean_restaurant",
         "sandwich_shop",
+        "salad_shop",
         "european_restaurant",
         "restaurant",
         "food",
@@ -9167,12 +9187,12 @@
         "fine_dining_restaurant",
         "family_restaurant",
         "banquet_hall",
-        "bar",
-        "european_restaurant",
         "event_venue",
+        "european_restaurant",
+        "bar",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.bacirestauranthb.com/"
@@ -9396,8 +9416,8 @@
         "bakery",
         "food_store",
         "store",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -9462,15 +9482,15 @@
       "specials_pages": [],
       "types": [
         "coffee_shop",
-        "breakfast_restaurant",
         "bagel_shop",
         "cafe",
+        "breakfast_restaurant",
         "bakery",
         "food_store",
+        "store",
         "restaurant",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "http://bagelmaniacoffeehouse.com/"
@@ -9600,19 +9620,19 @@
       "specials_pages": [],
       "types": [
         "bagel_shop",
-        "brunch_restaurant",
         "juice_shop",
-        "breakfast_restaurant",
+        "brunch_restaurant",
+        "sandwich_shop",
         "coffee_shop",
         "cafe",
-        "sandwich_shop",
-        "bakery",
         "tea_house",
-        "food_store",
+        "breakfast_restaurant",
+        "bakery",
         "restaurant",
+        "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -11810,8 +11830,8 @@
       "types": [
         "thai_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://basilthaicuisine.net/"
@@ -11943,8 +11963,8 @@
         "italian_restaurant",
         "european_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.basilicospastavino.com/"
@@ -12444,6 +12464,30 @@
       "website_url": "http://beachballbar.com/"
     },
     {
+      "address": "6471 Mar Vista Dr, Huntington Beach, CA 92647, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Huntington Beach",
+      "google_maps_url": "https://maps.google.com/?cid=9449459555679267646&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.7464796,
+      "longitude": -118.0160164,
+      "name": "Beach Bum Bakers",
+      "phone": "",
+      "place_id": "ChIJH4kjrAcm3YARPuuuh2Y5I4M",
+      "primary_type": "bakery",
+      "specials_pages": [],
+      "types": [
+        "bakery",
+        "confectionery",
+        "food_store",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "16446 Bolsa Chica St, Huntington Beach, CA 92649, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -12573,8 +12617,8 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://beachhutdeli.com/locations/"
@@ -13199,16 +13243,16 @@
       "specials_pages": [],
       "types": [
         "italian_restaurant",
-        "pizza_delivery",
         "pizza_restaurant",
+        "pizza_delivery",
+        "food_store",
         "meal_delivery",
         "food_delivery",
         "european_restaurant",
-        "food_store",
+        "store",
         "restaurant",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "http://bellaromahb.com/"
@@ -14022,8 +14066,8 @@
       "specials_pages": [],
       "types": [
         "asian_fusion_restaurant",
-        "fusion_restaurant",
         "asian_restaurant",
+        "fusion_restaurant",
         "seafood_restaurant",
         "restaurant",
         "food",
@@ -16992,9 +17036,9 @@
         "bagel_shop",
         "bakery",
         "food_store",
+        "food",
         "store",
         "point_of_interest",
-        "food",
         "establishment"
       ],
       "website_url": "https://www.bosbagelsandcoffee.com/"
@@ -17054,17 +17098,30 @@
       "phone": "(714) 377-7100",
       "place_id": "ChIJPVAqmTMh3YARojdR5RQ7eE4",
       "primary_type": "sandwich_shop",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
+      "specials_checked_at": "2026-12-25T20:03:16Z",
       "specials_discovery_version": 4,
-      "specials_pages": [],
+      "specials_pages": [
+        {
+          "confidence": "medium",
+          "discovered_via": "page_text",
+          "label": "Website specials",
+          "url": "https://www.boardandbrew.com/locations/huntington-beach"
+        }
+      ],
       "types": [
         "sandwich_shop",
+        "beer_garden",
+        "salad_shop",
+        "bar",
+        "catering_service",
+        "food_delivery",
         "restaurant",
         "food",
         "point_of_interest",
+        "service",
         "establishment"
       ],
-      "website_url": "https://www.boardandbrew.com/"
+      "website_url": "https://www.boardandbrew.com/locations/huntington-beach"
     },
     {
       "address": "3305 S Bristol St Ste A, Santa Ana, CA 92707, USA",
@@ -17193,8 +17250,8 @@
       "specials_pages": [],
       "types": [
         "cafe",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://boardriderscafe.com/"
@@ -20099,10 +20156,10 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "breakfast_restaurant",
-        "hamburger_restaurant",
-        "diner",
         "hot_dog_restaurant",
+        "hamburger_restaurant",
+        "breakfast_restaurant",
+        "diner",
         "american_restaurant",
         "restaurant",
         "food",
@@ -20177,7 +20234,7 @@
       "website_url": ""
     },
     {
-      "address": "4911 Warner Ave #109, Huntington Beach, CA 92649, USA",
+      "address": "4911 Warner Ave Ste 109, Huntington Beach, CA 92649, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=13754413276128318241&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
@@ -20375,8 +20432,8 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "breakfast_restaurant",
         "family_restaurant",
+        "breakfast_restaurant",
         "shipping_service",
         "service",
         "restaurant",
@@ -20588,13 +20645,13 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
+        "family_restaurant",
         "breakfast_restaurant",
         "shipping_service",
-        "family_restaurant",
+        "service",
         "restaurant",
         "food",
         "point_of_interest",
-        "service",
         "establishment"
       ],
       "website_url": "https://burgerking.com/store-locator/store/24264"
@@ -20926,16 +20983,16 @@
       "types": [
         "pizza_restaurant",
         "pizza_delivery",
-        "catering_service",
-        "italian_restaurant",
         "meal_takeaway",
         "meal_delivery",
+        "catering_service",
         "food_delivery",
+        "italian_restaurant",
         "european_restaurant",
         "restaurant",
         "food",
-        "point_of_interest",
         "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://burtuccisnypizza.com/?utm_source=google"
@@ -21202,6 +21259,28 @@
         "food_store",
         "food",
         "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
+      "address": "19072 Beach Blvd Ste F, Huntington Beach, CA 92648, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Huntington Beach",
+      "google_maps_url": "https://maps.google.com/?cid=9416118874543963873&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.685657899999995,
+      "longitude": -117.98815440000001,
+      "name": "B\u00e1nh m\u00ec que - \u0110\u00e1 me Ch\u1ee3 \u0111\u00eam",
+      "phone": "(714) 586-4626",
+      "place_id": "ChIJWzDcwM4m3YAR4T4LSDrGrII",
+      "primary_type": "vietnamese_restaurant",
+      "specials_pages": [],
+      "types": [
+        "vietnamese_restaurant",
+        "restaurant",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -21970,8 +22049,8 @@
         "cafe",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -23548,18 +23627,18 @@
       "specials_pages": [],
       "types": [
         "mexican_restaurant",
-        "fast_food_restaurant",
-        "tex_mex_restaurant",
         "burrito_restaurant",
-        "catering_service",
-        "taco_restaurant",
-        "food_delivery",
-        "american_restaurant",
         "family_restaurant",
+        "tex_mex_restaurant",
+        "catering_service",
+        "food_delivery",
+        "taco_restaurant",
+        "fast_food_restaurant",
+        "american_restaurant",
+        "service",
         "restaurant",
         "food",
         "point_of_interest",
-        "service",
         "establishment"
       ],
       "website_url": "https://www.caferio.com/locations/huntington-beach"
@@ -24540,8 +24619,8 @@
         "japanese_restaurant",
         "night_club",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -24799,19 +24878,19 @@
         ],
         "thursday": [
           {
-            "close": "21:00",
+            "close": "20:00",
             "open": "11:00"
           }
         ],
         "tuesday": [
           {
-            "close": "21:00",
+            "close": "20:00",
             "open": "11:00"
           }
         ],
         "wednesday": [
           {
-            "close": "21:00",
+            "close": "20:00",
             "open": "11:00"
           }
         ]
@@ -25488,8 +25567,8 @@
         "coffee_shop",
         "cafe",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -25658,8 +25737,8 @@
         "bakery",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://surfcityeats.com/s/calvin%E2%80%99s-artisanal-bakery/17531-griffin-ln-huntington-beach/9d4472fb-9505-4136-8737-5c681b009b86"
@@ -26482,13 +26561,13 @@
       "specials_pages": [],
       "types": [
         "italian_restaurant",
-        "fine_dining_restaurant",
         "cocktail_bar",
-        "vegetarian_restaurant",
+        "fine_dining_restaurant",
         "seafood_restaurant",
+        "vegetarian_restaurant",
         "wine_bar",
-        "european_restaurant",
         "bar",
+        "european_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -26936,8 +27015,8 @@
       "types": [
         "fast_food_restaurant",
         "hamburger_restaurant",
-        "western_restaurant",
         "chicken_restaurant",
+        "western_restaurant",
         "american_restaurant",
         "restaurant",
         "food",
@@ -27176,9 +27255,9 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
+        "chicken_restaurant",
         "hamburger_restaurant",
         "western_restaurant",
-        "chicken_restaurant",
         "american_restaurant",
         "restaurant",
         "food",
@@ -27196,7 +27275,7 @@
         "friday": [
           {
             "close": "01:00",
-            "open": "06:00"
+            "open": "07:00"
           }
         ],
         "monday": [
@@ -27248,8 +27327,8 @@
       "types": [
         "fast_food_restaurant",
         "hamburger_restaurant",
-        "western_restaurant",
         "chicken_restaurant",
+        "western_restaurant",
         "american_restaurant",
         "restaurant",
         "food",
@@ -27631,8 +27710,8 @@
       "types": [
         "fast_food_restaurant",
         "hamburger_restaurant",
-        "western_restaurant",
         "chicken_restaurant",
+        "western_restaurant",
         "american_restaurant",
         "restaurant",
         "food",
@@ -30424,9 +30503,9 @@
       "specials_pages": [],
       "types": [
         "chicken_restaurant",
-        "chicken_wings_restaurant",
         "fast_food_restaurant",
         "mexican_restaurant",
+        "chicken_wings_restaurant",
         "meal_delivery",
         "food_delivery",
         "restaurant",
@@ -30657,8 +30736,8 @@
         "confectionery",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -30911,16 +30990,15 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "breakfast_restaurant",
+        "family_restaurant",
         "catering_service",
         "chicken_restaurant",
         "food_delivery",
-        "shipping_service",
-        "family_restaurant",
+        "breakfast_restaurant",
+        "service",
         "restaurant",
         "food",
         "point_of_interest",
-        "service",
         "establishment"
       ],
       "website_url": "https://www.chick-fil-a.com/locations/ca/goldenwest-warner?utm_source=google&utm_medium=gmb"
@@ -31276,8 +31354,8 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.chickenonricehb.com/"
@@ -32471,12 +32549,6 @@
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=1450722021591571000&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
       "hours": {
-        "friday": [
-          {
-            "close": "23:00",
-            "open": "10:30"
-          }
-        ],
         "monday": [
           {
             "close": "23:00",
@@ -32497,7 +32569,7 @@
         ],
         "thursday": [
           {
-            "close": "23:00",
+            "close": "15:00",
             "open": "10:30"
           }
         ],
@@ -32525,13 +32597,13 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "burrito_restaurant",
         "taco_restaurant",
-        "catering_service",
-        "shipping_service",
-        "food_delivery",
-        "meal_takeaway",
         "mexican_restaurant",
+        "meal_takeaway",
+        "catering_service",
+        "burrito_restaurant",
+        "food_delivery",
+        "shipping_service",
         "service",
         "restaurant",
         "food",
@@ -33122,12 +33194,6 @@
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=7628729309685817640&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
       "hours": {
-        "friday": [
-          {
-            "close": "23:00",
-            "open": "10:30"
-          }
-        ],
         "monday": [
           {
             "close": "23:00",
@@ -33148,7 +33214,7 @@
         ],
         "thursday": [
           {
-            "close": "23:00",
+            "close": "15:00",
             "open": "10:30"
           }
         ],
@@ -33176,17 +33242,17 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "burrito_restaurant",
-        "catering_service",
         "taco_restaurant",
         "mexican_restaurant",
         "meal_takeaway",
+        "catering_service",
         "food_delivery",
         "shipping_service",
+        "burrito_restaurant",
         "restaurant",
         "food",
-        "point_of_interest",
         "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://locations.chipotle.com/ca/huntington-beach/7101-yorktown-ave?utm_source=google&utm_medium=yext&utm_campaign=yext_listings?restaurant=1920"
@@ -33663,19 +33729,19 @@
       ],
       "types": [
         "taco_restaurant",
-        "californian_restaurant",
-        "breakfast_restaurant",
-        "burrito_restaurant",
-        "catering_service",
         "fast_food_restaurant",
+        "mexican_restaurant",
+        "californian_restaurant",
         "family_restaurant",
         "meal_delivery",
-        "food_delivery",
-        "mexican_restaurant",
         "american_restaurant",
-        "service",
+        "catering_service",
+        "food_delivery",
+        "breakfast_restaurant",
+        "burrito_restaurant",
         "restaurant",
         "food",
+        "service",
         "point_of_interest",
         "establishment"
       ],
@@ -34497,8 +34563,8 @@
         "bakery",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -35071,8 +35137,6 @@
       "phone": "(714) 880-7400",
       "place_id": "ChIJv-EPw_0h3YARPfcbL5KVzaY",
       "primary_type": "restaurant",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "restaurant",
@@ -35080,7 +35144,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://www.coachslounge.com/"
+      "website_url": ""
     },
     {
       "address": "16395 Beach Blvd, Huntington Beach, CA 92647, USA",
@@ -35129,11 +35193,11 @@
       "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
-        "pizza_delivery",
         "pizza_restaurant",
+        "pizza_delivery",
+        "meal_takeaway",
         "meal_delivery",
         "food_delivery",
-        "meal_takeaway",
         "restaurant",
         "food",
         "point_of_interest",
@@ -35608,9 +35672,9 @@
         "coffee_shop",
         "cafe",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://coffeenaturehb.com/"
@@ -35701,8 +35765,8 @@
         "coffee_shop",
         "cafe",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -36281,8 +36345,8 @@
         "bakery",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -37594,7 +37658,7 @@
         ],
         "wednesday": [
           {
-            "close": "16:00",
+            "close": "21:00",
             "open": "08:00"
           }
         ]
@@ -37756,8 +37820,8 @@
       "types": [
         "pizza_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -37875,16 +37939,16 @@
       ],
       "types": [
         "italian_restaurant",
-        "catering_service",
         "family_restaurant",
         "wine_bar",
+        "catering_service",
         "food_delivery",
-        "bar",
         "european_restaurant",
+        "bar",
         "service",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.crivelloristorante.com/"
@@ -38473,9 +38537,9 @@
         "confectionery",
         "bakery",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://www.crzookie.com/"
@@ -38540,18 +38604,18 @@
       "specials_pages": [],
       "types": [
         "italian_restaurant",
-        "breakfast_restaurant",
-        "catering_service",
-        "banquet_hall",
-        "family_restaurant",
-        "food_delivery",
-        "event_venue",
-        "bar",
         "brunch_restaurant",
+        "family_restaurant",
+        "banquet_hall",
+        "catering_service",
+        "food_delivery",
+        "bar",
+        "breakfast_restaurant",
         "european_restaurant",
-        "service",
         "restaurant",
         "food",
+        "event_venue",
+        "service",
         "point_of_interest",
         "establishment"
       ],
@@ -39207,8 +39271,8 @@
         "dessert_shop",
         "confectionery",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -39871,11 +39935,11 @@
         "ice_cream_shop",
         "dessert_shop",
         "confectionery",
-        "food_store",
         "restaurant",
+        "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://www.dairyqueen.com/us-en/Locator/Detail/?localechange=1&store-id=2852"
@@ -39958,7 +40022,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "http://www.damascushb.com/"
+      "website_url": ""
     },
     {
       "address": "4106 Newport Pl, Newport Beach, CA 92660, USA",
@@ -40994,7 +41058,14 @@
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=13975473111296374186&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {},
+      "hours": {
+        "friday": [
+          {
+            "close": "04:00",
+            "open": "09:00"
+          }
+        ]
+      },
       "latitude": 33.6586911,
       "longitude": -117.97144700000001,
       "name": "Del Taco",
@@ -41006,13 +41077,13 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "hamburger_restaurant",
-        "breakfast_restaurant",
-        "taco_restaurant",
         "vegan_restaurant",
-        "vegetarian_restaurant",
-        "meal_takeaway",
+        "taco_restaurant",
         "mexican_restaurant",
+        "hamburger_restaurant",
+        "meal_takeaway",
+        "breakfast_restaurant",
+        "vegetarian_restaurant",
         "american_restaurant",
         "restaurant",
         "food",
@@ -41109,12 +41180,6 @@
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=2532835973213184023&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
       "hours": {
-        "friday": [
-          {
-            "close": "02:30",
-            "open": "07:00"
-          }
-        ],
         "monday": [
           {
             "close": "01:00",
@@ -41163,17 +41228,17 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "breakfast_restaurant",
+        "hamburger_restaurant",
         "vegan_restaurant",
         "taco_restaurant",
-        "vegetarian_restaurant",
-        "meal_takeaway",
-        "hamburger_restaurant",
         "mexican_restaurant",
+        "breakfast_restaurant",
+        "vegetarian_restaurant",
         "american_restaurant",
+        "meal_takeaway",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://locations.deltaco.com/us/ca/huntington-beach/21401-brookhurst-st?utm_source=G&utm_medium=local&utm_campaign=google-local"
@@ -41729,7 +41794,20 @@
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=4570700711903988147&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {},
+      "hours": {
+        "saturday": [
+          {
+            "close": "00:00",
+            "open": "08:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "04:00",
+            "open": "04:00"
+          }
+        ]
+      },
       "latitude": 33.715091,
       "longitude": -118.02603959999999,
       "name": "Del Taco",
@@ -41741,14 +41819,14 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "breakfast_restaurant",
         "hamburger_restaurant",
         "vegan_restaurant",
-        "vegetarian_restaurant",
         "taco_restaurant",
         "mexican_restaurant",
-        "meal_takeaway",
+        "breakfast_restaurant",
+        "vegetarian_restaurant",
         "american_restaurant",
+        "meal_takeaway",
         "restaurant",
         "food",
         "point_of_interest",
@@ -41762,12 +41840,6 @@
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=4418206693847262940&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
       "hours": {
-        "friday": [
-          {
-            "close": "04:00",
-            "open": "05:00"
-          }
-        ],
         "monday": [
           {
             "close": "04:00",
@@ -41816,14 +41888,14 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "breakfast_restaurant",
         "hamburger_restaurant",
+        "taco_restaurant",
         "vegan_restaurant",
         "vegetarian_restaurant",
-        "taco_restaurant",
-        "mexican_restaurant",
-        "meal_takeaway",
+        "breakfast_restaurant",
         "american_restaurant",
+        "meal_takeaway",
+        "mexican_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -42130,8 +42202,8 @@
       "specials_pages": [],
       "types": [
         "sandwich_shop",
-        "catering_service",
         "meal_takeaway",
+        "catering_service",
         "food_delivery",
         "restaurant",
         "food",
@@ -42221,11 +42293,11 @@
       "specials_pages": [],
       "types": [
         "restaurant",
+        "karaoke",
         "cocktail_bar",
         "night_club",
-        "live_music_venue",
-        "karaoke",
         "american_restaurant",
+        "live_music_venue",
         "event_venue",
         "bar",
         "food",
@@ -42679,8 +42751,8 @@
         ],
         "saturday": [
           {
-            "close": "17:00",
-            "open": "09:00"
+            "close": "12:30",
+            "open": "05:30"
           }
         ],
         "sunday": [
@@ -43730,43 +43802,43 @@
       "hours": {
         "friday": [
           {
-            "close": "00:00",
+            "close": "23:00",
             "open": "11:30"
           }
         ],
         "monday": [
           {
-            "close": "00:00",
+            "close": "20:30",
             "open": "11:30"
           }
         ],
         "saturday": [
           {
-            "close": "00:00",
+            "close": "23:00",
             "open": "11:30"
           }
         ],
         "sunday": [
           {
-            "close": "21:00",
+            "close": "20:30",
             "open": "11:00"
           }
         ],
         "thursday": [
           {
-            "close": "00:00",
+            "close": "21:00",
             "open": "11:30"
           }
         ],
         "tuesday": [
           {
-            "close": "00:00",
+            "close": "21:00",
             "open": "11:30"
           }
         ],
         "wednesday": [
           {
-            "close": "00:00",
+            "close": "21:00",
             "open": "11:30"
           }
         ]
@@ -43789,11 +43861,11 @@
       ],
       "types": [
         "mexican_restaurant",
-        "night_club",
         "taco_restaurant",
         "karaoke",
-        "bar",
         "family_restaurant",
+        "bar",
+        "night_club",
         "restaurant",
         "food",
         "point_of_interest",
@@ -44300,9 +44372,9 @@
         "donut_shop",
         "bakery",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://www.instagram.com/donutderelicts?igsh=MzRlODBiNWFlZA=="
@@ -44605,9 +44677,9 @@
         "cafe",
         "bakery",
         "food_store",
+        "food",
         "store",
         "point_of_interest",
-        "food",
         "establishment"
       ],
       "website_url": ""
@@ -45143,12 +45215,6 @@
             "open": "11:00"
           }
         ],
-        "sunday": [
-          {
-            "close": "20:00",
-            "open": "11:00"
-          }
-        ],
         "thursday": [
           {
             "close": "20:00",
@@ -45179,13 +45245,13 @@
       "specials_pages": [],
       "types": [
         "asian_fusion_restaurant",
-        "asian_restaurant",
         "tea_house",
-        "fusion_restaurant",
         "meal_takeaway",
+        "asian_restaurant",
+        "fusion_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://dragon-grill.com/huntington-beach?utm_source=google"
@@ -45248,8 +45314,8 @@
       "specials_pages": [],
       "types": [
         "bar",
-        "pub",
         "sports_bar",
+        "pub",
         "point_of_interest",
         "establishment"
       ],
@@ -45636,9 +45702,9 @@
       "types": [
         "seafood_restaurant",
         "steak_house",
+        "bar",
         "hawaiian_restaurant",
         "american_restaurant",
-        "bar",
         "restaurant",
         "food",
         "point_of_interest",
@@ -47754,15 +47820,15 @@
       "types": [
         "bagel_shop",
         "coffee_shop",
-        "breakfast_restaurant",
         "fast_food_restaurant",
+        "breakfast_restaurant",
         "cafe",
         "bakery",
         "food_store",
+        "store",
         "restaurant",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://locations.einsteinbros.com/us/ca/huntington-beach/10052-adams-avenue?y_source=1_MjA1NTI2NjgyMC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
@@ -52265,8 +52331,8 @@
         "bakery",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.ericasbreadboutique.com/"
@@ -54269,8 +54335,8 @@
       "types": [
         "pizza_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.fcphb.com/"
@@ -54828,8 +54894,8 @@
       "specials_pages": [],
       "types": [
         "korean_restaurant",
-        "asian_restaurant",
         "fast_food_restaurant",
+        "asian_restaurant",
         "meal_takeaway",
         "restaurant",
         "food",
@@ -56208,8 +56274,8 @@
         "bakery",
         "food_store",
         "store",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -56614,21 +56680,34 @@
       "phone": "(714) 593-6400",
       "place_id": "ChIJ9ZAQmzMh3YAR0mJnztMHjR4",
       "primary_type": "asian_fusion_restaurant",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
+      "specials_checked_at": "2026-12-25T20:03:16Z",
       "specials_discovery_version": 4,
-      "specials_pages": [],
+      "specials_pages": [
+        {
+          "confidence": "high",
+          "discovered_via": "site_link",
+          "label": "LUNCH SPECIAL",
+          "url": "https://www.fujigrillhb.com/?location=6PY8XN1V6801B"
+        },
+        {
+          "confidence": "medium",
+          "discovered_via": "page_text",
+          "label": "Website specials",
+          "url": "https://www.fujigrillhb.com/"
+        }
+      ],
       "types": [
         "asian_fusion_restaurant",
-        "fusion_restaurant",
-        "asian_restaurant",
         "sushi_restaurant",
+        "asian_restaurant",
+        "fusion_restaurant",
         "japanese_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://www.fujigrill.com/teriyaki-huntington-beach-ca"
+      "website_url": "https://www.fujigrillhb.com/"
     },
     {
       "address": "5373 Katella Ave, Los Alamitos, CA 90720, USA",
@@ -57463,11 +57542,11 @@
       "types": [
         "donut_shop",
         "juice_shop",
-        "dessert_shop",
-        "sandwich_shop",
-        "bakery",
         "tea_house",
+        "sandwich_shop",
+        "dessert_shop",
         "confectionery",
+        "bakery",
         "food_store",
         "restaurant",
         "food",
@@ -57756,8 +57835,8 @@
         "sushi_restaurant",
         "japanese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -58734,21 +58813,21 @@
       "types": [
         "mediterranean_restaurant",
         "catering_service",
-        "breakfast_restaurant",
-        "dessert_restaurant",
-        "middle_eastern_restaurant",
         "food_delivery",
-        "cafe",
         "italian_restaurant",
-        "european_restaurant",
         "dessert_shop",
+        "middle_eastern_restaurant",
+        "cafe",
+        "dessert_restaurant",
+        "breakfast_restaurant",
+        "european_restaurant",
         "confectionery",
         "food_store",
         "store",
         "service",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.goldenolive.net/"
@@ -59532,8 +59611,8 @@
           }
         ]
       },
-      "latitude": 33.7375784,
-      "longitude": -118.01611169999998,
+      "latitude": 33.7374187,
+      "longitude": -118.0160401,
       "name": "Grandy's Donut",
       "phone": "(714) 897-1447",
       "place_id": "ChIJ4S91TAom3YAR0k7Rz2gZuuU",
@@ -59542,8 +59621,8 @@
       "types": [
         "donut_shop",
         "dessert_shop",
-        "bakery",
         "confectionery",
+        "bakery",
         "food_store",
         "food",
         "store",
@@ -59965,6 +60044,28 @@
       "website_url": "https://greatwokca.com/"
     },
     {
+      "address": "19125 Goldenwest St, Huntington Beach, CA 92648, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Huntington Beach",
+      "google_maps_url": "https://maps.google.com/?cid=11412852617993134005&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.684917399999996,
+      "longitude": -118.0065564,
+      "name": "Green Burrit",
+      "phone": "",
+      "place_id": "ChIJM03Kq7om3YARtR9e-fyYYp4",
+      "primary_type": "burrito_restaurant",
+      "specials_pages": [],
+      "types": [
+        "burrito_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "400 N Broadway, Santa Ana, CA 92701, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -60021,7 +60122,7 @@
         ],
         "sunday": [
           {
-            "close": "21:00",
+            "close": "22:00",
             "open": "10:00"
           }
         ],
@@ -60050,32 +60151,25 @@
       "phone": "(657) 329-0207",
       "place_id": "ChIJk6Br6-kn3YARyn4DLJdmWSI",
       "primary_type": "mediterranean_restaurant",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
+      "specials_checked_at": "2026-12-25T20:03:16Z",
       "specials_discovery_version": 4,
-      "specials_pages": [
-        {
-          "confidence": "medium",
-          "discovered_via": "site_link",
-          "label": "Specials",
-          "url": "https://greenolivehb.com/"
-        }
-      ],
+      "specials_pages": [],
       "types": [
         "mediterranean_restaurant",
         "lounge_bar",
         "hookah_bar",
         "bar_and_grill",
-        "night_club",
         "bar",
+        "night_club",
         "restaurant",
         "food",
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://greenolivehb.com/"
+      "website_url": "https://order.freshgreenolive.com/"
     },
     {
-      "address": "4911 Warner Ave #102, Huntington Beach, CA 92649, USA",
+      "address": "4911 Warner Ave Ste 102, Huntington Beach, CA 92649, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=14168235643889183588&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
@@ -60506,13 +60600,13 @@
       "types": [
         "coffee_shop",
         "cafe",
-        "food_store",
         "wholesaler",
-        "food",
         "farm",
-        "point_of_interest",
-        "service",
+        "food_store",
+        "food",
         "store",
+        "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -60572,7 +60666,7 @@
       "phone": "(714) 895-2800",
       "place_id": "ChIJ-85dOWom3YARsIRhklcC308",
       "primary_type": "american_restaurant",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
+      "specials_checked_at": "2026-12-25T20:03:16Z",
       "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
@@ -60582,7 +60676,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://www.grinderzhb.com/"
+      "website_url": "https://www.eatgrinderz.com/"
     },
     {
       "address": "Great Wolf Lodge | Southern California, 12681 Harbor Blvd, Garden Grove, CA 92840, USA",
@@ -60794,8 +60888,8 @@
       ],
       "types": [
         "japanese_restaurant",
-        "barbecue_restaurant",
         "asian_restaurant",
+        "barbecue_restaurant",
         "bar",
         "restaurant",
         "food",
@@ -60986,8 +61080,8 @@
       "types": [
         "mediterranean_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://hbpitagrill.com/"
@@ -61052,15 +61146,15 @@
       "specials_pages": [],
       "types": [
         "japanese_restaurant",
+        "catering_service",
         "asian_fusion_restaurant",
         "fusion_restaurant",
         "asian_restaurant",
-        "catering_service",
         "food_delivery",
+        "service",
         "restaurant",
         "food",
         "point_of_interest",
-        "service",
         "establishment"
       ],
       "website_url": "https://habachihanagrill.com/huntington-beach-beach-blvd?utm_source=google"
@@ -61114,8 +61208,8 @@
           }
         ]
       },
-      "latitude": 33.6613951,
-      "longitude": -117.9997154,
+      "latitude": 33.661175199999995,
+      "longitude": -117.99914009999999,
       "name": "Habachihana Japanese Grill - Japanese Express",
       "phone": "(657) 332-1417",
       "place_id": "ChIJnTpyc_4h3YARmqEMwGdXRkg",
@@ -61125,14 +61219,14 @@
       "specials_pages": [],
       "types": [
         "japanese_restaurant",
-        "catering_service",
         "asian_fusion_restaurant",
         "fusion_restaurant",
         "asian_restaurant",
+        "catering_service",
         "food_delivery",
-        "service",
         "restaurant",
         "food",
+        "service",
         "point_of_interest",
         "establishment"
       ],
@@ -61514,50 +61608,50 @@
       "website_url": "https://order.habitburger.com/store/60/category"
     },
     {
-      "address": "15122 Goldenwest St CA, Huntington Beach, CA 92647, USA",
+      "address": "15122 Goldenwest St Suite A, Huntington Beach, CA 92647, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=5147456328971949240&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
       "hours": {
         "friday": [
           {
-            "close": "21:30",
+            "close": "21:00",
             "open": "10:30"
           }
         ],
         "monday": [
           {
-            "close": "21:30",
+            "close": "21:00",
             "open": "10:30"
           }
         ],
         "saturday": [
           {
-            "close": "21:30",
+            "close": "21:00",
             "open": "10:30"
           }
         ],
         "sunday": [
           {
-            "close": "21:30",
+            "close": "21:00",
             "open": "10:30"
           }
         ],
         "thursday": [
           {
-            "close": "21:30",
+            "close": "21:00",
             "open": "10:30"
           }
         ],
         "tuesday": [
           {
-            "close": "21:30",
+            "close": "21:00",
             "open": "10:30"
           }
         ],
         "wednesday": [
           {
-            "close": "21:30",
+            "close": "21:00",
             "open": "10:30"
           }
         ]
@@ -61568,19 +61662,20 @@
       "phone": "(657) 777-0877",
       "place_id": "ChIJ5Thj0Tkn3YARuJQ1QUJwb0c",
       "primary_type": "hamburger_restaurant",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
+      "specials_checked_at": "2026-12-25T20:03:16Z",
       "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "hamburger_restaurant",
         "fast_food_restaurant",
+        "meal_takeaway",
         "american_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://order.habitburger.com/store/227/category"
+      "website_url": "https://www.habitburger.com/locations/westminster-dt/"
     },
     {
       "address": "17150 Brookhurst St a, Fountain Valley, CA 92708, USA",
@@ -61659,7 +61754,7 @@
       "website_url": "https://order.habitburger.com/store/237/category"
     },
     {
-      "address": "18001 Beach Blvd CA, Huntington Beach, CA 92648, USA",
+      "address": "18001 Beach Blvd, Huntington Beach, CA 92648, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=13301033893542424258&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
@@ -61707,13 +61802,13 @@
           }
         ]
       },
-      "latitude": 33.7008807,
-      "longitude": -117.98964389999998,
+      "latitude": 33.700873699999995,
+      "longitude": -117.9896679,
       "name": "Habit Burger & Grill",
       "phone": "(714) 596-2200",
       "place_id": "ChIJ0SseIeom3YARwu4GstrDlrg",
       "primary_type": "hamburger_restaurant",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
+      "specials_checked_at": "2026-12-25T20:03:16Z",
       "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
@@ -61726,7 +61821,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://order.habitburger.com/store/58/category"
+      "website_url": "https://www.habitburger.com/locations/huntington-beach/"
     },
     {
       "address": "2640 S Bristol St, Santa Ana, CA 92704, USA",
@@ -61933,20 +62028,23 @@
       "latitude": 33.6587914,
       "longitude": -117.9716714,
       "name": "Habit Burger & Grill",
-      "phone": "(714) 282-7291",
+      "phone": "(714) 282-7290",
       "place_id": "ChIJRWM6JQAh3YARm4Woz5_qSpg",
-      "primary_type": "american_restaurant",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
+      "primary_type": "hamburger_restaurant",
+      "specials_checked_at": "2026-12-25T20:03:16Z",
       "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
+        "hamburger_restaurant",
+        "fast_food_restaurant",
+        "meal_takeaway",
         "american_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://order.habitburger.com/store/546/category"
+      "website_url": "https://www.habitburger.com/locations/huntington-beach-atlanta/"
     },
     {
       "address": "154-198 W Pomona St, Santa Ana, CA 92707, USA",
@@ -63147,13 +63245,13 @@
       "specials_pages": [],
       "types": [
         "bakery",
-        "breakfast_restaurant",
         "bar_and_grill",
-        "food_store",
+        "breakfast_restaurant",
         "bar",
+        "food_store",
+        "store",
         "restaurant",
         "food",
-        "store",
         "point_of_interest",
         "establishment"
       ],
@@ -63207,8 +63305,8 @@
         "bakery",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -63229,8 +63327,8 @@
       "types": [
         "bakery",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -64388,15 +64486,15 @@
       "specials_pages": [],
       "types": [
         "indian_restaurant",
-        "tibetan_restaurant",
         "asian_fusion_restaurant",
         "fusion_restaurant",
         "asian_restaurant",
         "vegan_restaurant",
         "vegetarian_restaurant",
-        "north_indian_restaurant",
-        "event_venue",
         "family_restaurant",
+        "event_venue",
+        "north_indian_restaurant",
+        "tibetan_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -65325,8 +65423,8 @@
       "specials_pages": [],
       "types": [
         "cafe",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.honeybaked.com/"
@@ -67344,7 +67442,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "https://www.instagram.com/hyroys_hb/"
     },
     {
       "address": "14291 Euclid St, Garden Grove, CA 92843, USA",
@@ -67954,13 +68052,13 @@
       ],
       "types": [
         "breakfast_restaurant",
-        "diner",
         "family_restaurant",
+        "diner",
         "brunch_restaurant",
         "american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://restaurants.ihop.com/en-us/ca/huntington-beach/breakfast-18782-beach-blvd-918?utm_source=google&utm_medium=organic&utm_campaign=google_my_business&utm_term=918&utm_content=website"
@@ -68521,14 +68619,14 @@
       "types": [
         "sushi_restaurant",
         "catering_service",
-        "asian_restaurant",
         "meal_takeaway",
+        "asian_restaurant",
         "food_delivery",
         "japanese_restaurant",
         "service",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://ikedadining.com/"
@@ -69053,9 +69151,9 @@
       "specials_pages": [],
       "types": [
         "hamburger_restaurant",
-        "diner",
         "fast_food_restaurant",
         "american_restaurant",
+        "diner",
         "restaurant",
         "food",
         "point_of_interest",
@@ -70341,11 +70439,11 @@
       "specials_pages": [],
       "types": [
         "japanese_restaurant",
-        "tapas_restaurant",
-        "yakitori_restaurant",
-        "japanese_izakaya_restaurant",
-        "bar_and_grill",
         "sushi_restaurant",
+        "japanese_izakaya_restaurant",
+        "yakitori_restaurant",
+        "bar_and_grill",
+        "tapas_restaurant",
         "spanish_restaurant",
         "european_restaurant",
         "bar",
@@ -70905,7 +71003,7 @@
       "hours": {
         "friday": [
           {
-            "close": "00:00",
+            "close": "14:30",
             "open": "06:00"
           }
         ],
@@ -70929,8 +71027,8 @@
         ],
         "thursday": [
           {
-            "close": "23:00",
-            "open": "06:00"
+            "close": "19:30",
+            "open": "07:00"
           }
         ],
         "tuesday": [
@@ -70957,14 +71055,14 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "breakfast_restaurant",
         "hamburger_restaurant",
-        "dessert_restaurant",
         "chicken_restaurant",
+        "dessert_restaurant",
         "mexican_restaurant",
+        "breakfast_restaurant",
         "meal_delivery",
-        "food_delivery",
         "american_restaurant",
+        "food_delivery",
         "restaurant",
         "food",
         "point_of_interest",
@@ -71107,14 +71205,14 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "chicken_restaurant",
-        "hamburger_restaurant",
         "breakfast_restaurant",
         "dessert_restaurant",
-        "meal_delivery",
-        "food_delivery",
+        "chicken_restaurant",
+        "hamburger_restaurant",
         "mexican_restaurant",
         "american_restaurant",
+        "meal_delivery",
+        "food_delivery",
         "restaurant",
         "food",
         "point_of_interest",
@@ -72600,17 +72698,17 @@
       "specials_pages": [],
       "types": [
         "sandwich_shop",
-        "catering_service",
         "deli",
-        "meal_takeaway",
-        "food_delivery",
         "fast_food_restaurant",
+        "catering_service",
+        "meal_takeaway",
         "food_store",
+        "food_delivery",
         "store",
         "service",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.jerseymikes.com/20014/huntington-beach-ca?utm_source=google&utm_medium=organic&utm_campaign=listings"
@@ -72825,17 +72923,17 @@
       "specials_pages": [],
       "types": [
         "sandwich_shop",
-        "catering_service",
         "fast_food_restaurant",
-        "deli",
-        "food_delivery",
         "meal_takeaway",
-        "food_store",
+        "catering_service",
+        "food_delivery",
+        "deli",
         "service",
         "restaurant",
+        "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://www.jerseymikes.com/20094/huntington-beach-ca?utm_source=google&utm_medium=organic&utm_campaign=listings"
@@ -72901,16 +72999,16 @@
       "types": [
         "sandwich_shop",
         "fast_food_restaurant",
-        "deli",
         "catering_service",
-        "meal_takeaway",
+        "deli",
         "food_delivery",
-        "food_store",
+        "meal_takeaway",
         "restaurant",
+        "service",
+        "food_store",
         "food",
         "store",
         "point_of_interest",
-        "service",
         "establishment"
       ],
       "website_url": "https://www.jerseymikes.com/20087/huntington-beach-ca?utm_source=google&utm_medium=organic&utm_campaign=listings"
@@ -72976,16 +73074,16 @@
       "types": [
         "sandwich_shop",
         "fast_food_restaurant",
+        "meal_takeaway",
         "deli",
         "catering_service",
-        "meal_takeaway",
         "food_delivery",
-        "food_store",
         "restaurant",
+        "food_store",
         "food",
         "store",
-        "point_of_interest",
         "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.jerseymikes.com/20433/huntington-beach-ca?utm_source=google&utm_medium=organic&utm_campaign=listings"
@@ -73187,17 +73285,27 @@
       "phone": "(714) 960-5285",
       "place_id": "ChIJS2KX190l3YARkK46GG2_nKk",
       "primary_type": "sandwich_shop",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
+      "specials_checked_at": "2026-12-25T20:03:16Z",
       "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "sandwich_shop",
+        "fast_food_restaurant",
+        "meal_takeaway",
+        "catering_service",
+        "vegetarian_restaurant",
+        "meal_delivery",
+        "food_delivery",
+        "deli",
+        "service",
         "restaurant",
+        "food_store",
+        "store",
         "food",
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://locations.jimmyjohns.com/ca/huntingtonbeach/sandwiches-2811.html?utm_source=google-my-business&utm_medium=organic&utm_campaign=website-link&y_source=1_MjAyNDA4NTUzOC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+      "website_url": "https://locations.jimmyjohns.com/ca/huntington-beach/sandwiches-2811.html?utm_source=google-my-business&utm_medium=organic&utm_campaign=website-link&y_source=1_MjAyNDA4NTUzOC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
     },
     {
       "address": "1175 Baker St, Costa Mesa, CA 92626, USA",
@@ -73997,8 +74105,8 @@
         "bagel_shop",
         "bakery",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -76404,10 +76512,10 @@
         "bakery",
         "american_restaurant",
         "food_store",
+        "store",
         "restaurant",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": ""
@@ -78133,15 +78241,15 @@
       "types": [
         "coffee_shop",
         "brunch_restaurant",
-        "breakfast_restaurant",
-        "cafe",
         "dessert_shop",
+        "cafe",
+        "breakfast_restaurant",
         "confectionery",
         "food_store",
+        "store",
         "restaurant",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://www.klatchcoffee.com/pages/locations"
@@ -78566,16 +78674,16 @@
         "restaurant",
         "brunch_restaurant",
         "breakfast_restaurant",
+        "catering_service",
         "coffee_shop",
         "cafe",
-        "catering_service",
-        "bakery",
         "food_delivery",
+        "bakery",
+        "service",
         "food_store",
         "food",
         "store",
         "point_of_interest",
-        "service",
         "establishment"
       ],
       "website_url": "https://locations.kolachefactory.com/ca/huntington-beach/6502-bolsa-avenue"
@@ -78642,8 +78750,8 @@
       "types": [
         "japanese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://komeyasushiandgrill.square.site/"
@@ -79290,6 +79398,73 @@
       "website_url": "http://www.keancoffee.com/"
     },
     {
+      "address": "19061 Bushard St, Huntington Beach, CA 92646, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Huntington Beach",
+      "google_maps_url": "https://maps.google.com/?cid=11707037396142727401&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "15:00",
+            "open": "05:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "15:00",
+            "open": "05:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "15:00",
+            "open": "05:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "15:00",
+            "open": "00:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "15:00",
+            "open": "00:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "15:00",
+            "open": "05:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "15:00",
+            "open": "05:00"
+          }
+        ]
+      },
+      "latitude": 33.6857786,
+      "longitude": -117.9632955,
+      "name": "K\u2019s Donuts",
+      "phone": "(714) 698-8222",
+      "place_id": "ChIJjxu2xuZHKS0R6SBNOXzAd6I",
+      "primary_type": "donut_shop",
+      "specials_pages": [],
+      "types": [
+        "donut_shop",
+        "bakery",
+        "food_store",
+        "store",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "19692 Beach Blvd, Huntington Beach, CA 92648, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -79297,13 +79472,13 @@
       "hours": {
         "friday": [
           {
-            "close": "20:30",
+            "close": "20:00",
             "open": "11:00"
           }
         ],
         "monday": [
           {
-            "close": "20:30",
+            "close": "20:00",
             "open": "11:00"
           }
         ],
@@ -79321,19 +79496,19 @@
         ],
         "thursday": [
           {
-            "close": "20:30",
+            "close": "20:00",
             "open": "11:00"
           }
         ],
         "tuesday": [
           {
-            "close": "20:30",
+            "close": "20:00",
             "open": "11:00"
           }
         ],
         "wednesday": [
           {
-            "close": "20:30",
+            "close": "20:00",
             "open": "11:00"
           }
         ]
@@ -84481,9 +84656,9 @@
       "types": [
         "bakery",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "http://lilchipcookies.com/"
@@ -85598,13 +85773,13 @@
       ],
       "types": [
         "pizza_restaurant",
-        "chicken_wings_restaurant",
-        "pizza_delivery",
         "fast_food_restaurant",
+        "pizza_delivery",
         "meal_takeaway",
         "meal_delivery",
-        "food_delivery",
         "american_restaurant",
+        "food_delivery",
+        "chicken_wings_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -85945,14 +86120,14 @@
       ],
       "types": [
         "pizza_restaurant",
-        "meal_takeaway",
+        "fast_food_restaurant",
         "pizza_delivery",
+        "meal_takeaway",
         "meal_delivery",
         "food_delivery",
-        "fast_food_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://littlecaesars.com/en-us/store/3278"
@@ -86340,7 +86515,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "https://www.instagram.com/littlemisfithb/"
     },
     {
       "address": "2 Hutton Centre Dr #202, Santa Ana, CA 92707, USA",
@@ -87306,8 +87481,8 @@
         }
       ],
       "types": [
-        "bar_and_grill",
         "sports_bar",
+        "bar_and_grill",
         "american_restaurant",
         "bar",
         "restaurant",
@@ -88873,8 +89048,8 @@
         "cafe",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.instagram.com/lovecoffeeandteahouse?srtk=cjJiejBpcW9zNjBr&utm_source=qr"
@@ -89317,7 +89492,16 @@
       "phone": "(714) 894-3459",
       "place_id": "ChIJH9iG2-oo3YARzXKgCLeTufM",
       "primary_type": "cocktail_bar",
-      "specials_pages": [],
+      "specials_checked_at": "2026-12-25T20:03:16Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "medium",
+          "discovered_via": "site_link",
+          "label": "Specials",
+          "url": "http://luckyjohhnskitchen.com/specials"
+        }
+      ],
       "types": [
         "cocktail_bar",
         "bar",
@@ -89464,53 +89648,10 @@
     },
     {
       "address": "19720 Beach Blvd Ste 101, Huntington Beach, CA 92648, USA",
-      "business_status": "OPERATIONAL",
+      "business_status": "CLOSED_TEMPORARILY",
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=17350336482429279901&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {
-        "friday": [
-          {
-            "close": "21:00",
-            "open": "11:00"
-          }
-        ],
-        "monday": [
-          {
-            "close": "21:00",
-            "open": "11:00"
-          }
-        ],
-        "saturday": [
-          {
-            "close": "21:00",
-            "open": "11:00"
-          }
-        ],
-        "sunday": [
-          {
-            "close": "21:00",
-            "open": "11:00"
-          }
-        ],
-        "thursday": [
-          {
-            "close": "21:00",
-            "open": "11:00"
-          }
-        ],
-        "tuesday": [
-          {
-            "close": "21:00",
-            "open": "11:00"
-          }
-        ],
-        "wednesday": [
-          {
-            "close": "21:00",
-            "open": "11:00"
-          }
-        ]
-      },
+      "hours": {},
       "latitude": 33.6762461,
       "longitude": -117.9881185,
       "name": "Luna Grill Newland Center",
@@ -90309,6 +90450,8 @@
       "phone": "",
       "place_id": "ChIJzTi3-ljf3IARIl5k6kcGo1g",
       "primary_type": "pastry_shop",
+      "specials_checked_at": "2026-12-25T20:03:16Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "pastry_shop",
@@ -90931,8 +91074,8 @@
         "bakery",
         "food_store",
         "store",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -91573,8 +91716,8 @@
         "liquor_store",
         "bar",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.mainstreetwinecompany.com/"
@@ -92146,7 +92289,7 @@
       "hours": {
         "friday": [
           {
-            "close": "22:00",
+            "close": "21:00",
             "open": "08:30"
           }
         ],
@@ -92158,7 +92301,7 @@
         ],
         "saturday": [
           {
-            "close": "22:00",
+            "close": "21:00",
             "open": "08:30"
           }
         ],
@@ -92211,8 +92354,6 @@
       ],
       "types": [
         "american_restaurant",
-        "breakfast_restaurant",
-        "brunch_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -92442,8 +92583,8 @@
       "types": [
         "american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -94957,44 +95098,44 @@
       "hours": {
         "friday": [
           {
-            "close": "22:00",
-            "open": "11:00"
+            "close": "21:00",
+            "open": "11:30"
           }
         ],
         "monday": [
           {
             "close": "21:00",
-            "open": "11:00"
+            "open": "11:30"
           }
         ],
         "saturday": [
           {
-            "close": "22:00",
-            "open": "11:00"
+            "close": "21:30",
+            "open": "11:30"
           }
         ],
         "sunday": [
           {
-            "close": "21:00",
-            "open": "11:00"
+            "close": "21:30",
+            "open": "11:30"
           }
         ],
         "thursday": [
           {
             "close": "21:00",
-            "open": "11:00"
+            "open": "11:30"
           }
         ],
         "tuesday": [
           {
             "close": "21:00",
-            "open": "11:00"
+            "open": "11:30"
           }
         ],
         "wednesday": [
           {
             "close": "21:00",
-            "open": "11:00"
+            "open": "11:30"
           }
         ]
       },
@@ -95260,8 +95401,8 @@
         "food_store",
         "store",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.wholefoodsmarket.com/eateries/market-sandwich-menu?utm_source=google&utm_medium=organic&utm_campaign=listings&ref=US_TRF_ALL_UFG_WFM_FRSEA_1003239"
@@ -95846,7 +95987,7 @@
       "website_url": "https://masalacraft.us/?utm_term=plcid_506249555652582874"
     },
     {
-      "address": "22311 Brookhurst St #103, Huntington Beach, CA 92646, USA",
+      "address": "22311 Brookhurst St Ste 103, Huntington Beach, CA 92646, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=13168758946036690531&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
@@ -96427,14 +96568,14 @@
       ],
       "types": [
         "restaurant",
-        "pizza_restaurant",
-        "gastropub",
-        "liquor_store",
         "cocktail_bar",
+        "pizza_restaurant",
+        "liquor_store",
+        "gastropub",
         "bar",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "http://www.matter-of-craft.com/"
@@ -96529,7 +96670,7 @@
         "saturday": [
           {
             "close": "02:00",
-            "open": "09:00"
+            "open": "11:00"
           }
         ],
         "sunday": [
@@ -97335,12 +97476,6 @@
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=11102323853603108806&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
       "hours": {
-        "friday": [
-          {
-            "close": "23:00",
-            "open": "05:00"
-          }
-        ],
         "monday": [
           {
             "close": "23:00",
@@ -97389,14 +97524,14 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "breakfast_restaurant",
         "hamburger_restaurant",
-        "coffee_shop",
-        "cafe",
         "sandwich_shop",
         "american_restaurant",
-        "food_store",
+        "coffee_shop",
+        "cafe",
+        "breakfast_restaurant",
         "restaurant",
+        "food_store",
         "food",
         "store",
         "point_of_interest",
@@ -97464,17 +97599,17 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "coffee_shop",
         "hamburger_restaurant",
+        "coffee_shop",
+        "cafe",
         "breakfast_restaurant",
         "sandwich_shop",
-        "cafe",
-        "food_store",
         "american_restaurant",
         "restaurant",
+        "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://www.mcdonalds.com/us/en-us/location/CA/HUNTINGTON-BEACH/20362-BEACH-BLVD/1426.html?cid=RF:YXT:GMB::Clicks"
@@ -97886,12 +98021,6 @@
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=6928684038376723997&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
       "hours": {
-        "friday": [
-          {
-            "close": "23:00",
-            "open": "05:00"
-          }
-        ],
         "monday": [
           {
             "close": "23:00",
@@ -97940,14 +98069,14 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "breakfast_restaurant",
         "hamburger_restaurant",
-        "coffee_shop",
-        "cafe",
         "sandwich_shop",
         "american_restaurant",
-        "food_store",
+        "coffee_shop",
+        "cafe",
+        "breakfast_restaurant",
         "restaurant",
+        "food_store",
         "food",
         "store",
         "point_of_interest",
@@ -98165,12 +98294,12 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "breakfast_restaurant",
         "hamburger_restaurant",
-        "coffee_shop",
-        "cafe",
+        "breakfast_restaurant",
         "sandwich_shop",
+        "coffee_shop",
         "american_restaurant",
+        "cafe",
         "food_store",
         "restaurant",
         "food",
@@ -99590,12 +99719,12 @@
       "types": [
         "donut_shop",
         "dessert_shop",
-        "bakery",
         "confectionery",
+        "bakery",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": ""
@@ -99729,9 +99858,9 @@
       "specials_pages": [],
       "types": [
         "mexican_restaurant",
+        "fast_food_restaurant",
         "latin_american_restaurant",
         "breakfast_restaurant",
-        "fast_food_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -100059,17 +100188,17 @@
       "specials_pages": [],
       "types": [
         "coffee_shop",
-        "breakfast_restaurant",
         "cafe",
         "pastry_shop",
         "dessert_shop",
+        "breakfast_restaurant",
         "confectionery",
         "bakery",
-        "food_store",
         "restaurant",
+        "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://milkandhoneyhb.square.site/"
@@ -100608,13 +100737,13 @@
       "specials_pages": [],
       "types": [
         "coffee_shop",
-        "breakfast_restaurant",
         "cafe",
-        "food_store",
+        "breakfast_restaurant",
         "restaurant",
+        "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://miracle-coffeebreakfast.square.site/"
@@ -101785,7 +101914,7 @@
         "friday": [
           {
             "close": "21:30",
-            "open": "08:00"
+            "open": "10:30"
           }
         ],
         "monday": [
@@ -101797,13 +101926,13 @@
         "saturday": [
           {
             "close": "21:30",
-            "open": "08:00"
+            "open": "10:30"
           }
         ],
         "sunday": [
           {
             "close": "21:00",
-            "open": "08:00"
+            "open": "10:30"
           }
         ],
         "thursday": [
@@ -101836,23 +101965,23 @@
       "specials_pages": [],
       "types": [
         "italian_restaurant",
-        "salad_shop",
-        "pizza_delivery",
-        "vegetarian_restaurant",
-        "seafood_restaurant",
         "pizza_restaurant",
+        "pizza_delivery",
+        "seafood_restaurant",
+        "family_restaurant",
         "meal_takeaway",
         "meal_delivery",
-        "food_delivery",
+        "vegetarian_restaurant",
         "wine_bar",
-        "food_store",
-        "european_restaurant",
+        "salad_shop",
         "bar",
-        "family_restaurant",
+        "food_store",
+        "store",
+        "food_delivery",
+        "european_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://monalisacucina.com/?utm_source=google"
@@ -101920,8 +102049,8 @@
         "bakery",
         "food_store",
         "store",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.monstermuffins.com/"
@@ -102154,9 +102283,9 @@
         "coffee_shop",
         "cafe",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://www.instagram.com/moonchaofficial/"
@@ -103581,9 +103710,9 @@
       "types": [
         "bakery",
         "food_store",
+        "food",
         "store",
         "point_of_interest",
-        "food",
         "establishment"
       ],
       "website_url": ""
@@ -103680,8 +103809,8 @@
       "types": [
         "sports_bar",
         "bar_and_grill",
-        "american_restaurant",
         "bar",
+        "american_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -104249,23 +104378,23 @@
       "specials_pages": [],
       "types": [
         "italian_restaurant",
+        "pizza_restaurant",
         "pizza_delivery",
-        "vegetarian_restaurant",
+        "family_restaurant",
         "seafood_restaurant",
         "catering_service",
-        "pizza_restaurant",
+        "vegetarian_restaurant",
         "meal_delivery",
         "food_delivery",
-        "wine_bar",
-        "food_store",
         "european_restaurant",
+        "wine_bar",
         "bar",
-        "family_restaurant",
+        "service",
         "restaurant",
+        "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "service",
-        "store",
         "establishment"
       ],
       "website_url": "https://nardoitalian.com/"
@@ -104279,13 +104408,13 @@
         "friday": [
           {
             "close": "22:00",
-            "open": "11:30"
+            "open": "12:00"
           }
         ],
         "monday": [
           {
             "close": "22:00",
-            "open": "11:30"
+            "open": "12:00"
           }
         ],
         "saturday": [
@@ -104303,19 +104432,19 @@
         "thursday": [
           {
             "close": "22:00",
-            "open": "11:30"
+            "open": "12:00"
           }
         ],
         "tuesday": [
           {
             "close": "22:00",
-            "open": "11:30"
+            "open": "15:00"
           }
         ],
         "wednesday": [
           {
             "close": "22:00",
-            "open": "11:30"
+            "open": "15:00"
           }
         ]
       },
@@ -104344,9 +104473,13 @@
       "types": [
         "thai_restaurant",
         "family_restaurant",
+        "meal_takeaway",
+        "asian_restaurant",
+        "meal_delivery",
+        "food_delivery",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://narwhalthaihb.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp-website"
@@ -106889,8 +107022,8 @@
       "specials_pages": [],
       "types": [
         "sushi_restaurant",
-        "hawaiian_restaurant",
         "japanese_restaurant",
+        "hawaiian_restaurant",
         "american_restaurant",
         "restaurant",
         "food",
@@ -106998,8 +107131,8 @@
       "specials_pages": [],
       "types": [
         "american_restaurant",
-        "breakfast_restaurant",
         "family_restaurant",
+        "breakfast_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -107910,9 +108043,9 @@
       "specials_pages": [],
       "types": [
         "sports_bar",
-        "bar_and_grill",
-        "pub",
         "seafood_restaurant",
+        "pub",
+        "bar_and_grill",
         "bar",
         "restaurant",
         "food",
@@ -108065,10 +108198,10 @@
       "specials_pages": [],
       "types": [
         "acai_shop",
-        "juice_shop",
         "vegan_restaurant",
-        "vegetarian_restaurant",
+        "juice_shop",
         "brazilian_restaurant",
+        "vegetarian_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -108854,44 +108987,44 @@
       "hours": {
         "friday": [
           {
-            "close": "22:00",
-            "open": "16:00"
+            "close": "00:00",
+            "open": "13:00"
           }
         ],
         "monday": [
           {
-            "close": "22:00",
-            "open": "16:00"
+            "close": "23:00",
+            "open": "13:00"
           }
         ],
         "saturday": [
           {
-            "close": "22:00",
-            "open": "14:00"
+            "close": "00:00",
+            "open": "11:00"
           }
         ],
         "sunday": [
           {
-            "close": "22:00",
-            "open": "14:00"
+            "close": "23:00",
+            "open": "11:00"
           }
         ],
         "thursday": [
           {
-            "close": "22:00",
-            "open": "16:00"
+            "close": "23:00",
+            "open": "13:00"
           }
         ],
         "tuesday": [
           {
-            "close": "22:00",
-            "open": "16:00"
+            "close": "23:00",
+            "open": "13:00"
           }
         ],
         "wednesday": [
           {
-            "close": "22:00",
-            "open": "16:00"
+            "close": "23:00",
+            "open": "13:00"
           }
         ]
       },
@@ -108925,18 +109058,18 @@
       ],
       "types": [
         "lounge_bar",
-        "cocktail_bar",
-        "californian_restaurant",
-        "wine_bar",
         "bar_and_grill",
+        "wine_bar",
+        "cocktail_bar",
         "live_music_venue",
         "night_club",
-        "bar",
+        "californian_restaurant",
         "american_restaurant",
         "event_venue",
+        "bar",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://waterfrontresort.com/dining/offshore-9-rooftop-lounge?y_source=1_MjA1NjM2Mzg2OS03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
@@ -109237,10 +109370,10 @@
       ],
       "types": [
         "german_restaurant",
-        "beer_garden",
         "hungarian_restaurant",
-        "european_restaurant",
+        "beer_garden",
         "bar",
+        "european_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -110842,7 +110975,7 @@
       "latitude": 33.683833799999995,
       "longitude": -117.97175019999999,
       "name": "Ouzo & Feta",
-      "phone": "",
+      "phone": "(714) 908-9073",
       "place_id": "ChIJybJK7O0g3YARx179jygIPYg",
       "primary_type": "greek_restaurant",
       "specials_checked_at": "2026-11-19T22:24:26Z",
@@ -110850,10 +110983,10 @@
       "specials_pages": [],
       "types": [
         "greek_restaurant",
-        "bar_and_grill",
         "mediterranean_restaurant",
-        "european_restaurant",
+        "bar_and_grill",
         "bar",
+        "european_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -111629,6 +111762,70 @@
         "establishment"
       ],
       "website_url": "https://www.palmsnpatties.com/costa-mesa"
+    },
+    {
+      "address": "401 Main St Unit 100, Huntington Beach, CA 92648, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Huntington Beach",
+      "google_maps_url": "https://maps.google.com/?cid=17046222934256253442&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.6600203,
+      "longitude": -117.99929940000001,
+      "name": "Pampas Argentine Cuisine",
+      "phone": "(714) 261-9773",
+      "place_id": "ChIJW0xZeq0h3YARAvp1pnFZkOw",
+      "primary_type": "restaurant",
+      "specials_pages": [],
+      "types": [
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.pampascuisine.com/"
     },
     {
       "address": "Santa Ana, CA 92707, USA",
@@ -113048,22 +113245,22 @@
       ],
       "types": [
         "cafe",
-        "soup_restaurant",
+        "sandwich_shop",
         "salad_shop",
-        "breakfast_restaurant",
         "coffee_shop",
         "catering_service",
-        "sandwich_shop",
-        "bakery",
-        "meal_takeaway",
-        "food_delivery",
+        "soup_restaurant",
         "shipping_service",
+        "food_delivery",
+        "bakery",
+        "breakfast_restaurant",
+        "meal_takeaway",
         "food_store",
+        "store",
+        "service",
         "restaurant",
         "food",
-        "store",
         "point_of_interest",
-        "service",
         "establishment"
       ],
       "website_url": "https://www.panerabread.com/en-us/cafe/locations/ca/huntington-beach/19461-main-street?utm_medium=local&utm_source=google&utm_campaign=dpm-dist&utm_term=203268&utm_content=main"
@@ -113139,12 +113336,6 @@
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=8459924905724028305&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
       "hours": {
-        "friday": [
-          {
-            "close": "00:00",
-            "open": "11:00"
-          }
-        ],
         "monday": [
           {
             "close": "23:00",
@@ -113200,11 +113391,11 @@
       ],
       "types": [
         "pizza_restaurant",
-        "chicken_wings_restaurant",
-        "pizza_delivery",
         "fast_food_restaurant",
+        "pizza_delivery",
         "meal_takeaway",
         "meal_delivery",
+        "chicken_wings_restaurant",
         "food_delivery",
         "restaurant",
         "food",
@@ -113936,18 +114127,20 @@
       "phone": "(657) 744-5428",
       "place_id": "ChIJK-KnV2Ql3YAR7ghrEgcaUSM",
       "primary_type": "italian_restaurant",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "italian_restaurant",
+        "catering_service",
+        "food_delivery",
+        "meal_takeaway",
         "european_restaurant",
         "restaurant",
         "food",
+        "service",
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "http://www.pastaphony.com/"
+      "website_url": "https://www.pastaphony.com/locations/huntington-beach"
     },
     {
       "address": "2300 Harbor Blvd, Costa Mesa, CA 92626, USA",
@@ -114861,7 +115054,7 @@
     },
     {
       "address": "17919 CA-1, Huntington Beach, CA 92648, USA",
-      "business_status": "OPERATIONAL",
+      "business_status": "CLOSED_TEMPORARILY",
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=7704553749275997124&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
       "hours": {},
@@ -115270,14 +115463,14 @@
       "types": [
         "pizza_restaurant",
         "catering_service",
-        "italian_restaurant",
         "sandwich_shop",
         "food_delivery",
+        "italian_restaurant",
         "european_restaurant",
         "restaurant",
         "food",
-        "point_of_interest",
         "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://perryspizzahb.com/"
@@ -115342,13 +115535,13 @@
       "specials_pages": [],
       "types": [
         "pizza_restaurant",
-        "family_restaurant",
         "pizza_delivery",
         "meal_delivery",
+        "family_restaurant",
         "food_delivery",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.perryspizza.net/"
@@ -115445,7 +115638,7 @@
       "website_url": "https://perryspizzarestaurant.com/"
     },
     {
-      "address": "19092 Beach Blvd Ste S, Huntington Beach, CA 92648, USA",
+      "address": "19092 Beach Blvd Unit S, Huntington Beach, CA 92648, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=3726630866395119917&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
@@ -115500,8 +115693,8 @@
         "peruvian_restaurant",
         "chicken_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://peruvianrotisseriechicken.com/?utm_source=google"
@@ -115695,8 +115888,8 @@
       "types": [
         "american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.exploretock.com/petes-sunset-grille-huntington-beach"
@@ -115837,13 +116030,13 @@
         ],
         "monday": [
           {
-            "close": "20:00",
+            "close": "19:30",
             "open": "05:30"
           }
         ],
         "saturday": [
           {
-            "close": "21:00",
+            "close": "20:00",
             "open": "05:30"
           }
         ],
@@ -115855,19 +116048,19 @@
         ],
         "thursday": [
           {
-            "close": "20:00",
+            "close": "19:30",
             "open": "05:30"
           }
         ],
         "tuesday": [
           {
-            "close": "20:00",
+            "close": "19:30",
             "open": "05:30"
           }
         ],
         "wednesday": [
           {
-            "close": "20:00",
+            "close": "19:30",
             "open": "05:30"
           }
         ]
@@ -115892,9 +116085,9 @@
         "coffee_shop",
         "cafe",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://philzcoffee.com/locations/huntington-beach?utm_source=gmb&utm_medium=yext"
@@ -116955,8 +117148,8 @@
       "types": [
         "vietnamese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://pholovers3.restaurants-us.com/"
@@ -118258,8 +118451,8 @@
       "types": [
         "vietnamese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://photastee.com/"
@@ -118852,8 +119045,8 @@
         "shipping_service",
         "restaurant",
         "food",
-        "point_of_interest",
         "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.pickupstix.com/"
@@ -119696,43 +119889,43 @@
         "friday": [
           {
             "close": "20:00",
-            "open": "11:00"
+            "open": "10:30"
           }
         ],
         "monday": [
           {
             "close": "20:00",
-            "open": "11:00"
+            "open": "10:30"
           }
         ],
         "saturday": [
           {
             "close": "20:00",
-            "open": "11:00"
+            "open": "10:30"
           }
         ],
         "sunday": [
           {
             "close": "20:00",
-            "open": "11:00"
+            "open": "10:30"
           }
         ],
         "thursday": [
           {
             "close": "20:00",
-            "open": "11:00"
+            "open": "10:30"
           }
         ],
         "tuesday": [
           {
             "close": "20:00",
-            "open": "11:00"
+            "open": "10:30"
           }
         ],
         "wednesday": [
           {
             "close": "20:00",
-            "open": "11:00"
+            "open": "10:30"
           }
         ]
       },
@@ -120494,8 +120687,8 @@
         "pizza_restaurant",
         "meal_takeaway",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://locations.pizzahut.com/ca/huntington-beach/9882-adams-avenue?utm_medium=organic&utm_source=local&utm_campaign=googlelistings&utm_content=website&utm_term=301915"
@@ -120646,31 +120839,37 @@
       "hours": {
         "friday": [
           {
-            "close": "20:00",
+            "close": "02:00",
             "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "22:00",
+            "open": "16:00"
           }
         ],
         "saturday": [
           {
-            "close": "19:00",
+            "close": "02:00",
             "open": "11:00"
           }
         ],
         "sunday": [
           {
-            "close": "19:00",
+            "close": "22:00",
             "open": "11:00"
           }
         ],
         "thursday": [
           {
-            "close": "20:00",
+            "close": "22:00",
             "open": "11:00"
           }
         ],
         "wednesday": [
           {
-            "close": "20:00",
+            "close": "22:00",
             "open": "11:00"
           }
         ]
@@ -121170,38 +121369,44 @@
       "hours": {
         "friday": [
           {
-            "close": "23:30",
-            "open": "09:30"
+            "close": "21:00",
+            "open": "11:00"
           }
         ],
         "monday": [
           {
-            "close": "23:30",
-            "open": "09:30"
+            "close": "21:00",
+            "open": "11:00"
           }
         ],
         "saturday": [
           {
-            "close": "23:30",
-            "open": "09:30"
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
           }
         ],
         "thursday": [
           {
-            "close": "23:30",
-            "open": "09:30"
+            "close": "21:00",
+            "open": "11:00"
           }
         ],
         "tuesday": [
           {
-            "close": "23:30",
-            "open": "09:30"
+            "close": "21:00",
+            "open": "11:00"
           }
         ],
         "wednesday": [
           {
-            "close": "23:30",
-            "open": "09:30"
+            "close": "21:00",
+            "open": "11:00"
           }
         ]
       },
@@ -121475,8 +121680,8 @@
         "vegetarian_restaurant",
         "american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.pokipokihb.com/"
@@ -121891,16 +122096,16 @@
       ],
       "types": [
         "american_restaurant",
-        "catering_service",
         "brunch_restaurant",
-        "food_delivery",
+        "catering_service",
         "bakery",
         "food_store",
+        "food_delivery",
         "store",
         "service",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.pollyspies.com/"
@@ -122445,13 +122650,13 @@
       "specials_pages": [],
       "types": [
         "chicken_restaurant",
-        "seafood_restaurant",
-        "fast_food_restaurant",
         "cajun_restaurant",
+        "fast_food_restaurant",
         "american_restaurant",
+        "seafood_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.popeyes.com/store-locator/store/restaurant_85229"
@@ -123162,7 +123367,50 @@
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=5514765630199896112&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {},
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ]
+      },
       "latitude": 33.7159462,
       "longitude": -118.00401579999999,
       "name": "Prime Pizza",
@@ -123742,15 +123990,15 @@
       "specials_pages": [],
       "types": [
         "acai_shop",
-        "ice_cream_shop",
         "brazilian_restaurant",
+        "ice_cream_shop",
         "dessert_shop",
         "confectionery",
-        "food_store",
         "restaurant",
+        "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://purbowls.com/locations/huntington-beach/"
@@ -124288,8 +124536,8 @@
           }
         ]
       },
-      "latitude": 33.6765809,
-      "longitude": -117.9868821,
+      "latitude": 33.6765537,
+      "longitude": -117.9866781,
       "name": "Que Vida Tacos Huntington Beach",
       "phone": "(714) 274-9955",
       "place_id": "ChIJ7ZDTACkh3YAR0uL72ZUUkJQ",
@@ -124299,17 +124547,17 @@
       "specials_pages": [],
       "types": [
         "mexican_restaurant",
-        "brunch_restaurant",
-        "cocktail_bar",
-        "breakfast_restaurant",
-        "fast_food_restaurant",
-        "vegetarian_restaurant",
-        "tex_mex_restaurant",
-        "burrito_restaurant",
         "taco_restaurant",
-        "american_restaurant",
-        "bar",
+        "fast_food_restaurant",
+        "cocktail_bar",
+        "brunch_restaurant",
+        "tex_mex_restaurant",
         "family_restaurant",
+        "vegetarian_restaurant",
+        "american_restaurant",
+        "breakfast_restaurant",
+        "burrito_restaurant",
+        "bar",
         "restaurant",
         "food",
         "point_of_interest",
@@ -125749,9 +125997,9 @@
       ],
       "types": [
         "mexican_restaurant",
-        "beer_garden",
-        "breakfast_restaurant",
         "taco_restaurant",
+        "breakfast_restaurant",
+        "beer_garden",
         "bar",
         "restaurant",
         "food",
@@ -125988,9 +126236,9 @@
         "coffee_shop",
         "cafe",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "http://reborncoffee.com/"
@@ -126261,10 +126509,10 @@
       ],
       "types": [
         "american_restaurant",
+        "wine_bar",
+        "gastropub",
         "brunch_restaurant",
         "cocktail_bar",
-        "gastropub",
-        "wine_bar",
         "bar",
         "restaurant",
         "food",
@@ -127213,14 +127461,14 @@
       "types": [
         "pizza_restaurant",
         "brewpub",
-        "brewery",
         "pub",
-        "bar",
+        "brewery",
         "manufacturer",
+        "bar",
         "service",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.riip.com/locations/pizzeria-pch-location?utm_source=googlemybusiness&utm_medium=organic&utm_campaign=googlemybusiness"
@@ -127293,14 +127541,14 @@
       "types": [
         "pizza_restaurant",
         "brewpub",
-        "pub",
         "brewery",
+        "pub",
         "bar",
-        "manufacturer",
         "restaurant",
+        "manufacturer",
         "food",
-        "point_of_interest",
         "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.riip.com/locations/pizzeria-south-hb-location?utm_source=googlemybusiness&utm_medium=organic&utm_campaign=googlemybusiness"
@@ -127753,8 +128001,8 @@
       "types": [
         "bar_and_grill",
         "peruvian_restaurant",
-        "seafood_restaurant",
         "sushi_restaurant",
+        "seafood_restaurant",
         "japanese_restaurant",
         "bar",
         "restaurant",
@@ -128773,16 +129021,16 @@
       ],
       "types": [
         "pizza_restaurant",
-        "chicken_wings_restaurant",
-        "salad_shop",
-        "pizza_delivery",
         "fast_food_restaurant",
-        "buffet_restaurant",
-        "catering_service",
+        "pizza_delivery",
+        "family_restaurant",
         "meal_takeaway",
         "meal_delivery",
+        "salad_shop",
+        "chicken_wings_restaurant",
+        "buffet_restaurant",
+        "catering_service",
         "food_delivery",
-        "family_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -128800,43 +129048,43 @@
         "friday": [
           {
             "close": "22:00",
-            "open": "10:30"
+            "open": "11:00"
           }
         ],
         "monday": [
           {
             "close": "21:00",
-            "open": "10:30"
+            "open": "11:00"
           }
         ],
         "saturday": [
           {
             "close": "22:00",
-            "open": "10:30"
+            "open": "11:00"
           }
         ],
         "sunday": [
           {
             "close": "21:00",
-            "open": "10:30"
+            "open": "11:00"
           }
         ],
         "thursday": [
           {
             "close": "21:00",
-            "open": "10:30"
+            "open": "11:00"
           }
         ],
         "tuesday": [
           {
             "close": "21:00",
-            "open": "10:30"
+            "open": "11:00"
           }
         ],
         "wednesday": [
           {
             "close": "21:00",
-            "open": "10:30"
+            "open": "11:00"
           }
         ]
       },
@@ -128858,16 +129106,16 @@
       ],
       "types": [
         "pizza_restaurant",
-        "chicken_wings_restaurant",
-        "salad_shop",
-        "pizza_delivery",
         "fast_food_restaurant",
-        "buffet_restaurant",
-        "catering_service",
+        "pizza_delivery",
+        "family_restaurant",
         "meal_takeaway",
         "meal_delivery",
+        "salad_shop",
+        "chicken_wings_restaurant",
+        "buffet_restaurant",
+        "catering_service",
         "food_delivery",
-        "family_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -129259,17 +129507,17 @@
       ],
       "types": [
         "mexican_restaurant",
-        "burrito_restaurant",
-        "seafood_restaurant",
-        "catering_service",
         "taco_restaurant",
-        "meal_takeaway",
-        "food_delivery",
+        "seafood_restaurant",
         "family_restaurant",
+        "meal_takeaway",
+        "catering_service",
+        "food_delivery",
+        "burrito_restaurant",
         "restaurant",
         "food",
-        "point_of_interest",
         "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.rubios.com/restaurant-locations/california/huntington-beach-goldenwest"
@@ -130660,37 +130908,37 @@
       "hours": {
         "friday": [
           {
-            "close": "22:00",
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:00",
             "open": "11:00"
           }
         ],
         "saturday": [
           {
-            "close": "22:00",
-            "open": "11:00"
-          }
-        ],
-        "sunday": [
-          {
-            "close": "19:00",
+            "close": "21:00",
             "open": "11:00"
           }
         ],
         "thursday": [
           {
-            "close": "21:00",
+            "close": "20:00",
             "open": "11:00"
           }
         ],
         "tuesday": [
           {
-            "close": "21:00",
+            "close": "20:00",
             "open": "11:00"
           }
         ],
         "wednesday": [
           {
-            "close": "21:00",
+            "close": "20:00",
             "open": "11:00"
           }
         ]
@@ -130706,8 +130954,8 @@
       "specials_pages": [],
       "types": [
         "persian_restaurant",
-        "mediterranean_restaurant",
         "kebab_shop",
+        "mediterranean_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -130772,7 +131020,7 @@
         ],
         "sunday": [
           {
-            "close": "19:40",
+            "close": "20:00",
             "open": "11:00"
           }
         ],
@@ -130800,22 +131048,22 @@
       "specials_pages": [],
       "types": [
         "vietnamese_restaurant",
-        "tea_store",
         "asian_fusion_restaurant",
         "fusion_restaurant",
         "asian_restaurant",
-        "vegetarian_restaurant",
-        "catering_service",
         "noodle_shop",
-        "sandwich_shop",
+        "catering_service",
         "tea_house",
+        "tea_store",
+        "vegetarian_restaurant",
+        "sandwich_shop",
         "food_delivery",
         "food_store",
         "restaurant",
         "food",
+        "service",
         "store",
         "point_of_interest",
-        "service",
         "establishment"
       ],
       "website_url": "https://saigondistrict.com/?utm_source=google"
@@ -131083,7 +131331,7 @@
         "sunday": [
           {
             "close": "23:00",
-            "open": "09:30"
+            "open": "09:45"
           }
         ],
         "thursday": [
@@ -131107,7 +131355,7 @@
       },
       "latitude": 33.71439,
       "longitude": -118.02509599999999,
-      "name": "Salty Paws Cantina",
+      "name": "Salty Paws Cantina Sport's Bar",
       "phone": "(714) 846-5700",
       "place_id": "ChIJX9PJ7tMl3YARew5pvFvDBVE",
       "primary_type": "sports_bar",
@@ -131147,10 +131395,10 @@
       ],
       "types": [
         "sports_bar",
-        "hot_dog_restaurant",
         "pizza_restaurant",
-        "sandwich_shop",
+        "hot_dog_restaurant",
         "family_restaurant",
+        "sandwich_shop",
         "bar",
         "american_restaurant",
         "restaurant",
@@ -131745,9 +131993,9 @@
       "specials_pages": [],
       "types": [
         "american_restaurant",
-        "bar_and_grill",
         "seafood_restaurant",
         "sports_bar",
+        "bar_and_grill",
         "bar",
         "restaurant",
         "food",
@@ -131816,8 +132064,8 @@
       "specials_pages": [],
       "types": [
         "sushi_restaurant",
-        "japanese_restaurant",
         "meal_takeaway",
+        "japanese_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -132037,10 +132285,10 @@
       "types": [
         "restaurant",
         "barbecue_restaurant",
-        "catering_service",
         "sandwich_shop",
-        "food_delivery",
         "american_restaurant",
+        "catering_service",
+        "food_delivery",
         "food",
         "point_of_interest",
         "service",
@@ -133131,8 +133379,8 @@
         "bar",
         "event_venue",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.sealegsatthebeach.com/"
@@ -133177,13 +133425,13 @@
         "beer_garden",
         "hamburger_restaurant",
         "live_music_venue",
-        "bar",
         "american_restaurant",
-        "event_venue",
         "store",
+        "bar",
+        "event_venue",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://seasaltatthebeach.com/"
@@ -133321,19 +133569,19 @@
         "thursday": [
           {
             "close": "21:00",
-            "open": "16:30"
+            "open": "17:00"
           }
         ],
         "tuesday": [
           {
             "close": "20:30",
-            "open": "16:30"
+            "open": "17:00"
           }
         ],
         "wednesday": [
           {
             "close": "20:30",
-            "open": "16:30"
+            "open": "17:00"
           }
         ]
       },
@@ -134658,8 +134906,9 @@
       "specials_pages": [],
       "types": [
         "hamburger_restaurant",
-        "chicken_restaurant",
         "fast_food_restaurant",
+        "dessert_restaurant",
+        "chicken_restaurant",
         "meal_takeaway",
         "american_restaurant",
         "restaurant",
@@ -135269,8 +135518,8 @@
       ],
       "types": [
         "japanese_restaurant",
-        "sushi_restaurant",
         "asian_restaurant",
+        "sushi_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -136002,8 +136251,8 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.hyatt.com/en-US/hotel/california/hyatt-regency-huntington-beach-resort-and-spa/hunrh"
@@ -136171,8 +136420,6 @@
       "phone": "(949) 870-5006",
       "place_id": "ChIJ_____7sl3YARB6PTw4YPEqY",
       "primary_type": "restaurant",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "restaurant",
@@ -136180,7 +136427,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "http://silkcateringcuisine.com/"
+      "website_url": ""
     },
     {
       "address": "19690 Beach Blvd, Huntington Beach, CA 92648, USA",
@@ -136323,12 +136570,12 @@
       ],
       "types": [
         "pub",
-        "hamburger_restaurant",
         "lounge_bar",
-        "night_club",
         "taco_restaurant",
-        "american_restaurant",
+        "hamburger_restaurant",
+        "night_club",
         "bar",
+        "american_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -137106,8 +137353,8 @@
       "types": [
         "family_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -137128,8 +137375,8 @@
       "types": [
         "barbecue_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -138003,8 +138250,8 @@
         "cafe",
         "coffee_shop",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -138882,13 +139129,13 @@
       "types": [
         "wine_bar",
         "liquor_store",
-        "market",
         "bar",
+        "market",
         "wholesaler",
-        "food",
-        "store",
-        "point_of_interest",
         "service",
+        "store",
+        "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -139023,10 +139270,10 @@
       "specials_pages": [],
       "types": [
         "cafe",
-        "brunch_restaurant",
-        "breakfast_restaurant",
-        "hamburger_restaurant",
         "fast_food_restaurant",
+        "brunch_restaurant",
+        "hamburger_restaurant",
+        "breakfast_restaurant",
         "burrito_restaurant",
         "american_restaurant",
         "restaurant",
@@ -139539,23 +139786,21 @@
       "phone": "(714) 377-7155",
       "place_id": "ChIJaxh4NSgh3YARfjlI3WP8j40",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
         "internet_cafe",
-        "breakfast_restaurant",
         "cafe",
+        "breakfast_restaurant",
         "food_store",
+        "store",
         "restaurant",
         "food",
         "point_of_interest",
         "service",
-        "store",
         "establishment"
       ],
-      "website_url": "https://www.starbucks.com/store-locator/store/1025178"
+      "website_url": "https://www.starbucks.com/stores/8822-292098/ca/huntington-beach/20100-magnolia-st-suite-101-huntington-beach"
     },
     {
       "address": "2096 Harbor Blvd, Costa Mesa, CA 92627, USA",
@@ -139940,23 +140185,21 @@
       "phone": "(714) 375-9389",
       "place_id": "ChIJ3yY7Z0kl3YARNvzsr-v1X8w",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
-        "breakfast_restaurant",
         "internet_cafe",
         "cafe",
-        "food_store",
+        "breakfast_restaurant",
         "service",
         "restaurant",
+        "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
-      "website_url": "https://www.starbucks.com/store-locator/store/1024851"
+      "website_url": "https://www.starbucks.com/stores/662-280067/ca/huntington-beach/6100-warner-ave-unit-101-huntington-beach"
     },
     {
       "address": "Target, 12300 Seal Beach Blvd #1328, Seal Beach, CA 90740, USA",
@@ -140037,8 +140280,6 @@
       "phone": "(714) 962-3478",
       "place_id": "ChIJUwu0usYg3YAR8Oz2sebWjSA",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
@@ -140049,11 +140290,11 @@
         "store",
         "service",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://www.starbucks.com/store-locator/store/17222/"
+      "website_url": "https://www.starbucks.com/stores/8705-94274/ca/huntington-beach/10001-adams-avenue-huntington-beach"
     },
     {
       "address": "11001 Chapman Ave A, Garden Grove, CA 92840, USA",
@@ -141232,6 +141473,77 @@
       "website_url": "https://www.starbucks.com/store-locator/store/1005311/"
     },
     {
+      "address": "16470 Pacific Coast Hwy, Huntington Beach, CA 92649, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Huntington Beach",
+      "google_maps_url": "https://maps.google.com/?cid=10844944271397601492&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "20:00",
+            "open": "04:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:00",
+            "open": "04:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:00",
+            "open": "04:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:00",
+            "open": "04:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:00",
+            "open": "04:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:00",
+            "open": "04:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:00",
+            "open": "04:30"
+          }
+        ]
+      },
+      "latitude": 33.72329,
+      "longitude": -118.07566999999999,
+      "name": "Starbucks Coffee Company",
+      "phone": "(562) 592-1789",
+      "place_id": "ChIJb-AHQ3Il3YAR1MCPGVv7gJY",
+      "primary_type": "coffee_shop",
+      "specials_pages": [],
+      "types": [
+        "coffee_shop",
+        "internet_cafe",
+        "breakfast_restaurant",
+        "cafe",
+        "food_store",
+        "restaurant",
+        "food",
+        "service",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.starbucks.com/stores/5872-28807/ca/huntington-beach/16470-pacific-coast-hwy-huntington-beach"
+    },
+    {
       "address": "16471 Bolsa Chica St, Huntington Beach, CA 92649, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -141286,8 +141598,6 @@
       "phone": "(714) 840-9676",
       "place_id": "ChIJAyLGq8Al3YAR5FTEb4IA870",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
@@ -141297,12 +141607,12 @@
         "food_store",
         "restaurant",
         "food",
+        "service",
         "store",
         "point_of_interest",
-        "service",
         "establishment"
       ],
-      "website_url": "https://www.starbucks.com/store-locator/store/8146/"
+      "website_url": "https://www.starbucks.com/stores/9289-95415/ca/huntington-beach/16471-bolsa-chica-street-huntington-beach"
     },
     {
       "address": "16920 Goldenwest St, Huntington Beach, CA 92647, USA",
@@ -141324,7 +141634,7 @@
         ],
         "saturday": [
           {
-            "close": "22:00",
+            "close": "21:30",
             "open": "04:30"
           }
         ],
@@ -141359,23 +141669,21 @@
       "phone": "(714) 907-0074",
       "place_id": "ChIJA18ExXAn3YARfy3Y6hYwQNg",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
         "internet_cafe",
-        "breakfast_restaurant",
         "cafe",
+        "breakfast_restaurant",
         "food_store",
+        "store",
+        "service",
         "restaurant",
         "food",
         "point_of_interest",
-        "service",
-        "store",
         "establishment"
       ],
-      "website_url": "https://www.starbucks.ca/store-locator/store/1037830/goldenwest-warner-16920-goldenwest-st-huntington-beach-ca-92647-us"
+      "website_url": "https://www.starbucks.com/stores/67194-298315/ca/huntington-beach/16920-goldenwest-st-huntington-beach"
     },
     {
       "address": "1702 N Bristol St, Santa Ana, CA 92706, USA",
@@ -141522,7 +141830,7 @@
       "website_url": "https://www.starbucks.com/store-locator/store/15443/"
     },
     {
-      "address": "18922 Beach Blvd, Huntington Beach, CA 92648, USA",
+      "address": "18922 Beach Blvd #101, Huntington Beach, CA 92648, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=9593563929649351838&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
@@ -141576,8 +141884,6 @@
       "phone": "(714) 968-8324",
       "place_id": "ChIJ5fikOc8m3YARngzArJAvI4U",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
@@ -141588,11 +141894,11 @@
         "store",
         "service",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://www.starbucks.com/store-locator/store/10573/"
+      "website_url": "https://www.starbucks.com/stores/11230-102881/ca/huntington-beach/18922-beach-blvd-101-huntington-beach"
     },
     {
       "address": "19041 Beach Blvd, Huntington Beach, CA 92648, USA",
@@ -141649,19 +141955,17 @@
       "phone": "(714) 274-6902",
       "place_id": "ChIJ5fHF80Mn3YAROhZD80ypo18",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
         "cafe",
         "food_store",
         "store",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://www.starbucks.com/store-locator"
+      "website_url": "https://www.starbucks.com/stores/68697-301389/ca/huntington-beach/19041-beach-blvd-huntington-beach"
     },
     {
       "address": "19640 Beach Blvd, Huntington Beach, CA 92648, USA",
@@ -141718,19 +142022,17 @@
       "phone": "(714) 964-7979",
       "place_id": "ChIJwRmDBjMh3YARvERwMFMKsQE",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
         "cafe",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://www.starbucks.com/store-locator/store/11501"
+      "website_url": "https://www.starbucks.com/stores/73536-53359/ca/huntington-beach/19640-beach-blvd-huntington-beach"
     },
     {
       "address": "200 Westminster Mall, Westminster, CA 92683, USA",
@@ -141927,23 +142229,21 @@
       "phone": "(714) 378-1040",
       "place_id": "ChIJM9jQj_Mh3YARLXpWtXsmeX8",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
-        "breakfast_restaurant",
         "internet_cafe",
+        "breakfast_restaurant",
         "cafe",
-        "food_store",
-        "store",
-        "service",
         "restaurant",
-        "point_of_interest",
+        "service",
+        "food_store",
         "food",
+        "store",
+        "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://www.starbucks.com/store-locator/store/1027163"
+      "website_url": "https://www.starbucks.com/stores/58945-292199/ca/huntington-beach/21532-brookhurst-st-huntington-beach"
     },
     {
       "address": "2303 S Bristol St, Santa Ana, CA 92704, USA",
@@ -143022,22 +143322,20 @@
       "phone": "(714) 846-6356",
       "place_id": "ChIJ2f3oxd0l3YARCf29Ns0eF20",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
         "cafe",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://www.starbucks.com/store-locator/store/9407"
+      "website_url": "https://www.starbucks.com/stores/74691-91323/ca/huntington-beach/5922-edinger-ave-huntington-beach"
     },
     {
-      "address": "7101 Yorktown Ave, Huntington Beach, CA 92648, USA",
+      "address": "7101 Yorktown Ave #104, Huntington Beach, CA 92648, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=13739050105152169902&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
@@ -143091,23 +143389,21 @@
       "phone": "(714) 374-3325",
       "place_id": "ChIJvaPYzbMm3YARrmfjLEfpqr4",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
         "internet_cafe",
-        "breakfast_restaurant",
         "cafe",
-        "food_store",
+        "breakfast_restaurant",
         "restaurant",
+        "food_store",
         "food",
         "store",
-        "point_of_interest",
         "service",
+        "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://www.starbucks.com/store-locator/store/15449/"
+      "website_url": "https://www.starbucks.com/stores/5807-5544/ca/huntington-beach/7101-yorktown-104-huntington-beach"
     },
     {
       "address": "721 S Harbor Blvd, Santa Ana, CA 92704, USA",
@@ -143235,19 +143531,17 @@
       "phone": "(714) 960-4747",
       "place_id": "ChIJP8d6Fh4h3YARPvp98mA0SSw",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
         "cafe",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
-      "website_url": "https://www.starbucks.com/store-locator/store/15042"
+      "website_url": "https://www.starbucks.com/stores/74595-86102/ca/huntington-beach/8891-atlanta-ave-huntington-beach"
     },
     {
       "address": "901 S Coast Dr, Costa Mesa, CA 92626, USA",
@@ -143450,19 +143744,17 @@
       "phone": "(714) 849-1814",
       "place_id": "ChIJnY2jjMMg3YARafTCs5yNtrs",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
         "cafe",
         "food_store",
         "store",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://www.starbucks.com/store-locator/store/9476"
+      "website_url": "https://www.starbucks.com/stores/76447-97175/ca/huntington-beach/9882-adams-ave-huntington-beach"
     },
     {
       "address": "Bristol Plaza, 3345 S Bristol St, Santa Ana, CA 92704, USA",
@@ -143824,79 +144116,6 @@
         "establishment"
       ],
       "website_url": "https://www.starbucks.com/store-locator/store/18258/"
-    },
-    {
-      "address": "Peter's Landing Retail Center, 16470 Pacific Coast Hwy, Huntington Beach, CA 92649, USA",
-      "business_status": "OPERATIONAL",
-      "city": "Huntington Beach",
-      "google_maps_url": "https://maps.google.com/?cid=10844944271397601492&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {
-        "friday": [
-          {
-            "close": "20:00",
-            "open": "04:30"
-          }
-        ],
-        "monday": [
-          {
-            "close": "20:00",
-            "open": "04:30"
-          }
-        ],
-        "saturday": [
-          {
-            "close": "20:00",
-            "open": "04:30"
-          }
-        ],
-        "sunday": [
-          {
-            "close": "20:00",
-            "open": "04:30"
-          }
-        ],
-        "thursday": [
-          {
-            "close": "20:00",
-            "open": "04:30"
-          }
-        ],
-        "tuesday": [
-          {
-            "close": "20:00",
-            "open": "04:30"
-          }
-        ],
-        "wednesday": [
-          {
-            "close": "20:00",
-            "open": "04:30"
-          }
-        ]
-      },
-      "latitude": 33.72329,
-      "longitude": -118.07566999999999,
-      "name": "Starbucks Coffee Company",
-      "phone": "(562) 592-1789",
-      "place_id": "ChIJb-AHQ3Il3YAR1MCPGVv7gJY",
-      "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
-      "specials_discovery_version": 4,
-      "specials_pages": [],
-      "types": [
-        "coffee_shop",
-        "internet_cafe",
-        "breakfast_restaurant",
-        "cafe",
-        "food_store",
-        "restaurant",
-        "food",
-        "point_of_interest",
-        "service",
-        "store",
-        "establishment"
-      ],
-      "website_url": "https://www.starbucks.com/store-locator/store/14082/"
     },
     {
       "address": "Promenade, 2701 N Bristol St, Santa Ana, CA 92706, USA",
@@ -144305,13 +144524,13 @@
         "coffee_shop",
         "coffee_stand",
         "brunch_restaurant",
-        "breakfast_restaurant",
-        "cafe",
         "bakery",
+        "cafe",
+        "breakfast_restaurant",
         "food_store",
+        "store",
         "restaurant",
         "food",
-        "store",
         "point_of_interest",
         "establishment"
       ],
@@ -144587,12 +144806,12 @@
       ],
       "types": [
         "restaurant",
+        "pizza_restaurant",
         "brunch_restaurant",
         "hamburger_restaurant",
         "sports_bar",
-        "pizza_restaurant",
-        "american_restaurant",
         "bar",
+        "american_restaurant",
         "food",
         "point_of_interest",
         "establishment"
@@ -144628,37 +144847,37 @@
       "hours": {
         "friday": [
           {
-            "close": "21:00",
+            "close": "20:30",
             "open": "11:00"
           }
         ],
         "monday": [
           {
-            "close": "20:00",
-            "open": "12:00"
+            "close": "19:30",
+            "open": "15:00"
           }
         ],
         "saturday": [
           {
-            "close": "21:00",
+            "close": "20:30",
             "open": "11:00"
           }
         ],
         "sunday": [
           {
-            "close": "20:00",
+            "close": "19:00",
             "open": "11:00"
           }
         ],
         "thursday": [
           {
-            "close": "20:00",
+            "close": "19:30",
             "open": "11:00"
           }
         ],
         "tuesday": [
           {
-            "close": "20:00",
+            "close": "19:30",
             "open": "12:00"
           }
         ],
@@ -144693,8 +144912,8 @@
         "italian_restaurant",
         "european_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.stoneyspizzamenu.com/"
@@ -144843,11 +145062,11 @@
       "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
+        "mediterranean_restaurant",
+        "middle_eastern_restaurant",
         "dessert_restaurant",
         "vegan_restaurant",
         "vegetarian_restaurant",
-        "mediterranean_restaurant",
-        "middle_eastern_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -146071,12 +146290,12 @@
         "sandwich_shop",
         "fast_food_restaurant",
         "catering_service",
-        "meal_takeaway",
         "food_delivery",
+        "meal_takeaway",
         "restaurant",
+        "service",
         "food",
         "point_of_interest",
-        "service",
         "establishment"
       ],
       "website_url": "https://restaurants.subway.com/united-states/ca/huntington-beach/16055-bolsa-chica-street?utm_source=yxt-goog&utm_medium=local&utm_term=acq&utm_content=38347&utm_campaign=evergreen-2020&y_source=1_MTQ5MDk1NDYtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
@@ -146170,10 +146389,10 @@
       "specials_pages": [],
       "types": [
         "sandwich_shop",
-        "catering_service",
         "fast_food_restaurant",
-        "food_delivery",
+        "catering_service",
         "meal_takeaway",
+        "food_delivery",
         "service",
         "restaurant",
         "food",
@@ -146490,12 +146709,12 @@
         "sandwich_shop",
         "fast_food_restaurant",
         "catering_service",
-        "meal_takeaway",
         "food_delivery",
+        "meal_takeaway",
         "restaurant",
         "food",
-        "point_of_interest",
         "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://restaurants.subway.com/united-states/ca/huntington-beach/19011-magnolia-ave?utm_source=yxt-goog&utm_medium=local&utm_term=acq&utm_content=29954&utm_campaign=evergreen-2020&y_source=1_MTQ4OTUwNTMtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
@@ -146558,17 +146777,17 @@
       "specials_pages": [],
       "types": [
         "sandwich_shop",
-        "catering_service",
         "deli",
-        "meal_takeaway",
-        "food_delivery",
         "fast_food_restaurant",
+        "catering_service",
+        "meal_takeaway",
         "food_store",
+        "food_delivery",
         "store",
         "service",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -147428,13 +147647,13 @@
       "types": [
         "sandwich_shop",
         "catering_service",
-        "meal_takeaway",
         "food_delivery",
         "fast_food_restaurant",
+        "meal_takeaway",
         "service",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://restaurants.subway.com/united-states/ca/huntington-beach/3801-warner-ave?utm_source=yxt-goog&utm_medium=local&utm_term=acq&utm_content=17792&utm_campaign=evergreen-2020&y_source=1_MTQ5MTEzNzYtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
@@ -147693,10 +147912,10 @@
       "specials_pages": [],
       "types": [
         "sandwich_shop",
-        "catering_service",
         "fast_food_restaurant",
-        "food_delivery",
         "meal_takeaway",
+        "catering_service",
+        "food_delivery",
         "service",
         "restaurant",
         "food",
@@ -147767,12 +147986,12 @@
         "sandwich_shop",
         "fast_food_restaurant",
         "catering_service",
-        "meal_takeaway",
         "food_delivery",
+        "meal_takeaway",
         "restaurant",
         "food",
-        "point_of_interest",
         "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://restaurants.subway.com/united-states/ca/huntington-beach/6490-edinger-ave?utm_source=yxt-goog&utm_medium=local&utm_term=acq&utm_content=2288&utm_campaign=evergreen-2020&y_source=1_MTQ5MTA5NTgtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
@@ -147792,14 +148011,14 @@
       "specials_pages": [],
       "types": [
         "sandwich_shop",
-        "fast_food_restaurant",
         "catering_service",
-        "meal_takeaway",
         "food_delivery",
+        "fast_food_restaurant",
+        "meal_takeaway",
+        "service",
         "restaurant",
         "food",
         "point_of_interest",
-        "service",
         "establishment"
       ],
       "website_url": "https://restaurants.subway.com/united-states/ca/huntington-beach/6918-warner-ave?utm_source=yxt-goog&utm_medium=local&utm_term=acq&utm_content=3654&utm_campaign=evergreen-2020&y_source=1_MTQ5MDE1MDctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
@@ -148079,8 +148298,8 @@
       "types": [
         "sandwich_shop",
         "fast_food_restaurant",
-        "catering_service",
         "meal_takeaway",
+        "catering_service",
         "food_delivery",
         "restaurant",
         "food",
@@ -148098,19 +148317,19 @@
       "hours": {
         "friday": [
           {
-            "close": "20:00",
+            "close": "19:00",
             "open": "09:00"
           }
         ],
         "monday": [
           {
-            "close": "20:00",
-            "open": "09:00"
+            "close": "19:00",
+            "open": "08:00"
           }
         ],
         "saturday": [
           {
-            "close": "07:00",
+            "close": "06:00",
             "open": "09:00"
           }
         ],
@@ -148122,19 +148341,19 @@
         ],
         "thursday": [
           {
-            "close": "20:00",
+            "close": "19:00",
             "open": "08:00"
           }
         ],
         "tuesday": [
           {
-            "close": "20:00",
+            "close": "19:00",
             "open": "08:00"
           }
         ],
         "wednesday": [
           {
-            "close": "20:00",
+            "close": "19:00",
             "open": "08:00"
           }
         ]
@@ -148150,10 +148369,10 @@
       "specials_pages": [],
       "types": [
         "sandwich_shop",
-        "catering_service",
         "fast_food_restaurant",
-        "food_delivery",
+        "catering_service",
         "meal_takeaway",
+        "food_delivery",
         "service",
         "restaurant",
         "food",
@@ -148430,22 +148649,23 @@
       "latitude": 33.7127403,
       "longitude": -118.0638439,
       "name": "Succulent Coffee Roasters",
-      "phone": "(562) 357-4170",
+      "phone": "(909) 718-4539",
       "place_id": "ChIJ2RtEbgAl3YARNx0HsPJIJBs",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
+        "coffee_roastery",
         "cafe",
+        "breakfast_restaurant",
         "food_store",
         "store",
-        "point_of_interest",
+        "restaurant",
         "food",
+        "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://succulentcoffeeroasters.com/"
+      "website_url": "https://succulentcoffeeroasters.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp"
     },
     {
       "address": "12792 Brookhurst St, Garden Grove, CA 92840, USA",
@@ -149181,8 +149401,8 @@
       "types": [
         "mexican_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://supermex.com/"
@@ -149249,10 +149469,10 @@
         "mexican_restaurant",
         "catering_service",
         "food_delivery",
+        "service",
         "restaurant",
         "food",
         "point_of_interest",
-        "service",
         "establishment"
       ],
       "website_url": "https://www.supermex.com/catering"
@@ -149462,8 +149682,8 @@
         "donut_shop",
         "bakery",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -150748,8 +150968,8 @@
         "cafe",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.sweetelleonline.com/?location=11eb788443dd7090b3cd0cc47a2b63e4#57"
@@ -150989,9 +151209,9 @@
         "donut_shop",
         "bakery",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": ""
@@ -151128,11 +151348,11 @@
         "chocolate_shop",
         "candy_store",
         "dessert_shop",
-        "bakery",
         "confectionery",
+        "bakery",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -152074,12 +152294,6 @@
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=17261011785081287015&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
       "hours": {
-        "friday": [
-          {
-            "close": "04:00",
-            "open": "09:00"
-          }
-        ],
         "monday": [
           {
             "close": "03:00",
@@ -152135,14 +152349,14 @@
       ],
       "types": [
         "fast_food_restaurant",
-        "breakfast_restaurant",
-        "vegetarian_restaurant",
-        "tex_mex_restaurant",
-        "burrito_restaurant",
         "taco_restaurant",
         "mexican_restaurant",
-        "meal_takeaway",
+        "breakfast_restaurant",
+        "burrito_restaurant",
+        "vegetarian_restaurant",
+        "tex_mex_restaurant",
         "american_restaurant",
+        "meal_takeaway",
         "restaurant",
         "food",
         "point_of_interest",
@@ -152156,45 +152370,39 @@
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=1509792479050440715&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
       "hours": {
-        "friday": [
-          {
-            "close": "03:30",
-            "open": "09:00"
-          }
-        ],
         "monday": [
           {
-            "close": "01:30",
+            "close": "02:30",
             "open": "09:00"
           }
         ],
         "saturday": [
           {
-            "close": "03:30",
+            "close": "04:30",
             "open": "09:00"
           }
         ],
         "sunday": [
           {
-            "close": "01:30",
+            "close": "02:30",
             "open": "09:00"
           }
         ],
         "thursday": [
           {
-            "close": "01:30",
+            "close": "05:00",
             "open": "09:00"
           }
         ],
         "tuesday": [
           {
-            "close": "01:30",
+            "close": "02:30",
             "open": "09:00"
           }
         ],
         "wednesday": [
           {
-            "close": "01:30",
+            "close": "02:30",
             "open": "09:00"
           }
         ]
@@ -152219,8 +152427,8 @@
         "fast_food_restaurant",
         "burrito_restaurant",
         "taco_restaurant",
-        "mexican_restaurant",
         "meal_takeaway",
+        "mexican_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -152302,12 +152510,6 @@
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=15563038828543356456&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
       "hours": {
-        "friday": [
-          {
-            "close": "05:00",
-            "open": "09:00"
-          }
-        ],
         "monday": [
           {
             "close": "04:00",
@@ -152366,12 +152568,12 @@
         "tex_mex_restaurant",
         "breakfast_restaurant",
         "vegetarian_restaurant",
-        "meal_takeaway",
         "mexican_restaurant",
+        "meal_takeaway",
         "american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://locations.tacobell.com/ca/huntington-beach/19002-beach-blvd.html?utm_source=yext&utm_campaign=googlelistings&utm_medium=referral&utm_term=028708&utm_content=website&y_source=1_NjE0NTU2Ni03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
@@ -152382,12 +152584,6 @@
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=5466771088419721842&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
       "hours": {
-        "friday": [
-          {
-            "close": "03:00",
-            "open": "08:00"
-          }
-        ],
         "monday": [
           {
             "close": "01:00",
@@ -152443,12 +152639,12 @@
       ],
       "types": [
         "fast_food_restaurant",
-        "tex_mex_restaurant",
-        "burrito_restaurant",
         "taco_restaurant",
         "mexican_restaurant",
-        "meal_takeaway",
+        "burrito_restaurant",
+        "tex_mex_restaurant",
         "american_restaurant",
+        "meal_takeaway",
         "restaurant",
         "food",
         "point_of_interest",
@@ -152904,12 +153100,6 @@
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=12342472522003330195&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
       "hours": {
-        "friday": [
-          {
-            "close": "02:00",
-            "open": "08:00"
-          }
-        ],
         "monday": [
           {
             "close": "01:00",
@@ -152919,7 +153109,7 @@
         "saturday": [
           {
             "close": "02:00",
-            "open": "08:00"
+            "open": "11:00"
           }
         ],
         "sunday": [
@@ -152930,7 +153120,7 @@
         ],
         "thursday": [
           {
-            "close": "01:00",
+            "close": "22:00",
             "open": "08:00"
           }
         ],
@@ -152965,12 +153155,12 @@
       ],
       "types": [
         "fast_food_restaurant",
-        "tex_mex_restaurant",
-        "burrito_restaurant",
         "taco_restaurant",
         "mexican_restaurant",
+        "tex_mex_restaurant",
         "meal_takeaway",
         "american_restaurant",
+        "burrito_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -156168,8 +156358,8 @@
       "types": [
         "mexican_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://tacosmiranda.com/"
@@ -157354,8 +157544,8 @@
       "types": [
         "sushi_restaurant",
         "vegan_restaurant",
-        "vegetarian_restaurant",
         "ramen_restaurant",
+        "vegetarian_restaurant",
         "japanese_restaurant",
         "restaurant",
         "food",
@@ -159059,18 +159249,22 @@
       "phone": "(657) 204-9253",
       "place_id": "ChIJ81b08fMh3YAR9PDxCPV8E2A",
       "primary_type": "italian_restaurant",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "italian_restaurant",
+        "pizza_restaurant",
+        "catering_service",
+        "food_delivery",
         "european_restaurant",
+        "service",
         "restaurant",
+        "food_store",
+        "store",
         "food",
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "http://www.tasteofitalyristorantegroup.com/"
+      "website_url": "https://tasteofitalyristorantegroup.com/?utm_source=google"
     },
     {
       "address": "2525 Westminster Ave Ste H, Santa Ana, CA 92706, USA",
@@ -159699,14 +159893,14 @@
       ],
       "types": [
         "asian_fusion_restaurant",
-        "fusion_restaurant",
-        "asian_restaurant",
-        "catering_service",
         "chicken_restaurant",
         "noodle_shop",
-        "japanese_restaurant",
-        "food_delivery",
+        "asian_restaurant",
+        "fusion_restaurant",
         "korean_restaurant",
+        "japanese_restaurant",
+        "catering_service",
+        "food_delivery",
         "restaurant",
         "food",
         "point_of_interest",
@@ -159864,8 +160058,8 @@
         "coffee_shop",
         "cafe",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -160067,8 +160261,8 @@
       "specials_pages": [],
       "types": [
         "thai_restaurant",
-        "catering_service",
         "asian_restaurant",
+        "catering_service",
         "food_delivery",
         "service",
         "restaurant",
@@ -160942,43 +161136,43 @@
       "hours": {
         "friday": [
           {
-            "close": "18:06",
+            "close": "17:00",
             "open": "08:00"
           }
         ],
         "monday": [
           {
-            "close": "18:04",
+            "close": "17:00",
             "open": "08:00"
           }
         ],
         "saturday": [
           {
-            "close": "17:30",
+            "close": "17:00",
             "open": "08:00"
           }
         ],
         "sunday": [
           {
-            "close": "17:07",
+            "close": "17:00",
             "open": "08:00"
           }
         ],
         "thursday": [
           {
-            "close": "17:30",
+            "close": "17:00",
             "open": "08:00"
           }
         ],
         "tuesday": [
           {
-            "close": "18:05",
+            "close": "17:00",
             "open": "08:00"
           }
         ],
         "wednesday": [
           {
-            "close": "17:30",
+            "close": "17:00",
             "open": "08:00"
           }
         ]
@@ -160994,9 +161188,9 @@
       "specials_pages": [],
       "types": [
         "burrito_restaurant",
-        "breakfast_restaurant",
         "taco_restaurant",
         "mexican_restaurant",
+        "breakfast_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -161561,26 +161755,26 @@
       },
       "latitude": 33.680302,
       "longitude": -118.00515999999999,
-      "name": "The Black Trumpet Bistro Tapas & Wine Bar",
+      "name": "The Black Trumpet Bistro",
       "phone": "(714) 842-1122",
       "place_id": "ChIJXX9QwcMm3YARpaYOX9bwfhc",
-      "primary_type": "tapas_restaurant",
+      "primary_type": "mediterranean_restaurant",
       "specials_checked_at": "2026-11-19T22:24:26Z",
       "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
-        "tapas_restaurant",
-        "fine_dining_restaurant",
-        "cocktail_bar",
-        "vegetarian_restaurant",
-        "greek_restaurant",
         "mediterranean_restaurant",
+        "cocktail_bar",
+        "greek_restaurant",
+        "fine_dining_restaurant",
         "seafood_restaurant",
-        "italian_restaurant",
+        "vegetarian_restaurant",
         "wine_bar",
+        "tapas_restaurant",
         "spanish_restaurant",
-        "european_restaurant",
         "bar",
+        "italian_restaurant",
+        "european_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -162478,8 +162672,8 @@
         "cafe",
         "tea_house",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -162613,8 +162807,8 @@
       "specials_pages": [],
       "types": [
         "coffee_shop",
-        "cafe",
         "tea_house",
+        "cafe",
         "food_store",
         "food",
         "store",
@@ -162975,15 +163169,15 @@
       "specials_pages": [],
       "types": [
         "donut_shop",
+        "coffee_shop",
+        "bakery",
+        "cafe",
         "vegan_restaurant",
         "vegetarian_restaurant",
-        "coffee_shop",
-        "cafe",
-        "bakery",
         "food_store",
+        "store",
         "restaurant",
         "food",
-        "store",
         "point_of_interest",
         "establishment"
       ],
@@ -163049,8 +163243,8 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.thefeteerguymenu.com/?utm_source=gbp"
@@ -163074,8 +163268,8 @@
         "italian_restaurant",
         "european_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.thefightingitalian.com/"
@@ -163667,41 +163861,26 @@
       "phone": "(657) 204-9306",
       "place_id": "ChIJOTcapcAl3YARqcxlj71_XRk",
       "primary_type": "american_restaurant",
-      "specials_checked_at": "2026-11-19T22:24:26Z",
-      "specials_discovery_version": 4,
-      "specials_pages": [
-        {
-          "confidence": "high",
-          "discovered_via": "known_path",
-          "label": "Daily Specials",
-          "url": "https://www.thehangoutrestaurant.com/daily-specials"
-        },
-        {
-          "confidence": "high",
-          "discovered_via": "known_path",
-          "label": "Happy Hour",
-          "url": "https://www.thehangoutrestaurant.com/happy-hour"
-        }
-      ],
+      "specials_pages": [],
       "types": [
         "american_restaurant",
+        "hamburger_restaurant",
         "brunch_restaurant",
         "cocktail_bar",
-        "breakfast_restaurant",
+        "fish_and_chips_restaurant",
         "barbecue_restaurant",
-        "hamburger_restaurant",
+        "british_restaurant",
+        "breakfast_restaurant",
         "bar_and_grill",
         "seafood_restaurant",
-        "fish_and_chips_restaurant",
-        "british_restaurant",
-        "european_restaurant",
         "bar",
+        "european_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://www.thehangoutrestaurant.com/huntington-beach-restaurant#GMB-HB"
+      "website_url": "https://thehangoutrestaurant.com/"
     },
     {
       "address": "901 Ocean Ave, Seal Beach, CA 90740, USA",
@@ -163831,19 +164010,19 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "catering_service",
+        "sandwich_shop",
         "deli",
         "gift_shop",
-        "meal_delivery",
-        "sandwich_shop",
-        "food_delivery",
+        "catering_service",
         "american_restaurant",
         "grocery_store",
         "food_store",
+        "meal_delivery",
+        "food_delivery",
         "store",
         "service",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://honeybaked.com/stores/8906?utm_source=gmb&utm_medium=google&utm_campaign=honeybakedham_soci&utm_id=SOCi"
@@ -163953,8 +164132,8 @@
       "types": [
         "american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.thehbhouse.com/"
@@ -164590,10 +164769,10 @@
       "types": [
         "restaurant",
         "cocktail_bar",
-        "sports_bar",
         "live_music_venue",
-        "event_venue",
+        "sports_bar",
         "bar",
+        "event_venue",
         "food",
         "point_of_interest",
         "establishment"
@@ -165047,8 +165226,8 @@
         "brunch_restaurant",
         "american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.ophhuntingtonbeach.com/"
@@ -165597,8 +165776,8 @@
       "types": [
         "fast_food_restaurant",
         "hawaiian_restaurant",
-        "tea_house",
         "american_restaurant",
+        "tea_house",
         "restaurant",
         "food",
         "point_of_interest",
@@ -165942,20 +166121,20 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "pizza_delivery",
-        "catering_service",
         "pizza_restaurant",
-        "salad_shop",
+        "pizza_delivery",
+        "meal_takeaway",
         "meal_delivery",
+        "salad_shop",
+        "catering_service",
         "food_delivery",
         "dessert_shop",
         "confectionery",
-        "meal_takeaway",
         "food_store",
-        "service",
         "food",
-        "point_of_interest",
         "store",
+        "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.theriapizza.com/"
@@ -166075,7 +166254,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "https://www.instagram.com/thesandwhichboxhb/"
     },
     {
       "address": "2031 E 1st St a3, Santa Ana, CA 92705, USA",
@@ -166262,8 +166441,8 @@
       "types": [
         "bakery",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -166751,6 +166930,29 @@
         "establishment"
       ],
       "website_url": "http://thevintage8550.com/"
+    },
+    {
+      "address": "Huntington Beach, CA 92648, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Huntington Beach",
+      "google_maps_url": "https://maps.google.com/?cid=13991449761640471032&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.651352599999996,
+      "longitude": -117.9938524,
+      "name": "The Wave Beachside Bites",
+      "phone": "",
+      "place_id": "ChIJqR49XRMh3YAR-NlNp22dK8I",
+      "primary_type": "snack_bar",
+      "specials_pages": [],
+      "types": [
+        "snack_bar",
+        "meal_takeaway",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
     },
     {
       "address": "843 W 19th St, Costa Mesa, CA 92627, USA",
@@ -167387,8 +167589,8 @@
         "japanese_restaurant",
         "sushi_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://sites.google.com/view/three-monkies/home"
@@ -169477,12 +169679,12 @@
         "mexican_restaurant",
         "burrito_restaurant",
         "catering_service",
-        "taco_restaurant",
         "food_delivery",
+        "taco_restaurant",
+        "service",
         "restaurant",
         "food",
         "point_of_interest",
-        "service",
         "establishment"
       ],
       "website_url": "https://trejosmexicanfoods.com/huntington-beach?utm_source=google"
@@ -170664,12 +170866,12 @@
       "specials_pages": [],
       "types": [
         "dessert_shop",
-        "confectionery",
         "bakery",
+        "confectionery",
         "food_store",
+        "food",
         "store",
         "point_of_interest",
-        "food",
         "establishment"
       ],
       "website_url": "https://www.twobirdsbakingcompany.com/"
@@ -170809,8 +171011,8 @@
         "sports_bar",
         "bar",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://twobrothershb.com/"
@@ -173523,9 +173725,9 @@
       "types": [
         "bakery",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://local.vons.com/ca/huntington-beach/8891-atlanta-ave/bakery.html"
@@ -174139,8 +174341,8 @@
         "asian_restaurant",
         "fast_food_restaurant",
         "vegetarian_restaurant",
-        "meal_takeaway",
         "korean_restaurant",
+        "meal_takeaway",
         "restaurant",
         "food",
         "point_of_interest",
@@ -174883,12 +175085,12 @@
       "types": [
         "mediterranean_restaurant",
         "lebanese_restaurant",
-        "greek_restaurant",
         "middle_eastern_restaurant",
+        "greek_restaurant",
         "european_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.wallys.cafe/huntington-beach"
@@ -175061,9 +175263,9 @@
       "types": [
         "bakery",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://www.walmart.com/store/2636-huntington-beach-ca/bakery"
@@ -175516,11 +175718,11 @@
       "specials_pages": [],
       "types": [
         "cocktail_bar",
-        "bar",
         "american_restaurant",
+        "bar",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://huntingtonbeach.hyatt.com/"
@@ -175677,8 +175879,8 @@
       "specials_pages": [],
       "types": [
         "asian_fusion_restaurant",
-        "fusion_restaurant",
         "asian_restaurant",
+        "fusion_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -176129,46 +176331,40 @@
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=13677174745526693941&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
       "hours": {
-        "friday": [
-          {
-            "close": "03:00",
-            "open": "06:00"
-          }
-        ],
         "monday": [
           {
             "close": "02:00",
-            "open": "06:00"
+            "open": "10:00"
           }
         ],
         "saturday": [
           {
             "close": "03:00",
-            "open": "06:00"
+            "open": "10:00"
           }
         ],
         "sunday": [
           {
             "close": "02:00",
-            "open": "06:00"
+            "open": "10:00"
           }
         ],
         "thursday": [
           {
-            "close": "02:00",
+            "close": "23:00",
             "open": "06:00"
           }
         ],
         "tuesday": [
           {
             "close": "02:00",
-            "open": "06:00"
+            "open": "10:00"
           }
         ],
         "wednesday": [
           {
             "close": "02:00",
-            "open": "06:00"
+            "open": "10:00"
           }
         ]
       },
@@ -176205,46 +176401,40 @@
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=12377950337174173678&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
       "hours": {
-        "friday": [
-          {
-            "close": "03:00",
-            "open": "06:00"
-          }
-        ],
         "monday": [
           {
-            "close": "02:00",
-            "open": "06:00"
+            "close": "01:00",
+            "open": "08:00"
           }
         ],
         "saturday": [
           {
             "close": "03:00",
-            "open": "06:00"
+            "open": "08:00"
           }
         ],
         "sunday": [
           {
-            "close": "02:00",
-            "open": "06:00"
+            "close": "01:00",
+            "open": "08:00"
           }
         ],
         "thursday": [
           {
-            "close": "02:00",
+            "close": "23:00",
             "open": "06:00"
           }
         ],
         "tuesday": [
           {
-            "close": "02:00",
-            "open": "06:00"
+            "close": "01:00",
+            "open": "08:00"
           }
         ],
         "wednesday": [
           {
-            "close": "02:00",
-            "open": "06:00"
+            "close": "01:00",
+            "open": "08:00"
           }
         ]
       },
@@ -177160,8 +177350,8 @@
         "italian_restaurant",
         "european_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.whatalottapizza.com/"
@@ -177256,8 +177446,8 @@
         "bakery",
         "food_store",
         "store",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.wholefoodsmarket.com/departments/bakery"
@@ -177888,14 +178078,14 @@
         "fast_food_restaurant",
         "hot_dog_restaurant",
         "ice_cream_shop",
+        "american_restaurant",
         "dessert_shop",
         "confectionery",
-        "food_store",
-        "american_restaurant",
         "restaurant",
+        "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.wienerschnitzel.com/location/239-beach-blvd-talbert-huntington-beach-18012-beach-blvd-huntington-beach-ca-92646/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
@@ -178009,15 +178199,15 @@
       ],
       "types": [
         "fast_food_restaurant",
+        "hot_dog_restaurant",
         "ice_cream_shop",
         "dessert_shop",
         "confectionery",
-        "hot_dog_restaurant",
         "american_restaurant",
-        "food_store",
         "restaurant",
-        "food",
+        "food_store",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -178136,12 +178326,12 @@
         "ice_cream_shop",
         "dessert_shop",
         "confectionery",
-        "food_store",
         "american_restaurant",
         "restaurant",
+        "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "http://www.wienerschnitzel.com/location/351-warner-springdale-huntington-bch-5966-warner-avenue-huntington-bch-ca-92649/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
@@ -179000,12 +179190,6 @@
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=929200923687393406&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
       "hours": {
-        "friday": [
-          {
-            "close": "00:00",
-            "open": "10:30"
-          }
-        ],
         "monday": [
           {
             "close": "00:00",
@@ -179198,12 +179382,6 @@
       "city": "Huntington Beach",
       "google_maps_url": "https://maps.google.com/?cid=371747060968089854&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
       "hours": {
-        "friday": [
-          {
-            "close": "00:00",
-            "open": "10:30"
-          }
-        ],
         "monday": [
           {
             "close": "00:00",
@@ -180412,12 +180590,12 @@
       "specials_pages": [],
       "types": [
         "asian_fusion_restaurant",
+        "fast_food_restaurant",
         "asian_restaurant",
         "fusion_restaurant",
-        "fast_food_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://yamasteriyakihb.com/"
@@ -181699,8 +181877,8 @@
       "types": [
         "american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -182535,8 +182713,8 @@
       "types": [
         "pizza_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.zpizza.com/"
