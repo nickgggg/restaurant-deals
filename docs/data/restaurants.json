@@ -2,8 +2,8 @@
   "area_status": {
     "Costa Mesa": {
       "activated_at": "2026-09-10T16:26:21Z",
-      "last_refreshed": "2026-11-21T20:40:58Z",
-      "restaurant_count": 358,
+      "last_refreshed": "2026-12-28T23:56:11Z",
+      "restaurant_count": 371,
       "status": "active"
     },
     "Cypress": {
@@ -120,25 +120,25 @@
       "Los Alamitos",
       "Cypress"
     ],
-    "closed_count": 129,
+    "closed_count": 127,
     "failed_map_cells": 0,
     "last_scan_map_cells": 49,
     "last_scanned_cities": [
-      "Cypress"
+      "Costa Mesa"
     ],
-    "last_source_scan_at": "2026-12-27T19:04:44Z",
+    "last_source_scan_at": "2026-12-28T23:56:11Z",
     "map_cells": 654,
-    "official_websites": 2136,
-    "operational_count": 2885,
+    "official_websites": 2147,
+    "operational_count": 2899,
     "queued_cities": [],
-    "restaurant_count": 3014,
+    "restaurant_count": 3026,
     "source_sites_checked": 12,
-    "specials_pages_found": 496,
+    "specials_pages_found": 494,
     "successful_map_cells": 49
   },
   "discovery_version": 4,
-  "generated_at": "2026-12-27T19:04:44Z",
-  "refresh_after": "2026-12-26T20:40:58Z",
+  "generated_at": "2026-12-28T23:56:11Z",
+  "refresh_after": "2026-12-31T23:15:23Z",
   "restaurants": [
     {
       "address": "12885 Beach Blvd #1, Stanton, CA 90680, USA",
@@ -286,16 +286,16 @@
       "specials_pages": [],
       "types": [
         "sandwich_shop",
+        "catering_service",
         "breakfast_restaurant",
         "deli",
-        "catering_service",
         "food_delivery",
         "food_store",
         "restaurant",
         "food",
-        "point_of_interest",
         "service",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.17thstreetdeli.com/"
@@ -391,7 +391,7 @@
       "hours": {
         "friday": [
           {
-            "close": "22:00",
+            "close": "21:00",
             "open": "11:30"
           }
         ],
@@ -403,7 +403,7 @@
         ],
         "saturday": [
           {
-            "close": "22:00",
+            "close": "21:00",
             "open": "11:30"
           }
         ],
@@ -444,18 +444,18 @@
       "types": [
         "pizza_restaurant",
         "cocktail_bar",
-        "gastropub",
-        "wedding_venue",
-        "italian_restaurant",
         "meal_takeaway",
-        "american_restaurant",
-        "event_venue",
+        "gastropub",
+        "italian_restaurant",
+        "wedding_venue",
         "european_restaurant",
         "bar",
+        "event_venue",
+        "american_restaurant",
+        "service",
         "restaurant",
         "food",
         "point_of_interest",
-        "service",
         "establishment"
       ],
       "website_url": "http://www.2145eats.com/"
@@ -1698,6 +1698,51 @@
         "establishment"
       ],
       "website_url": "https://www.949grill.com/"
+    },
+    {
+      "address": "1001 W 17th St M, Costa Mesa, CA 92627, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Costa Mesa",
+      "google_maps_url": "https://maps.google.com/?cid=17331284858634777754&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "14:00",
+            "open": "08:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "14:00",
+            "open": "08:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "14:00",
+            "open": "08:30"
+          }
+        ]
+      },
+      "latitude": 33.635723899999995,
+      "longitude": -117.9411791,
+      "name": "A Cup of Schmoe",
+      "phone": "",
+      "place_id": "ChIJA-28OwAh3YARmjQI_MAXhfA",
+      "primary_type": "coffee_shop",
+      "specials_checked_at": "2026-12-28T23:55:53Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "coffee_shop",
+        "cafe",
+        "food_store",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://acupofschmoe.merlin-site.com/"
     },
     {
       "address": "704 E Balboa Blvd, Newport Beach, CA 92661, USA",
@@ -3468,15 +3513,15 @@
       "specials_pages": [],
       "types": [
         "pizza_restaurant",
-        "deli",
-        "italian_restaurant",
         "sandwich_shop",
+        "deli",
         "food_store",
+        "italian_restaurant",
         "european_restaurant",
         "restaurant",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.alsnewyorkcafe.com/"
@@ -4103,8 +4148,8 @@
         "mexican_restaurant",
         "fast_food_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -5493,8 +5538,8 @@
       "types": [
         "mexican_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.amorelia.com/"
@@ -6554,13 +6599,13 @@
       ],
       "types": [
         "asian_fusion_restaurant",
-        "bistro",
-        "fine_dining_restaurant",
         "steak_house",
         "fusion_restaurant",
         "asian_restaurant",
-        "seafood_restaurant",
         "noodle_shop",
+        "fine_dining_restaurant",
+        "seafood_restaurant",
+        "bistro",
         "chinese_restaurant",
         "restaurant",
         "food",
@@ -6775,9 +6820,9 @@
       "types": [
         "bakery",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": ""
@@ -6843,8 +6888,8 @@
         "bakery",
         "food_store",
         "store",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -7148,8 +7193,8 @@
       "types": [
         "ramen_restaurant",
         "asian_restaurant",
-        "japanese_restaurant",
         "chinese_restaurant",
+        "japanese_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -7548,11 +7593,11 @@
       "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
-        "bar",
         "american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "bar",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.arcrestaurant.com/"
@@ -7611,8 +7656,8 @@
         "bakery",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -10220,8 +10265,8 @@
       "types": [
         "american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -10684,9 +10729,9 @@
       "types": [
         "bakery",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": ""
@@ -11295,8 +11340,8 @@
       "specials_pages": [],
       "types": [
         "mexican_restaurant",
-        "latin_american_restaurant",
         "tex_mex_restaurant",
+        "latin_american_restaurant",
         "american_restaurant",
         "restaurant",
         "food",
@@ -11544,19 +11589,19 @@
       "specials_pages": [],
       "types": [
         "thai_restaurant",
-        "asian_fusion_restaurant",
         "vegetarian_restaurant",
         "catering_service",
-        "fusion_restaurant",
+        "asian_fusion_restaurant",
         "soup_restaurant",
+        "fusion_restaurant",
         "asian_restaurant",
-        "noodle_shop",
         "korean_restaurant",
         "food_delivery",
-        "restaurant",
+        "noodle_shop",
         "service",
-        "point_of_interest",
+        "restaurant",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://bangkokcornerrestaurant.com/?utm_source=google"
@@ -12032,12 +12077,14 @@
           }
         ]
       },
-      "latitude": 33.6779873,
-      "longitude": -117.8873172,
+      "latitude": 33.678030899999996,
+      "longitude": -117.88731749999998,
       "name": "Bar Tinto",
       "phone": "(714) 902-9249",
       "place_id": "ChIJHczbhiff3IARd4s0UyGi5XA",
       "primary_type": "wine_bar",
+      "specials_checked_at": "2026-12-28T23:55:53Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "wine_bar",
@@ -12046,29 +12093,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
-    },
-    {
-      "address": "2675 Irvine Ave D1, Costa Mesa, CA 92627, USA",
-      "business_status": "OPERATIONAL",
-      "city": "Costa Mesa",
-      "google_maps_url": "https://maps.google.com/?cid=17358572845672617392&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {},
-      "latitude": 33.658756100000005,
-      "longitude": -117.88512329999999,
-      "name": "Bar Verde",
-      "phone": "(949) 867-8011",
-      "place_id": "ChIJU9-ClZXf3IARsNUOkggK5vA",
-      "primary_type": "bar",
-      "specials_checked_at": "2026-11-21T20:38:45Z",
-      "specials_discovery_version": 4,
-      "specials_pages": [],
-      "types": [
-        "bar",
-        "point_of_interest",
-        "establishment"
-      ],
-      "website_url": "https://verderestaurantcm.com/bar-verde/"
+      "website_url": "https://www.tiktok.com/@bartintocostamesa"
     },
     {
       "address": "1423 S Bristol St, Santa Ana, CA 92704, USA",
@@ -12961,9 +12986,9 @@
       "types": [
         "bakery",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://www.bbbakeryinc.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=2342732701104446801"
@@ -14954,19 +14979,17 @@
       "phone": "(714) 617-4487",
       "place_id": "ChIJPXj8vcLf3IARb4wF2HwbbGU",
       "primary_type": "chinese_restaurant",
-      "specials_checked_at": "2026-11-21T20:38:45Z",
+      "specials_checked_at": "2026-12-28T23:55:53Z",
       "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "chinese_restaurant",
-        "meal_delivery",
-        "food_delivery",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://bigchopsticksrestaurantca.com/"
+      "website_url": "https://bigchopsticksrestaurant.com/costa-mesa?utm_source=google"
     },
     {
       "address": "1320 W 1st St, Santa Ana, CA 92703, USA",
@@ -15472,17 +15495,17 @@
       "specials_pages": [],
       "types": [
         "acai_shop",
+        "brunch_restaurant",
         "fast_food_restaurant",
+        "juice_shop",
         "health_food_store",
         "brazilian_restaurant",
-        "juice_shop",
-        "brunch_restaurant",
-        "restaurant",
-        "health",
         "food_store",
-        "store",
-        "point_of_interest",
+        "restaurant",
         "food",
+        "health",
+        "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": "http://birdieacai.com/"
@@ -15733,8 +15756,8 @@
       "types": [
         "mexican_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -17457,8 +17480,8 @@
         "cafe",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.blkdotcoffee.com/"
@@ -18639,7 +18662,7 @@
       "website_url": "http://www.bogartscoffee.com/"
     },
     {
-      "address": "270 Bristol St #114, Costa Mesa, CA 92626, USA",
+      "address": "270 Bristol St Ste 114, Costa Mesa, CA 92626, USA",
       "business_status": "OPERATIONAL",
       "city": "Costa Mesa",
       "google_maps_url": "https://maps.google.com/?cid=13461049709547191924&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
@@ -18700,9 +18723,9 @@
         "bagel_shop",
         "bakery",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "http://www.boilbake.com/"
@@ -19361,9 +19384,9 @@
       "types": [
         "bakery",
         "food_store",
-        "store",
-        "point_of_interest",
         "food",
+        "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": ""
@@ -19425,8 +19448,8 @@
         "bakery",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.borougebakery.com/"
@@ -19495,8 +19518,8 @@
         "food_store",
         "restaurant",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://boudinbakery.com/location/boudin-sf-metro-pointe/"
@@ -19864,11 +19887,11 @@
       },
       "latitude": 33.6887247,
       "longitude": -117.8963011,
-      "name": "Brazuca Caf\u00e9",
+      "name": "Brazuca Cafe LLC",
       "phone": "(949) 512-5010",
       "place_id": "ChIJUZWNms3f3IARkqgSDNHx98s",
       "primary_type": "restaurant",
-      "specials_checked_at": "2026-11-21T20:38:45Z",
+      "specials_checked_at": "2026-12-28T23:55:53Z",
       "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
@@ -19877,7 +19900,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "http://brazucacafeusa.com/"
+      "website_url": "https://brazucacafeusa.com/"
     },
     {
       "address": "1920 E Edinger Ave, Santa Ana, CA 92705, USA",
@@ -20075,18 +20098,18 @@
       "specials_pages": [],
       "types": [
         "chicken_restaurant",
-        "chicken_wings_restaurant",
         "fast_food_restaurant",
         "halal_restaurant",
-        "catering_service",
+        "family_restaurant",
         "meal_takeaway",
+        "chicken_wings_restaurant",
+        "catering_service",
         "food_delivery",
         "american_restaurant",
-        "family_restaurant",
+        "service",
         "restaurant",
         "food",
         "point_of_interest",
-        "service",
         "establishment"
       ],
       "website_url": "https://bredhotchicken.com/costa-mesa?utm_source=google"
@@ -20096,7 +20119,26 @@
       "business_status": "OPERATIONAL",
       "city": "Costa Mesa",
       "google_maps_url": "https://maps.google.com/?cid=17100881170123506263&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {},
+      "hours": {
+        "friday": [
+          {
+            "close": "12:00",
+            "open": "10:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "12:00",
+            "open": "08:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "12:00",
+            "open": "08:30"
+          }
+        ]
+      },
       "latitude": 33.6761274,
       "longitude": -117.87902839999998,
       "name": "brewbox",
@@ -20325,9 +20367,9 @@
       "types": [
         "breakfast_restaurant",
         "brunch_restaurant",
+        "family_restaurant",
         "cafe",
         "american_restaurant",
-        "family_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -21060,12 +21102,12 @@
       "specials_pages": [],
       "types": [
         "coffee_shop",
-        "coffee_roastery",
         "pastry_shop",
-        "cafe",
+        "coffee_roastery",
         "dessert_shop",
         "bakery",
         "confectionery",
+        "cafe",
         "food_store",
         "food",
         "point_of_interest",
@@ -22265,8 +22307,8 @@
         "french_restaurant",
         "european_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.butchershouse.com/"
@@ -24337,6 +24379,8 @@
       "phone": "(714) 527-6090",
       "place_id": "ChIJ26xQ6Mgu3YAR5RYdnq_hMuI",
       "primary_type": "japanese_restaurant",
+      "specials_checked_at": "2026-12-28T23:55:53Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "japanese_restaurant",
@@ -24915,8 +24959,8 @@
         "cafe",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.caferefuge.com/"
@@ -25071,9 +25115,9 @@
         "catering_service",
         "food_delivery",
         "restaurant",
-        "service",
-        "point_of_interest",
         "food",
+        "point_of_interest",
+        "service",
         "establishment"
       ],
       "website_url": "http://caferoseexpress.com/"
@@ -25204,7 +25248,7 @@
       "phone": "(949) 688-1555",
       "place_id": "ChIJoSlAT4Xf3IARGeACyb2KtcQ",
       "primary_type": "spanish_restaurant",
-      "specials_checked_at": "2026-11-21T20:38:45Z",
+      "specials_checked_at": "2026-12-28T23:55:53Z",
       "specials_discovery_version": 4,
       "specials_pages": [
         {
@@ -25229,24 +25273,24 @@
           "confidence": "medium",
           "discovered_via": "page_text",
           "label": "Website specials",
-          "url": "http://www.cafesevilla.com/"
+          "url": "https://www.cafesevilla.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp"
         }
       ],
       "types": [
         "spanish_restaurant",
-        "latin_american_restaurant",
         "fine_dining_restaurant",
-        "tapas_restaurant",
         "live_music_venue",
-        "event_venue",
-        "european_restaurant",
+        "tapas_restaurant",
         "bar",
+        "latin_american_restaurant",
+        "european_restaurant",
         "restaurant",
         "food",
+        "event_venue",
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "http://www.cafesevilla.com/"
+      "website_url": "https://www.cafesevilla.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp"
     },
     {
       "address": "10491 Bolsa Ave, Westminster, CA 92683, USA",
@@ -25655,7 +25699,7 @@
       "hours": {
         "friday": [
           {
-            "close": "22:00",
+            "close": "21:00",
             "open": "07:00"
           }
         ],
@@ -25667,7 +25711,7 @@
         ],
         "saturday": [
           {
-            "close": "22:00",
+            "close": "21:00",
             "open": "07:00"
           }
         ],
@@ -25710,8 +25754,8 @@
         "cafe",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://cafecasalibre.com/"
@@ -25778,9 +25822,9 @@
         "coffee_shop",
         "cafe",
         "food_store",
-        "store",
-        "point_of_interest",
         "food",
+        "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": "http://www.cafecollegium.com/"
@@ -26454,6 +26498,8 @@
       "phone": "(714) 252-0001",
       "place_id": "ChIJuwa1xsgu3YARIW36-mYpH1c",
       "primary_type": "seafood_restaurant",
+      "specials_checked_at": "2026-12-28T23:55:53Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "seafood_restaurant",
@@ -27412,6 +27458,8 @@
       "phone": "(714) 952-2731",
       "place_id": "ChIJT6v7kqgu3YARnsE4IixHLco",
       "primary_type": "bar",
+      "specials_checked_at": "2026-12-28T23:55:53Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "bar",
@@ -28314,8 +28362,8 @@
       "types": [
         "seafood_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -28479,9 +28527,9 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
+        "chicken_restaurant",
         "hamburger_restaurant",
         "western_restaurant",
-        "chicken_restaurant",
         "american_restaurant",
         "restaurant",
         "food",
@@ -30349,9 +30397,9 @@
       ],
       "types": [
         "mexican_restaurant",
-        "event_venue",
         "restaurant",
         "food",
+        "event_venue",
         "point_of_interest",
         "establishment"
       ],
@@ -31202,6 +31250,8 @@
       "phone": "(714) 723-6966",
       "place_id": "ChIJ_T73rh8v3YARZHilKGEbYHo",
       "primary_type": "thai_restaurant",
+      "specials_checked_at": "2026-12-28T23:55:53Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "thai_restaurant",
@@ -31421,12 +31471,12 @@
       "types": [
         "cafe",
         "tea_store",
-        "coffee_shop",
-        "dessert_shop",
         "tea_house",
+        "dessert_shop",
+        "coffee_shop",
         "confectionery",
-        "indian_restaurant",
         "food_store",
+        "indian_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -32652,16 +32702,15 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "breakfast_restaurant",
-        "catering_service",
         "chicken_restaurant",
-        "food_delivery",
-        "shipping_service",
         "family_restaurant",
+        "catering_service",
+        "breakfast_restaurant",
+        "food_delivery",
+        "service",
         "restaurant",
         "food",
         "point_of_interest",
-        "service",
         "establishment"
       ],
       "website_url": "https://www.chick-fil-a.com/locations/ca/harbor-blvd?utm_source=google&utm_medium=gmb"
@@ -33203,7 +33252,22 @@
       "phone": "(714) 229-0478",
       "place_id": "ChIJvVQEzMgu3YAR36wjKEqrroo",
       "primary_type": "restaurant",
-      "specials_pages": [],
+      "specials_checked_at": "2026-12-28T23:55:53Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://www.chilis.com/happy-hour"
+        },
+        {
+          "confidence": "medium",
+          "discovered_via": "page_text",
+          "label": "Website specials",
+          "url": "https://www.chilis.com/locations/us/california/cypress/la-cypress?utm_source=google&utm_medium=local&utm_campaign=Chilis"
+        }
+      ],
       "types": [
         "restaurant",
         "hamburger_restaurant",
@@ -34297,6 +34361,12 @@
             "open": "10:30"
           }
         ],
+        "thursday": [
+          {
+            "close": "20:00",
+            "open": "10:30"
+          }
+        ],
         "tuesday": [
           {
             "close": "23:00",
@@ -34323,11 +34393,11 @@
         "fast_food_restaurant",
         "burrito_restaurant",
         "catering_service",
-        "taco_restaurant",
-        "mexican_restaurant",
-        "meal_takeaway",
-        "food_delivery",
         "shipping_service",
+        "food_delivery",
+        "taco_restaurant",
+        "meal_takeaway",
+        "mexican_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -34366,6 +34436,12 @@
             "open": "10:30"
           }
         ],
+        "thursday": [
+          {
+            "close": "20:00",
+            "open": "10:30"
+          }
+        ],
         "tuesday": [
           {
             "close": "22:00",
@@ -34390,17 +34466,17 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "burrito_restaurant",
-        "catering_service",
         "taco_restaurant",
         "mexican_restaurant",
         "meal_takeaway",
+        "catering_service",
+        "burrito_restaurant",
         "food_delivery",
         "shipping_service",
+        "service",
         "restaurant",
         "food",
         "point_of_interest",
-        "service",
         "establishment"
       ],
       "website_url": "https://locations.chipotle.com/ca/costa-mesa/260-bristol-st?utm_source=google&utm_medium=yext&utm_campaign=yext_listings?restaurant=3428"
@@ -34660,6 +34736,12 @@
             "open": "10:30"
           }
         ],
+        "thursday": [
+          {
+            "close": "20:00",
+            "open": "10:30"
+          }
+        ],
         "tuesday": [
           {
             "close": "22:00",
@@ -34684,17 +34766,17 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "burrito_restaurant",
-        "catering_service",
         "taco_restaurant",
         "mexican_restaurant",
-        "meal_takeaway",
+        "catering_service",
+        "burrito_restaurant",
         "food_delivery",
+        "meal_takeaway",
         "shipping_service",
         "restaurant",
         "food",
-        "point_of_interest",
         "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://locations.chipotle.com/ca/costa-mesa/468-e-17th-st?utm_source=google&utm_medium=yext&utm_campaign=yext_listings?restaurant=3588"
@@ -34898,6 +34980,8 @@
       "phone": "(714) 947-7028",
       "place_id": "ChIJtT_voS4p3YARv1pmurb8X0c",
       "primary_type": "fast_food_restaurant",
+      "specials_checked_at": "2026-12-28T23:55:53Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
@@ -36568,6 +36652,8 @@
       "phone": "(714) 828-5611",
       "place_id": "ChIJeTlplxYs3YARHCYKJbAsvgw",
       "primary_type": "coffee_shop",
+      "specials_checked_at": "2026-12-28T23:55:53Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
@@ -37256,7 +37342,7 @@
       "website_url": ""
     },
     {
-      "address": "270 Bristol St #112, Costa Mesa, CA 92626, USA",
+      "address": "270 Bristol St Ste 112, Costa Mesa, CA 92626, USA",
       "business_status": "CLOSED_TEMPORARILY",
       "city": "Costa Mesa",
       "google_maps_url": "https://maps.google.com/?cid=2962499127349368732&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
@@ -37582,86 +37668,12 @@
         "coffee_shop",
         "cafe",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "http://coffeedose.cafe/"
-    },
-    {
-      "address": "355 Bristol St #J, Costa Mesa, CA 92626, USA",
-      "business_status": "OPERATIONAL",
-      "city": "Costa Mesa",
-      "google_maps_url": "https://maps.google.com/?cid=11703028049211674730&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {
-        "friday": [
-          {
-            "close": "16:00",
-            "open": "07:00"
-          }
-        ],
-        "monday": [
-          {
-            "close": "16:00",
-            "open": "07:00"
-          }
-        ],
-        "saturday": [
-          {
-            "close": "16:00",
-            "open": "07:00"
-          }
-        ],
-        "sunday": [
-          {
-            "close": "16:00",
-            "open": "07:00"
-          }
-        ],
-        "thursday": [
-          {
-            "close": "16:00",
-            "open": "07:00"
-          }
-        ],
-        "tuesday": [
-          {
-            "close": "16:00",
-            "open": "07:00"
-          }
-        ],
-        "wednesday": [
-          {
-            "close": "16:00",
-            "open": "07:00"
-          }
-        ]
-      },
-      "latitude": 33.664848,
-      "longitude": -117.88082999999999,
-      "name": "Coffee Nature",
-      "phone": "(714) 545-2274",
-      "place_id": "ChIJB3QWewDf3IARatCxZQGCaaI",
-      "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-21T20:38:45Z",
-      "specials_discovery_version": 4,
-      "specials_pages": [],
-      "types": [
-        "coffee_shop",
-        "pastry_shop",
-        "cafe",
-        "dessert_shop",
-        "bakery",
-        "tea_house",
-        "confectionery",
-        "food_store",
-        "food",
-        "point_of_interest",
-        "store",
-        "establishment"
-      ],
-      "website_url": "http://coffeenature.platepost.io/"
     },
     {
       "address": "9021 Atlanta Ave, Huntington Beach, CA 92646, USA",
@@ -37731,6 +37743,78 @@
         "establishment"
       ],
       "website_url": "https://coffeenaturehb.com/"
+    },
+    {
+      "address": "355 Bristol St #J, Costa Mesa, CA 92626, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Costa Mesa",
+      "google_maps_url": "https://maps.google.com/?cid=11703028049211674730&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "16:00",
+            "open": "07:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "16:00",
+            "open": "07:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "16:00",
+            "open": "07:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "16:00",
+            "open": "07:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "16:00",
+            "open": "07:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "16:00",
+            "open": "07:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "16:00",
+            "open": "07:00"
+          }
+        ]
+      },
+      "latitude": 33.664848,
+      "longitude": -117.88082999999999,
+      "name": "Coffee Nature Costa Mesa",
+      "phone": "(714) 545-2274",
+      "place_id": "ChIJB3QWewDf3IARatCxZQGCaaI",
+      "primary_type": "coffee_shop",
+      "specials_pages": [],
+      "types": [
+        "coffee_shop",
+        "cafe",
+        "tea_house",
+        "pastry_shop",
+        "dessert_shop",
+        "confectionery",
+        "bakery",
+        "food_store",
+        "store",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://coffee-nature.square.site/"
     },
     {
       "address": "17461 Beach Blvd, Huntington Beach, CA 92647, USA",
@@ -38974,9 +39058,9 @@
       "specials_pages": [],
       "types": [
         "peruvian_restaurant",
-        "latin_american_restaurant",
         "fine_dining_restaurant",
         "bar",
+        "latin_american_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -44093,7 +44177,7 @@
         ],
         "thursday": [
           {
-            "close": "03:00",
+            "close": "02:00",
             "open": "07:00"
           }
         ],
@@ -44121,14 +44205,14 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "salad_shop",
-        "breakfast_restaurant",
-        "hamburger_restaurant",
         "vegan_restaurant",
-        "vegetarian_restaurant",
         "taco_restaurant",
         "mexican_restaurant",
+        "hamburger_restaurant",
         "meal_takeaway",
+        "salad_shop",
+        "breakfast_restaurant",
+        "vegetarian_restaurant",
         "american_restaurant",
         "restaurant",
         "food",
@@ -44403,7 +44487,7 @@
       "hours": {
         "friday": [
           {
-            "close": "21:00",
+            "close": "18:00",
             "open": "08:00"
           }
         ],
@@ -44415,7 +44499,7 @@
         ],
         "saturday": [
           {
-            "close": "18:00",
+            "close": "15:00",
             "open": "09:00"
           }
         ],
@@ -44450,48 +44534,24 @@
       "phone": "(714) 486-1777",
       "place_id": "ChIJYRZbxcLf3IARboEvbUfAXRk",
       "primary_type": "restaurant",
-      "specials_checked_at": "2026-11-21T20:38:45Z",
-      "specials_discovery_version": 4,
-      "specials_pages": [
-        {
-          "confidence": "high",
-          "discovered_via": "site_link",
-          "label": "Midday Lunch in Costa Mesa Scratch-made sliders, wraps, salads, bowls, and grab-and-go lunch boxes \u2014 the easy weekday lunch spot in Costa Mesa. Grab lunch \u2192",
-          "url": "https://www.delinerds.com/lunch-costa-mesa/"
-        },
-        {
-          "confidence": "medium",
-          "discovered_via": "site_link",
-          "label": "All-Day Breakfast Breakfast in Costa Mesa Our signature breakfast burrito \u2014 cage-free eggs, hash browns, cheddar, house salsa. $5 special weekdays 8\u20139 AM. Fuel your morning \u2192",
-          "url": "https://www.delinerds.com/breakfast-burrito-costa-mesa/"
-        },
-        {
-          "confidence": "medium",
-          "discovered_via": "page_text",
-          "label": "Website specials",
-          "url": "https://www.delinerds.com/https://"
-        },
-        {
-          "confidence": "medium",
-          "discovered_via": "site_link",
-          "label": "Every Sunday Sunday Brunch & Mimosas Scratch-made brunch on the patio with our pitcher mimosa special \u2014 a bottle of prosecco plus a three-juice flight. Kids eat free. Book your table \u2192",
-          "url": "https://www.delinerds.com/sunday-brunch-costa-mesa/"
-        }
-      ],
+      "specials_pages": [],
       "types": [
         "restaurant",
+        "brunch_restaurant",
+        "sandwich_shop",
         "coffee_shop",
         "cafe",
         "catering_service",
         "food_delivery",
+        "breakfast_restaurant",
         "food_store",
         "food",
-        "point_of_interest",
-        "service",
         "store",
+        "service",
+        "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://www.delinerds.com/https://"
+      "website_url": "https://delinerds.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp_costa_mesa&utm_content=website"
     },
     {
       "address": "1510 Adams Ave B, Costa Mesa, CA 92626, USA",
@@ -44501,19 +44561,19 @@
       "hours": {
         "friday": [
           {
-            "close": "15:00",
+            "close": "14:00",
             "open": "07:00"
           }
         ],
         "monday": [
           {
-            "close": "15:00",
+            "close": "14:00",
             "open": "07:00"
           }
         ],
         "saturday": [
           {
-            "close": "15:00",
+            "close": "14:00",
             "open": "07:00"
           }
         ],
@@ -44525,19 +44585,19 @@
         ],
         "thursday": [
           {
-            "close": "15:00",
+            "close": "14:00",
             "open": "07:00"
           }
         ],
         "tuesday": [
           {
-            "close": "15:00",
+            "close": "14:00",
             "open": "07:00"
           }
         ],
         "wednesday": [
           {
-            "close": "15:00",
+            "close": "14:00",
             "open": "07:00"
           }
         ]
@@ -44556,11 +44616,11 @@
         "sandwich_shop",
         "bakery",
         "korean_restaurant",
-        "food_store",
         "restaurant",
+        "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://deliseoulfood.com/?utm_source=google"
@@ -44840,36 +44900,27 @@
       "city": "Costa Mesa",
       "google_maps_url": "https://maps.google.com/?cid=8502818824062631750&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
       "hours": {},
-      "latitude": 33.6863634,
-      "longitude": -117.9190398,
+      "latitude": 33.686354,
+      "longitude": -117.91904839999998,
       "name": "Denny's Restaurant",
       "phone": "(714) 549-0818",
       "place_id": "ChIJf9-RVVff3IARRv_BrasUAHY",
       "primary_type": "restaurant",
-      "specials_checked_at": "2026-11-21T20:38:45Z",
-      "specials_discovery_version": 4,
-      "specials_pages": [
-        {
-          "confidence": "medium",
-          "discovered_via": "page_text",
-          "label": "Website specials",
-          "url": "https://locations.dennys.com/CA/COSTA-MESA/246302?utm_source=G&utm_medium=organic&utm_campaign=DAC"
-        }
-      ],
+      "specials_pages": [],
       "types": [
         "restaurant",
         "brunch_restaurant",
-        "breakfast_restaurant",
         "hamburger_restaurant",
+        "family_restaurant",
         "diner",
+        "breakfast_restaurant",
         "sandwich_shop",
         "american_restaurant",
-        "family_restaurant",
         "food",
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://locations.dennys.com/CA/COSTA-MESA/246302?utm_source=G&utm_medium=organic&utm_campaign=DAC"
+      "website_url": "https://locations.dennys.com/ca/costa-mesa/246302?utm_source=G&utm_medium=organic&utm_campaign=DAC"
     },
     {
       "address": "12377 S Lewis St #201, Garden Grove, CA 92840, USA",
@@ -45446,13 +45497,13 @@
       "types": [
         "diner",
         "family_restaurant",
+        "cocktail_bar",
         "breakfast_restaurant",
         "brunch_restaurant",
-        "cocktail_bar",
         "bar",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.dickchurchs.com/"
@@ -45498,8 +45549,8 @@
       "types": [
         "diner",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -45853,8 +45904,8 @@
         "bakery",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -47422,8 +47473,8 @@
       ],
       "types": [
         "pizza_restaurant",
-        "italian_restaurant",
         "meal_takeaway",
+        "italian_restaurant",
         "european_restaurant",
         "restaurant",
         "food",
@@ -49526,17 +49577,17 @@
       "types": [
         "breakfast_restaurant",
         "brunch_restaurant",
-        "diner",
-        "cafe",
-        "catering_service",
-        "sandwich_shop",
-        "food_delivery",
-        "american_restaurant",
         "family_restaurant",
+        "sandwich_shop",
+        "american_restaurant",
+        "cafe",
+        "diner",
+        "catering_service",
+        "food_delivery",
         "restaurant",
         "food",
-        "point_of_interest",
         "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://eatchow.com/eatchowcostamesa?utm_source=google"
@@ -49694,8 +49745,8 @@
       "types": [
         "japanese_restaurant",
         "asian_restaurant",
-        "seafood_restaurant",
         "sushi_restaurant",
+        "seafood_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -49711,7 +49762,7 @@
       "hours": {
         "friday": [
           {
-            "close": "21:30",
+            "close": "22:00",
             "open": "12:00"
           }
         ],
@@ -49727,7 +49778,7 @@
         ],
         "saturday": [
           {
-            "close": "21:30",
+            "close": "22:00",
             "open": "12:00"
           }
         ],
@@ -50976,20 +51027,18 @@
       "phone": "(949) 548-3978",
       "place_id": "ChIJLWyaR3_f3IARhzvVLKHOklI",
       "primary_type": "mexican_restaurant",
-      "specials_checked_at": "2026-11-21T20:38:45Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "mexican_restaurant",
         "grocery_store",
-        "food_store",
         "restaurant",
+        "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
-      "website_url": "http://www.elcampeonmexicanfoodcenter.com/"
+      "website_url": "https://www.elcampeonmexicanfoodcenter.com/"
     },
     {
       "address": "12655 Westminster Ave, Santa Ana, CA 92706, USA",
@@ -51834,8 +51883,8 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://elcurtido.com/"
@@ -53244,13 +53293,13 @@
       "types": [
         "mexican_restaurant",
         "fast_food_restaurant",
-        "catering_service",
         "chicken_restaurant",
+        "catering_service",
         "food_delivery",
+        "service",
         "restaurant",
         "food",
         "point_of_interest",
-        "service",
         "establishment"
       ],
       "website_url": "http://elpolloloco.com/locations/store/3969?utm_source=gmb&utm_medium=yext"
@@ -53333,6 +53382,71 @@
         "establishment"
       ],
       "website_url": "https://restaurants.elpolloloco.com/ca/los-alamitos/3502-cerritos-blvd?utm_source=gmb&utm_medium=yext"
+    },
+    {
+      "address": "1087 Baker St, Costa Mesa, CA 92626, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Costa Mesa",
+      "google_maps_url": "https://maps.google.com/?cid=3233562194396333711&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ]
+      },
+      "latitude": 33.679745,
+      "longitude": -117.90281569999999,
+      "name": "El Pollo Norte\u00f1o Costa Mesa",
+      "phone": "(949) 948-8548",
+      "place_id": "ChIJ2SRloRXf3IARj0YgBK_r3yw",
+      "primary_type": "mexican_restaurant",
+      "specials_pages": [],
+      "types": [
+        "mexican_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.elpollonorteno.net/elpollonortenocostamesa?utm_source=google&utm_medium=organic&utm_campaign=gmb&utm_content=cm"
     },
     {
       "address": "13185 Harbor Blvd, Garden Grove, CA 92843, USA",
@@ -54757,10 +54871,10 @@
         "cafe",
         "food_store",
         "manufacturer",
+        "store",
         "restaurant",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "http://ellerbakery.com/"
@@ -54837,11 +54951,11 @@
       "types": [
         "cafe",
         "fast_food_restaurant",
+        "catering_service",
+        "sandwich_shop",
         "vegetarian_restaurant",
         "deli",
         "coffee_shop",
-        "catering_service",
-        "sandwich_shop",
         "meal_takeaway",
         "food_delivery",
         "food_store",
@@ -55007,9 +55121,9 @@
         "coffee_shop",
         "cafe",
         "food_store",
+        "food",
         "store",
         "point_of_interest",
-        "food",
         "establishment"
       ],
       "website_url": "http://endlessquestroasters.com/"
@@ -55389,6 +55503,12 @@
             "open": "16:30"
           }
         ],
+        "monday": [
+          {
+            "close": "22:30",
+            "open": "16:30"
+          }
+        ],
         "saturday": [
           {
             "close": "23:00",
@@ -55425,9 +55545,9 @@
       "specials_pages": [],
       "types": [
         "restaurant",
+        "thai_restaurant",
         "fusion_restaurant",
         "asian_restaurant",
-        "thai_restaurant",
         "bar",
         "food",
         "point_of_interest",
@@ -55808,9 +55928,9 @@
         "donut_shop",
         "bakery",
         "food_store",
+        "food",
         "store",
         "point_of_interest",
-        "food",
         "establishment"
       ],
       "website_url": ""
@@ -55876,8 +55996,8 @@
         "sandwich_shop",
         "meal_takeaway",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -56031,8 +56151,8 @@
       "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
-        "salad_shop",
         "cafeteria",
+        "salad_shop",
         "restaurant",
         "food",
         "point_of_interest",
@@ -56791,50 +56911,7 @@
       "business_status": "OPERATIONAL",
       "city": "Costa Mesa",
       "google_maps_url": "https://maps.google.com/?cid=12410861152788462965&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {
-        "friday": [
-          {
-            "close": "22:00",
-            "open": "11:30"
-          }
-        ],
-        "monday": [
-          {
-            "close": "21:00",
-            "open": "11:30"
-          }
-        ],
-        "saturday": [
-          {
-            "close": "22:00",
-            "open": "11:30"
-          }
-        ],
-        "sunday": [
-          {
-            "close": "21:00",
-            "open": "11:30"
-          }
-        ],
-        "thursday": [
-          {
-            "close": "21:00",
-            "open": "11:30"
-          }
-        ],
-        "tuesday": [
-          {
-            "close": "21:00",
-            "open": "11:30"
-          }
-        ],
-        "wednesday": [
-          {
-            "close": "21:00",
-            "open": "11:30"
-          }
-        ]
-      },
+      "hours": {},
       "latitude": 33.6571673,
       "longitude": -117.90205879999999,
       "name": "Filomena's Italian Kitchen & Market",
@@ -56848,14 +56925,14 @@
         "italian_restaurant",
         "deli",
         "pizza_restaurant",
+        "grocery_store",
+        "food_store",
         "american_restaurant",
         "european_restaurant",
         "restaurant",
-        "grocery_store",
-        "food_store",
-        "store",
-        "point_of_interest",
         "food",
+        "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": "https://filomenascostamesa.com/"
@@ -57235,8 +57312,8 @@
         "food_delivery",
         "restaurant",
         "food",
-        "point_of_interest",
         "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.firehousesubs.com/"
@@ -57531,8 +57608,8 @@
       "specials_pages": [],
       "types": [
         "korean_restaurant",
-        "asian_restaurant",
         "fast_food_restaurant",
+        "asian_restaurant",
         "meal_takeaway",
         "restaurant",
         "food",
@@ -59187,8 +59264,8 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://franksphilly.com/"
@@ -59660,8 +59737,8 @@
         "bakery",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -60988,9 +61065,9 @@
       "types": [
         "bakery",
         "food_store",
-        "store",
-        "point_of_interest",
         "food",
+        "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": ""
@@ -61229,6 +61306,71 @@
         "establishment"
       ],
       "website_url": ""
+    },
+    {
+      "address": "2701 Harbor Blvd D3, Costa Mesa, CA 92626, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Costa Mesa",
+      "google_maps_url": "https://maps.google.com/?cid=9778776194936569013&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "11:00"
+          }
+        ]
+      },
+      "latitude": 33.6717534,
+      "longitude": -117.9198446,
+      "name": "Gina's Pizza",
+      "phone": "(714) 434-1311",
+      "place_id": "ChIJ0ShDJWHf3IARtXw9nSMxtYc",
+      "primary_type": "pizza_restaurant",
+      "specials_pages": [],
+      "types": [
+        "pizza_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://ginaspizza.com/"
     },
     {
       "address": "1526 S Flower St, Santa Ana, CA 92707, USA",
@@ -62195,9 +62337,9 @@
         "donut_shop",
         "bakery",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://www.thelab.com/goodtown"
@@ -63114,8 +63256,8 @@
         "mexican_restaurant",
         "latin_american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://greatmex-costamesa.cloveronline.com/menu/all#BREAKFAST"
@@ -63447,6 +63589,28 @@
       "website_url": "https://order.freshgreenolive.com/"
     },
     {
+      "address": "20382 Newport Blvd, Costa Mesa, CA 92707, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Costa Mesa",
+      "google_maps_url": "https://maps.google.com/?cid=11604594812062551162&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.6675332,
+      "longitude": -117.89165949999997,
+      "name": "Green Planet Licensed Plasma Dispensary",
+      "phone": "",
+      "place_id": "ChIJuUwvXOTf3IARekxUb3_NC6E",
+      "primary_type": "bistro",
+      "specials_pages": [],
+      "types": [
+        "bistro",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://greenmenudispensary.store/"
+    },
+    {
       "address": "4911 Warner Ave Ste 102, Huntington Beach, CA 92649, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -63680,8 +63844,8 @@
         "cafe",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://greenhouse.aramarkcafe.com/en/locationsandmenus/greenhouse/"
@@ -64870,8 +65034,6 @@
       "phone": "(714) 241-1873",
       "place_id": "ChIJ8YJLwmDf3IARIPG_ucmpoRs",
       "primary_type": "hamburger_restaurant",
-      "specials_checked_at": "2026-11-21T20:38:45Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "hamburger_restaurant",
@@ -64883,7 +65045,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://order.habitburger.com/store/60/category"
+      "website_url": "https://www.habitburger.com/locations/costa-mesa/"
     },
     {
       "address": "15122 Goldenwest St Suite A, Huntington Beach, CA 92647, USA",
@@ -65611,8 +65773,8 @@
         "sushi_restaurant",
         "asian_restaurant",
         "seafood_restaurant",
-        "japanese_restaurant",
         "bar",
+        "japanese_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -65862,8 +66024,6 @@
       "phone": "(657) 571-7388",
       "place_id": "ChIJqV4-8rPf3IAROplpDi2ntxY",
       "primary_type": "thai_restaurant",
-      "specials_checked_at": "2026-11-21T20:38:45Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "thai_restaurant",
@@ -65872,7 +66032,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "http://www.hanumanthaieatery.com/"
+      "website_url": "http://hanumanbristol.platepost.io/"
     },
     {
       "address": "13917 Harbor Blvd, Garden Grove, CA 92843, USA",
@@ -66626,13 +66786,13 @@
         ],
         "saturday": [
           {
-            "close": "16:00",
+            "close": "17:00",
             "open": "08:30"
           }
         ],
         "sunday": [
           {
-            "close": "16:00",
+            "close": "14:00",
             "open": "08:30"
           }
         ],
@@ -66645,7 +66805,7 @@
         "tuesday": [
           {
             "close": "16:00",
-            "open": "07:00"
+            "open": "09:00"
           }
         ],
         "wednesday": [
@@ -66665,17 +66825,17 @@
       "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
+        "acai_shop",
         "sandwich_shop",
         "salad_shop",
-        "acai_shop",
-        "brazilian_restaurant",
         "juice_shop",
+        "brazilian_restaurant",
         "brunch_restaurant",
-        "restaurant",
         "food_store",
         "store",
-        "point_of_interest",
+        "restaurant",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://healthy-bistro.com/?utm_source=google"
@@ -68380,11 +68540,11 @@
       "types": [
         "cafe",
         "coffee_shop",
-        "restaurant",
         "food_store",
-        "store",
-        "point_of_interest",
+        "restaurant",
         "food",
+        "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": "http://www.holaadioscoffeeshop.com/"
@@ -68553,8 +68713,8 @@
       ],
       "types": [
         "mexican_restaurant",
-        "burrito_restaurant",
         "taco_restaurant",
+        "burrito_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -69155,8 +69315,8 @@
       "types": [
         "chinese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://orderhongkongexpresscostamesa.com/"
@@ -71740,9 +71900,9 @@
       "types": [
         "breakfast_restaurant",
         "brunch_restaurant",
+        "family_restaurant",
         "diner",
         "american_restaurant",
-        "family_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -72108,7 +72268,7 @@
         "monday": [
           {
             "close": "20:00",
-            "open": "09:30"
+            "open": "10:00"
           }
         ],
         "saturday": [
@@ -72126,19 +72286,19 @@
         "thursday": [
           {
             "close": "20:00",
-            "open": "09:30"
+            "open": "10:00"
           }
         ],
         "tuesday": [
           {
             "close": "20:00",
-            "open": "09:30"
+            "open": "10:00"
           }
         ],
         "wednesday": [
           {
             "close": "20:00",
-            "open": "09:30"
+            "open": "10:00"
           }
         ]
       },
@@ -72172,9 +72332,9 @@
       ],
       "types": [
         "cafeteria",
+        "family_restaurant",
         "scandinavian_restaurant",
         "european_restaurant",
-        "family_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -72504,8 +72664,8 @@
         "italian_restaurant",
         "european_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.il-girasole.com/"
@@ -72846,8 +73006,8 @@
       "specials_pages": [],
       "types": [
         "hamburger_restaurant",
-        "diner",
         "fast_food_restaurant",
+        "diner",
         "american_restaurant",
         "restaurant",
         "food",
@@ -73129,8 +73289,8 @@
         "cafe",
         "food_store",
         "store",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.insitcoffee.com/"
@@ -74065,8 +74225,8 @@
         "japanese_izakaya_restaurant",
         "japanese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://topbusinessesusa.top/details/izakaya-meijiya-ChIJIf7"
@@ -74264,8 +74424,8 @@
         "mediterranean_restaurant",
         "turkish_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://izmirkitchen.com/"
@@ -74520,14 +74680,14 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "breakfast_restaurant",
-        "hamburger_restaurant",
         "dessert_restaurant",
         "chicken_restaurant",
+        "hamburger_restaurant",
         "mexican_restaurant",
         "meal_delivery",
-        "food_delivery",
         "american_restaurant",
+        "food_delivery",
+        "breakfast_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -75109,11 +75269,11 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "breakfast_restaurant",
-        "hamburger_restaurant",
-        "dessert_restaurant",
         "chicken_restaurant",
+        "dessert_restaurant",
         "mexican_restaurant",
+        "hamburger_restaurant",
+        "breakfast_restaurant",
         "meal_delivery",
         "food_delivery",
         "american_restaurant",
@@ -75259,17 +75419,17 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "hamburger_restaurant",
-        "chicken_restaurant",
         "breakfast_restaurant",
+        "chicken_restaurant",
         "dessert_restaurant",
+        "hamburger_restaurant",
         "mexican_restaurant",
         "meal_delivery",
         "food_delivery",
         "american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://locations.jackinthebox.com/us/ca/costa-mesa/2602-newport-blvd?utm_source=google&utm_medium=local&utm_campaign=google-local"
@@ -77297,8 +77457,8 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -78156,6 +78316,36 @@
       "website_url": ""
     },
     {
+      "address": "Malibu, Costa Mesa, CA 92627, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Costa Mesa",
+      "google_maps_url": "https://maps.google.com/?cid=12734699258982105311&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "sunday": [
+          {
+            "close": "11:00",
+            "open": "10:00"
+          }
+        ]
+      },
+      "latitude": 33.6347726,
+      "longitude": -117.92626140000002,
+      "name": "Joybait",
+      "phone": "",
+      "place_id": "ChIJGW0O9l8h3YAR3wAPNYG9urA",
+      "primary_type": "bakery",
+      "specials_pages": [],
+      "types": [
+        "bakery",
+        "food_store",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "122 17th St, Santa Ana, CA 92701, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -78431,8 +78621,8 @@
       ],
       "types": [
         "mexican_restaurant",
-        "latin_american_restaurant",
         "juice_shop",
+        "latin_american_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -79144,7 +79334,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "https://www.southcoastplaza.com/directory/k-soul-food/"
     },
     {
       "address": "6041 Bolsa Ave Unit 3, Huntington Beach, CA 92647, USA",
@@ -79613,8 +79803,8 @@
         "sushi_restaurant",
         "japanese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.instagram.com/kakuregacostamesa/"
@@ -80235,9 +80425,9 @@
       "specials_pages": [],
       "types": [
         "ramen_restaurant",
-        "japanese_curry_restaurant",
         "asian_restaurant",
         "noodle_shop",
+        "japanese_curry_restaurant",
         "japanese_restaurant",
         "restaurant",
         "food",
@@ -80552,8 +80742,8 @@
       "types": [
         "japanese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://katsuyaki-costa-mesa.square.site/"
@@ -82027,7 +82217,7 @@
             "open": "11:00"
           },
           {
-            "close": "00:00",
+            "close": "22:00",
             "open": "17:00"
           }
         ],
@@ -82043,7 +82233,7 @@
         ],
         "saturday": [
           {
-            "close": "00:00",
+            "close": "22:00",
             "open": "11:00"
           }
         ],
@@ -82101,8 +82291,8 @@
         "korean_restaurant",
         "japanese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://ramenbannai.com/"
@@ -83074,7 +83264,7 @@
       "hours": {
         "friday": [
           {
-            "close": "23:00",
+            "close": "23:55",
             "open": "12:00"
           }
         ],
@@ -83086,7 +83276,7 @@
         ],
         "saturday": [
           {
-            "close": "23:00",
+            "close": "23:55",
             "open": "12:00"
           }
         ],
@@ -83118,35 +83308,23 @@
       "latitude": 33.650230199999996,
       "longitude": -117.91137520000001,
       "name": "Koyi Sushi",
-      "phone": "(949) 287-6075",
+      "phone": "(949) 203-4863",
       "place_id": "ChIJH1YNOJvf3IARYwlh892e4PU",
       "primary_type": "sushi_restaurant",
-      "specials_checked_at": "2026-11-21T20:38:45Z",
-      "specials_discovery_version": 4,
-      "specials_pages": [
-        {
-          "confidence": "medium",
-          "discovered_via": "page_text",
-          "label": "Website specials",
-          "url": "http://www.koyisushi.com/?utm_source=google"
-        }
-      ],
+      "specials_pages": [],
       "types": [
         "sushi_restaurant",
         "catering_service",
-        "asian_restaurant",
-        "meal_takeaway",
-        "japanese_izakaya_restaurant",
-        "seafood_restaurant",
+        "buffet_restaurant",
         "food_delivery",
         "japanese_restaurant",
         "restaurant",
+        "food",
         "service",
         "point_of_interest",
-        "food",
         "establishment"
       ],
-      "website_url": "http://www.koyisushi.com/?utm_source=google"
+      "website_url": "https://koyisushiayce.com/?utm_source=google"
     },
     {
       "address": "901 S Coast Dr, Costa Mesa, CA 92626, USA",
@@ -84448,8 +84626,8 @@
         "mexican_restaurant",
         "breakfast_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -84824,9 +85002,9 @@
       "types": [
         "bakery",
         "food_store",
+        "food",
         "store",
         "point_of_interest",
-        "food",
         "establishment"
       ],
       "website_url": ""
@@ -84916,7 +85094,50 @@
       "business_status": "OPERATIONAL",
       "city": "Costa Mesa",
       "google_maps_url": "https://maps.google.com/?cid=4795136331758646550&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {},
+      "hours": {
+        "friday": [
+          {
+            "close": "19:00",
+            "open": "06:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "19:00",
+            "open": "06:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "19:00",
+            "open": "06:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "19:00",
+            "open": "06:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "19:00",
+            "open": "06:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "19:00",
+            "open": "06:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "19:00",
+            "open": "06:30"
+          }
+        ]
+      },
       "latitude": 33.630457,
       "longitude": -117.9111292,
       "name": "La La Land",
@@ -84935,7 +85156,7 @@
       "website_url": "https://www.lalalandcafe.app/?olonwp=JjBtp_vMLk25gkYh_bnoiQ"
     },
     {
-      "address": "2590 Newport Blvd # D, Costa Mesa, CA 92627, USA",
+      "address": "2590 Newport Blvd Suite: D, Costa Mesa, CA 92627, USA",
       "business_status": "OPERATIONAL",
       "city": "Costa Mesa",
       "google_maps_url": "https://maps.google.com/?cid=10409615319306255651&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
@@ -84992,12 +85213,15 @@
       "specials_pages": [],
       "types": [
         "mexican_restaurant",
+        "burrito_restaurant",
+        "taco_restaurant",
+        "breakfast_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "https://lalagunamexicangrill.com/?utm_source=google"
     },
     {
       "address": "841 W 19th St, Costa Mesa, CA 92627, USA",
@@ -85061,8 +85285,8 @@
         "mexican_restaurant",
         "burrito_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://lalomitamexgrill.com/?utm_source=google"
@@ -87411,18 +87635,18 @@
       ],
       "types": [
         "mexican_restaurant",
-        "catering_service",
-        "family_restaurant",
         "fast_food_restaurant",
         "taco_restaurant",
-        "burrito_restaurant",
         "breakfast_restaurant",
+        "burrito_restaurant",
+        "catering_service",
+        "family_restaurant",
         "seafood_restaurant",
         "food_delivery",
         "restaurant",
-        "service",
-        "point_of_interest",
         "food",
+        "point_of_interest",
+        "service",
         "establishment"
       ],
       "website_url": "http://orderlassalsastaqueriaca.mobile-webview2.com/"
@@ -87946,9 +88170,9 @@
       "types": [
         "french_restaurant",
         "hotel",
+        "european_restaurant",
         "lodging",
         "american_restaurant",
-        "european_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -88027,8 +88251,8 @@
           }
         ]
       },
-      "latitude": 33.6882727,
-      "longitude": -117.88809889999999,
+      "latitude": 33.688598299999995,
+      "longitude": -117.8880815,
       "name": "Le Shrimp Noodle Bar (South Coast Plaza)",
       "phone": "(714) 884-4693",
       "place_id": "ChIJoxqlZKDf3IARzotLUHCpIrU",
@@ -89389,8 +89613,8 @@
         "cafe",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://lionandlambcoffee.com/"
@@ -90031,8 +90255,8 @@
       ],
       "types": [
         "pizza_restaurant",
-        "pizza_delivery",
         "fast_food_restaurant",
+        "pizza_delivery",
         "meal_takeaway",
         "meal_delivery",
         "food_delivery",
@@ -90265,8 +90489,8 @@
         "pizza_restaurant",
         "pizza_delivery",
         "fast_food_restaurant",
-        "meal_takeaway",
         "meal_delivery",
+        "meal_takeaway",
         "food_delivery",
         "restaurant",
         "food",
@@ -91260,13 +91484,7 @@
       "hours": {
         "friday": [
           {
-            "close": "22:00",
-            "open": "17:00"
-          }
-        ],
-        "monday": [
-          {
-            "close": "22:00",
+            "close": "23:00",
             "open": "17:00"
           }
         ],
@@ -91332,8 +91550,8 @@
       "types": [
         "cocktail_bar",
         "live_music_venue",
-        "event_venue",
         "bar",
+        "event_venue",
         "point_of_interest",
         "establishment"
       ],
@@ -91784,9 +92002,9 @@
         "coffee_shop",
         "cafe",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "http://longblack.square.site/"
@@ -93327,18 +93545,18 @@
       "types": [
         "vietnamese_restaurant",
         "asian_fusion_restaurant",
-        "catering_service",
         "fusion_restaurant",
-        "family_restaurant",
+        "asian_restaurant",
         "soup_restaurant",
+        "catering_service",
         "dumpling_restaurant",
         "salad_shop",
-        "asian_restaurant",
+        "family_restaurant",
         "food_delivery",
         "restaurant",
+        "food",
         "service",
         "point_of_interest",
-        "food",
         "establishment"
       ],
       "website_url": "http://www.lotusbistronewport.com/#menu"
@@ -94612,11 +94830,11 @@
       "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
-        "latin_american_restaurant",
         "mexican_restaurant",
+        "latin_american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://voltd.top/lupita-s-restaurant"
@@ -95511,7 +95729,7 @@
         "friday": [
           {
             "close": "15:00",
-            "open": "11:30"
+            "open": "11:00"
           },
           {
             "close": "21:00",
@@ -95521,7 +95739,7 @@
         "monday": [
           {
             "close": "15:00",
-            "open": "11:30"
+            "open": "11:00"
           },
           {
             "close": "21:00",
@@ -95531,7 +95749,7 @@
         "saturday": [
           {
             "close": "15:00",
-            "open": "12:00"
+            "open": "11:30"
           },
           {
             "close": "20:30",
@@ -95551,7 +95769,7 @@
         "thursday": [
           {
             "close": "15:00",
-            "open": "11:30"
+            "open": "11:00"
           },
           {
             "close": "21:00",
@@ -95561,7 +95779,7 @@
         "wednesday": [
           {
             "close": "15:00",
-            "open": "11:30"
+            "open": "11:00"
           },
           {
             "close": "21:00",
@@ -96573,8 +96791,8 @@
         "japanese_restaurant",
         "sushi_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.makiyaki19.com/"
@@ -97628,8 +97846,8 @@
         "barbecue_restaurant",
         "japanese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.manpukuus.com/"
@@ -99089,8 +99307,8 @@
         "mexican_restaurant",
         "seafood_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -99502,11 +99720,11 @@
       "types": [
         "mexican_restaurant",
         "steak_house",
-        "seafood_restaurant",
         "sports_bar",
-        "bar",
+        "seafood_restaurant",
         "restaurant",
         "food",
+        "bar",
         "point_of_interest",
         "establishment"
       ],
@@ -102551,17 +102769,17 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "breakfast_restaurant",
         "hamburger_restaurant",
-        "coffee_shop",
-        "cafe",
         "sandwich_shop",
         "american_restaurant",
-        "food_store",
+        "coffee_shop",
+        "cafe",
+        "breakfast_restaurant",
         "restaurant",
+        "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.mcdonalds.com/us/en-us/location/CA/COSTA-MESA/2300-HARBOR-BLVD/24051.html?cid=RF:YXT:GMB::Clicks"
@@ -102699,17 +102917,17 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "breakfast_restaurant",
         "hamburger_restaurant",
         "coffee_shop",
         "cafe",
+        "breakfast_restaurant",
         "sandwich_shop",
         "american_restaurant",
-        "food_store",
         "restaurant",
+        "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://www.mcdonalds.com/us/en-us/location/CA/COSTA-MESA/290-BRISTOL-STREET/34609.html?cid=RF:YXT:GMB::Clicks"
@@ -102774,17 +102992,17 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "breakfast_restaurant",
         "hamburger_restaurant",
         "coffee_shop",
         "cafe",
+        "breakfast_restaurant",
         "sandwich_shop",
         "american_restaurant",
-        "food_store",
         "restaurant",
+        "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://www.mcdonalds.com/us/en-us/location/CA/COSTA-MESA/3141-HARBOR-BLVD/803.html?cid=RF:YXT:GMB::Clicks"
@@ -103139,12 +103357,12 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "breakfast_restaurant",
         "hamburger_restaurant",
-        "coffee_shop",
-        "cafe",
+        "breakfast_restaurant",
         "sandwich_shop",
+        "coffee_shop",
         "american_restaurant",
+        "cafe",
         "food_store",
         "restaurant",
         "food",
@@ -103879,8 +104097,8 @@
         "noodle_shop",
         "japanese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.meijinoodleusa.com/"
@@ -104155,13 +104373,13 @@
       "specials_pages": [],
       "types": [
         "sandwich_shop",
-        "salad_shop",
         "catering_service",
+        "salad_shop",
         "food_delivery",
         "restaurant",
         "food",
-        "point_of_interest",
         "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.mendocinofarms.com/location-directory/orange-county/450-e-17th-st-costa-mesa-ca-92627"
@@ -104734,8 +104952,8 @@
         "cafe",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://coffeedose.cafe/"
@@ -106220,8 +106438,8 @@
         "bakery",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.mochinut.com/"
@@ -106417,8 +106635,8 @@
       "primary_type": "japanese_restaurant",
       "specials_pages": [],
       "types": [
-        "japanese_restaurant",
         "hot_pot_restaurant",
+        "japanese_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -107167,18 +107385,62 @@
     },
     {
       "address": "20048 Santa Ana Ave, Costa Mesa, CA 92626, USA",
-      "business_status": "CLOSED_TEMPORARILY",
+      "business_status": "OPERATIONAL",
       "city": "Costa Mesa",
       "google_maps_url": "https://maps.google.com/?cid=14494476228274010575&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {},
+      "hours": {
+        "friday": [
+          {
+            "close": "00:00",
+            "open": "17:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "00:00",
+            "open": "17:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "00:00",
+            "open": "17:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "00:00",
+            "open": "17:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "00:00",
+            "open": "17:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "00:00",
+            "open": "17:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "00:00",
+            "open": "17:00"
+          }
+        ]
+      },
       "latitude": 33.6657045,
       "longitude": -117.88244059999998,
       "name": "Moon Bay \u6708\u4eae\u6e7e",
-      "phone": "(626) 731-5957",
+      "phone": "(949) 527-2355",
       "place_id": "ChIJ35td1iDf3IARz7mdp1W5Jsk",
-      "primary_type": "restaurant",
+      "primary_type": "chinese_restaurant",
       "specials_pages": [],
       "types": [
+        "chinese_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -107254,9 +107516,9 @@
       "website_url": "https://www.instagram.com/moonchaofficial/"
     },
     {
-      "address": "501 N Fairview St Unit 6, Santa Ana, CA 92703, USA",
+      "address": "1525 Mesa Verde Dr E Ste 116, Costa Mesa, CA 92626, USA",
       "business_status": "OPERATIONAL",
-      "city": "Santa Ana",
+      "city": "Costa Mesa",
       "google_maps_url": "https://maps.google.com/?cid=7802141522308328083&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
       "hours": {
         "friday": [
@@ -107264,16 +107526,10 @@
             "close": "14:00",
             "open": "10:00"
           }
-        ],
-        "saturday": [
-          {
-            "close": "12:00",
-            "open": "08:00"
-          }
         ]
       },
-      "latitude": 33.7490264,
-      "longitude": -117.9042803,
+      "latitude": 33.669746499999995,
+      "longitude": -117.9210084,
       "name": "moonbird bakery",
       "phone": "(949) 607-8007",
       "place_id": "ChIJ0cZ40WDpXkQRk2qDhGDGRmw",
@@ -107283,8 +107539,8 @@
         "bakery",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://moonbirdbakery.com/"
@@ -107297,43 +107553,43 @@
       "hours": {
         "friday": [
           {
-            "close": "22:00",
+            "close": "20:00",
             "open": "06:00"
           }
         ],
         "monday": [
           {
-            "close": "21:00",
+            "close": "20:00",
             "open": "06:00"
           }
         ],
         "saturday": [
           {
-            "close": "22:00",
+            "close": "20:00",
             "open": "06:00"
           }
         ],
         "sunday": [
           {
-            "close": "21:00",
+            "close": "20:00",
             "open": "06:00"
           }
         ],
         "thursday": [
           {
-            "close": "21:00",
+            "close": "20:00",
             "open": "06:00"
           }
         ],
         "tuesday": [
           {
-            "close": "21:00",
+            "close": "20:00",
             "open": "06:00"
           }
         ],
         "wednesday": [
           {
-            "close": "21:00",
+            "close": "20:00",
             "open": "06:00"
           }
         ]
@@ -107349,14 +107605,14 @@
       "specials_pages": [],
       "types": [
         "coffee_shop",
+        "cafe",
         "breakfast_restaurant",
         "coffee_roastery",
-        "cafe",
-        "food_store",
         "restaurant",
+        "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://www.moongoat.online/s/order?location=6J2BBXXF0D82J"
@@ -107491,14 +107747,14 @@
       "types": [
         "coffee_shop",
         "brunch_restaurant",
-        "breakfast_restaurant",
         "coffee_roastery",
         "cafe",
-        "food_store",
+        "breakfast_restaurant",
         "restaurant",
+        "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://moongoatgh.com/"
@@ -108016,14 +108272,14 @@
       "types": [
         "bakery",
         "sandwich_shop",
-        "cafe",
         "french_restaurant",
+        "cafe",
         "european_restaurant",
-        "restaurant",
         "food_store",
-        "store",
-        "point_of_interest",
+        "restaurant",
         "food",
+        "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": "http://moulin.com/"
@@ -108093,8 +108349,8 @@
         "european_restaurant",
         "restaurant",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.moulin.com/"
@@ -110040,9 +110296,9 @@
         "coffee_shop",
         "cafe",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "http://www.neat.coffee/"
@@ -110083,6 +110339,30 @@
       "name": "Neat Coffee (Lions Park)",
       "phone": "",
       "place_id": "ChIJdbrpfwDf3IARxU9YeJGU4QE",
+      "primary_type": "coffee_shop",
+      "specials_pages": [],
+      "types": [
+        "coffee_shop",
+        "cafe",
+        "food_store",
+        "food",
+        "point_of_interest",
+        "store",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
+      "address": "1851 Park Ave, Costa Mesa, CA 92627, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Costa Mesa",
+      "google_maps_url": "https://maps.google.com/?cid=12986316990686266304&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.6411839,
+      "longitude": -117.9220537,
+      "name": "Neat Coffee (Lions Park)",
+      "phone": "",
+      "place_id": "ChIJ2WbaIADf3IARwIN5on-qOLQ",
       "primary_type": "coffee_shop",
       "specials_pages": [],
       "types": [
@@ -110600,9 +110880,9 @@
         "donut_shop",
         "bakery",
         "food_store",
-        "store",
-        "point_of_interest",
         "food",
+        "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": ""
@@ -110796,43 +111076,43 @@
       "hours": {
         "friday": [
           {
-            "close": "00:00",
-            "open": "11:30"
+            "close": "21:00",
+            "open": "12:00"
           }
         ],
         "monday": [
           {
-            "close": "00:00",
+            "close": "21:00",
             "open": "16:00"
           }
         ],
         "saturday": [
           {
-            "close": "00:00",
+            "close": "21:00",
             "open": "12:00"
           }
         ],
         "sunday": [
           {
-            "close": "00:00",
+            "close": "21:00",
             "open": "12:00"
           }
         ],
         "thursday": [
           {
-            "close": "00:00",
+            "close": "21:00",
             "open": "16:00"
           }
         ],
         "tuesday": [
           {
-            "close": "00:00",
+            "close": "21:00",
             "open": "16:00"
           }
         ],
         "wednesday": [
           {
-            "close": "00:00",
+            "close": "21:00",
             "open": "16:00"
           }
         ]
@@ -110856,8 +111136,8 @@
       "types": [
         "barbecue_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.ribcompany.com/"
@@ -111570,8 +111850,8 @@
         "cafe",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://east18cafe.com/"
@@ -111637,8 +111917,8 @@
       "types": [
         "chinese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.no1chinesefoodca.com/?utm_source=gmb&utm_medium=website"
@@ -111903,9 +112183,9 @@
         "coffee_shop",
         "cafe",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://nookcoffeebar.com/"
@@ -112268,8 +112548,8 @@
         "family_restaurant",
         "american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://norms.com/"
@@ -112635,8 +112915,8 @@
           }
         ]
       },
-      "latitude": 33.651815899999995,
-      "longitude": -117.94639370000002,
+      "latitude": 33.651394599999996,
+      "longitude": -117.94654089999997,
       "name": "NUDAE Coffee",
       "phone": "",
       "place_id": "ChIJF48YIwch3YARYlWajUt-CA4",
@@ -112649,8 +112929,8 @@
         "cafe",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.nudaecoffee.com/"
@@ -112766,8 +113046,8 @@
         "italian_restaurant",
         "european_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.nuovoamicopizzapasta.com/"
@@ -114441,6 +114721,70 @@
       "website_url": "http://olamexicankitchen.com/"
     },
     {
+      "address": "3321 Hyland Ave Unit C, Costa Mesa, CA 92626, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Costa Mesa",
+      "google_maps_url": "https://maps.google.com/?cid=9782660918852846773&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "10:00"
+          }
+        ]
+      },
+      "latitude": 33.6951641,
+      "longitude": -117.92575110000001,
+      "name": "Old Mill by Stara",
+      "phone": "(949) 882-0080",
+      "place_id": "ChIJY6N-UqAn3YARtQRSYkb-woc",
+      "primary_type": "restaurant",
+      "specials_pages": [],
+      "types": [
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://oldmillstara.com/"
+    },
+    {
       "address": "7561 Center Ave #49, Huntington Beach, CA 92647, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -115318,8 +115662,8 @@
         "cafe",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.starbucks.com/store-locator/store/75367-102972/orange-coast-college-arts-pavi-2701-fairview-road-costa-mesa-ca-926265563-us"
@@ -116445,65 +116789,6 @@
       "website_url": "https://fountainbowl.com/ozzies-sports-bar/"
     },
     {
-      "address": "2698 Newport Blvd, Costa Mesa, CA 92627, USA",
-      "business_status": "OPERATIONAL",
-      "city": "Costa Mesa",
-      "google_maps_url": "https://maps.google.com/?cid=11972343760519852321&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {
-        "friday": [
-          {
-            "close": "23:00",
-            "open": "17:00"
-          }
-        ],
-        "saturday": [
-          {
-            "close": "23:00",
-            "open": "17:00"
-          }
-        ],
-        "sunday": [
-          {
-            "close": "23:00",
-            "open": "17:00"
-          }
-        ],
-        "thursday": [
-          {
-            "close": "23:00",
-            "open": "17:00"
-          }
-        ],
-        "tuesday": [
-          {
-            "close": "23:00",
-            "open": "17:00"
-          }
-        ],
-        "wednesday": [
-          {
-            "close": "23:00",
-            "open": "17:00"
-          }
-        ]
-      },
-      "latitude": 33.6652327,
-      "longitude": -117.89416879999999,
-      "name": "P10neer",
-      "phone": "(626) 598-3064",
-      "place_id": "ChIJzfn7mjXf3IARIXGmzjdPJqY",
-      "primary_type": "bar",
-      "specials_checked_at": "2026-11-21T20:38:45Z",
-      "specials_discovery_version": 4,
-      "specials_pages": [],
-      "types": [
-        "bar",
-        "point_of_interest",
-        "establishment"
-      ],
-      "website_url": "http://www.pioneer.bar/"
-    },
-    {
       "address": "1180 S Bristol St #107, Santa Ana, CA 92704, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -116765,31 +117050,31 @@
       "hours": {
         "friday": [
           {
-            "close": "14:00",
+            "close": "14:30",
             "open": "07:00"
           }
         ],
         "monday": [
           {
-            "close": "14:00",
+            "close": "14:30",
             "open": "07:00"
           }
         ],
         "thursday": [
           {
-            "close": "14:00",
+            "close": "14:30",
             "open": "07:00"
           }
         ],
         "tuesday": [
           {
-            "close": "14:00",
+            "close": "14:30",
             "open": "07:00"
           }
         ],
         "wednesday": [
           {
-            "close": "14:00",
+            "close": "14:30",
             "open": "07:00"
           }
         ]
@@ -116989,8 +117274,6 @@
       "specials_pages": [],
       "types": [
         "mexican_restaurant",
-        "brunch_restaurant",
-        "event_venue",
         "restaurant",
         "food",
         "point_of_interest",
@@ -117084,11 +117367,11 @@
       "types": [
         "hamburger_restaurant",
         "fast_food_restaurant",
-        "meal_takeaway",
         "american_restaurant",
+        "meal_takeaway",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.palmsnpatties.com/costa-mesa"
@@ -119693,6 +119976,51 @@
       "website_url": "http://www.parkbenchcafe.com/"
     },
     {
+      "address": "2675 Irvine Ave D1, Costa Mesa, CA 92627, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Costa Mesa",
+      "google_maps_url": "https://maps.google.com/?cid=17358572845672617392&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "21:00",
+            "open": "17:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "17:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "21:00",
+            "open": "17:00"
+          }
+        ]
+      },
+      "latitude": 33.658756100000005,
+      "longitude": -117.88512329999999,
+      "name": "Pasta Bar Verde",
+      "phone": "(949) 867-8011",
+      "place_id": "ChIJU9-ClZXf3IARsNUOkggK5vA",
+      "primary_type": "italian_restaurant",
+      "specials_pages": [],
+      "types": [
+        "italian_restaurant",
+        "cocktail_bar",
+        "european_restaurant",
+        "bar",
+        "event_venue",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://verderestaurantcm.com/pasta-bar-verde/"
+    },
+    {
       "address": "16377 Bolsa Chica St, Huntington Beach, CA 92649, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -119822,8 +120150,8 @@
         "bakery",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -123480,8 +123808,8 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -125435,6 +125763,65 @@
       "website_url": "http://pink10.com/"
     },
     {
+      "address": "2698 Newport Blvd, Costa Mesa, CA 92627, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Costa Mesa",
+      "google_maps_url": "https://maps.google.com/?cid=11972343760519852321&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "23:00",
+            "open": "17:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "23:00",
+            "open": "17:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "23:00",
+            "open": "17:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "23:00",
+            "open": "17:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "23:00",
+            "open": "17:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "23:00",
+            "open": "17:00"
+          }
+        ]
+      },
+      "latitude": 33.6652327,
+      "longitude": -117.89416879999999,
+      "name": "PIONEER",
+      "phone": "(626) 598-3064",
+      "place_id": "ChIJzfn7mjXf3IARIXGmzjdPJqY",
+      "primary_type": "bar",
+      "specials_checked_at": "2026-11-21T20:38:45Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://www.pioneer.bar/"
+    },
+    {
       "address": "2010 W Oceanfront, Newport Beach, CA 92663, USA",
       "business_status": "OPERATIONAL",
       "city": "Newport Beach",
@@ -125839,14 +126226,14 @@
       ],
       "types": [
         "italian_restaurant",
+        "shipping_service",
         "catering_service",
         "food_delivery",
-        "shipping_service",
         "european_restaurant",
-        "restaurant",
         "service",
-        "point_of_interest",
+        "restaurant",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://eatatpizzadoro.com/"
@@ -129192,9 +129579,9 @@
         "coffee_roastery",
         "cafe",
         "food_store",
-        "store",
-        "point_of_interest",
         "food",
+        "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": "https://www.portolacoffee.com/"
@@ -129425,18 +129812,18 @@
       "types": [
         "bakery",
         "cake_shop",
-        "italian_restaurant",
         "dessert_shop",
         "confectionery",
-        "european_restaurant",
-        "restaurant",
-        "wholesaler",
         "food_store",
-        "service",
-        "store",
-        "point_of_interest",
+        "wholesaler",
         "manufacturer",
+        "italian_restaurant",
+        "european_restaurant",
+        "store",
+        "service",
+        "restaurant",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.poulsbakery.com/"
@@ -129778,14 +130165,14 @@
       "types": [
         "pizza_restaurant",
         "pizza_delivery",
-        "catering_service",
         "meal_takeaway",
         "meal_delivery",
+        "catering_service",
         "food_delivery",
         "restaurant",
         "food",
-        "point_of_interest",
         "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://locations.princestreetpizza.com/costa-mesa"
@@ -129871,10 +130258,10 @@
         "breakfast_restaurant",
         "catering_service",
         "food_delivery",
-        "restaurant",
         "service",
-        "point_of_interest",
+        "restaurant",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -130205,17 +130592,17 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "brunch_restaurant",
         "juice_shop",
-        "salad_shop",
-        "breakfast_restaurant",
-        "cafe",
-        "catering_service",
+        "brunch_restaurant",
         "sandwich_shop",
+        "cafe",
+        "salad_shop",
+        "catering_service",
         "food_delivery",
+        "breakfast_restaurant",
         "food",
-        "point_of_interest",
         "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.puravidamiami.com/locations/california/southcoastplaza"
@@ -132213,8 +132600,8 @@
         "bakery",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.randysdonuts.com/"
@@ -133530,8 +133917,8 @@
         "cafe",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -133983,8 +134370,8 @@
       "types": [
         "american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -134447,8 +134834,8 @@
       "types": [
         "restaurant",
         "mexican_restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.romansmexicanrestaurantca.com/"
@@ -134718,11 +135105,11 @@
         "coffee_shop",
         "cafe",
         "american_restaurant",
-        "food_store",
         "restaurant",
+        "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "http://www.eatatrooster.com/"
@@ -134909,7 +135296,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "https://www.instagram.com/rosas.antojitos/"
     },
     {
       "address": "1011 S Fairview St, Santa Ana, CA 92704, USA",
@@ -135671,6 +136058,30 @@
       "website_url": "http://rubens-tortilleria.edan.io/"
     },
     {
+      "address": "Costa Mesa, CA 92626, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Costa Mesa",
+      "google_maps_url": "https://maps.google.com/?cid=12959889713305191541&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.663843899999996,
+      "longitude": -117.9047429,
+      "name": "Rubi Carrillo",
+      "phone": "",
+      "place_id": "ChIJMUJUFQDf3IARdYTLoQfH2rM",
+      "primary_type": "coffee_shop",
+      "specials_pages": [],
+      "types": [
+        "coffee_shop",
+        "cafe",
+        "food_store",
+        "food",
+        "point_of_interest",
+        "store",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "19035 Goldenwest St Ste 101, Huntington Beach, CA 92648, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -136378,15 +136789,13 @@
       "phone": "(714) 884-3189",
       "place_id": "ChIJ62DBzxvf3IAR_fJBtMmoxMc",
       "primary_type": "bar",
-      "specials_checked_at": "2026-11-21T20:38:45Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "bar",
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://www.thelab.com/ruinbar"
+      "website_url": "https://www.theruinbar.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=4106112777195380204"
     },
     {
       "address": "9430 Warner Ave A, Fountain Valley, CA 92708, USA",
@@ -137509,11 +137918,11 @@
       "types": [
         "cafe",
         "coffee_shop",
-        "restaurant",
         "food_store",
-        "store",
-        "point_of_interest",
+        "restaurant",
         "food",
+        "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": "http://www.saltyhorse.co/"
@@ -137534,8 +137943,8 @@
       "types": [
         "american_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -139821,12 +140230,12 @@
         }
       ],
       "types": [
-        "fine_dining_restaurant",
-        "steak_house",
         "vegan_restaurant",
-        "vegetarian_restaurant",
+        "steak_house",
+        "fine_dining_restaurant",
         "seafood_restaurant",
         "meal_takeaway",
+        "vegetarian_restaurant",
         "wine_bar",
         "american_restaurant",
         "bar",
@@ -139972,8 +140381,8 @@
       "types": [
         "wine_bar",
         "bar",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://semitropicwines.com/"
@@ -140489,8 +140898,8 @@
         "food_delivery",
         "restaurant",
         "food",
-        "point_of_interest",
         "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.sessionswcd.com/"
@@ -142400,43 +142809,43 @@
         "friday": [
           {
             "close": "15:00",
-            "open": "05:00"
+            "open": "06:00"
           }
         ],
         "monday": [
           {
             "close": "15:00",
-            "open": "05:00"
+            "open": "06:00"
           }
         ],
         "saturday": [
           {
-            "close": "15:00",
-            "open": "05:00"
+            "close": "14:00",
+            "open": "07:00"
           }
         ],
         "sunday": [
           {
-            "close": "15:00",
-            "open": "05:00"
+            "close": "14:00",
+            "open": "07:00"
           }
         ],
         "thursday": [
           {
             "close": "15:00",
-            "open": "05:00"
+            "open": "06:00"
           }
         ],
         "tuesday": [
           {
             "close": "15:00",
-            "open": "05:00"
+            "open": "06:00"
           }
         ],
         "wednesday": [
           {
             "close": "15:00",
-            "open": "05:00"
+            "open": "06:00"
           }
         ]
       },
@@ -142453,9 +142862,9 @@
         "bagel_shop",
         "bakery",
         "food_store",
+        "food",
         "store",
         "point_of_interest",
-        "food",
         "establishment"
       ],
       "website_url": "https://shirleysbagels.com/"
@@ -143113,7 +143522,7 @@
         "friday": [
           {
             "close": "21:00",
-            "open": "11:30"
+            "open": "11:00"
           }
         ],
         "monday": [
@@ -143300,8 +143709,8 @@
         "bakery",
         "food_store",
         "store",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.simplysweetcakery.com/"
@@ -143817,17 +144226,17 @@
       ],
       "types": [
         "sushi_restaurant",
-        "cocktail_bar",
         "asian_restaurant",
-        "seafood_restaurant",
+        "cocktail_bar",
         "catering_service",
-        "japanese_restaurant",
         "food_delivery",
+        "seafood_restaurant",
         "bar",
+        "japanese_restaurant",
         "restaurant",
         "food",
-        "point_of_interest",
         "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://skybaysushi.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp"
@@ -144088,8 +144497,8 @@
         "snack_bar",
         "meal_takeaway",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -145126,23 +145535,20 @@
       ],
       "types": [
         "fast_food_restaurant",
-        "breakfast_restaurant",
-        "hot_dog_stand",
+        "hot_dog_restaurant",
+        "chicken_restaurant",
         "hamburger_restaurant",
+        "family_restaurant",
+        "breakfast_restaurant",
         "ice_cream_shop",
         "dessert_shop",
-        "chicken_restaurant",
-        "meal_takeaway",
-        "shipping_service",
-        "hot_dog_restaurant",
         "confectionery",
         "american_restaurant",
-        "food_store",
         "restaurant",
+        "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "service",
-        "store",
         "establishment"
       ],
       "website_url": "http://www.sonicdrivein.com/locations/us/ca/costa-mesa/3095-harbor-boulevard/store-6267?utm_source=google-my-business&utm_medium=organic&utm_campaign=website-link&y_source=1_MjAzMzczMDY0Mi03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
@@ -145563,6 +145969,27 @@
       "name": "South Coast Pizza Parlors",
       "phone": "(714) 546-3963",
       "place_id": "ChIJr3FxX-TY3IARaWFRYb6i69k",
+      "primary_type": "restaurant",
+      "specials_pages": [],
+      "types": [
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
+      "address": "Costa Mesa, CA 92626, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Costa Mesa",
+      "google_maps_url": "https://maps.google.com/?cid=13642133749573347093&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.663843899999996,
+      "longitude": -117.9047429,
+      "name": "South Coast Plaza",
+      "phone": "",
+      "place_id": "ChIJOV3bIADf3IARFeevuV2YUr0",
       "primary_type": "restaurant",
       "specials_pages": [],
       "types": [
@@ -146363,73 +146790,6 @@
       "website_url": "https://www.starbucks.com/stores/8822-292098/ca/huntington-beach/20100-magnolia-st-suite-101-huntington-beach"
     },
     {
-      "address": "2096 Harbor Blvd, Costa Mesa, CA 92627, USA",
-      "business_status": "OPERATIONAL",
-      "city": "Costa Mesa",
-      "google_maps_url": "https://maps.google.com/?cid=2081296106295388626&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {
-        "friday": [
-          {
-            "close": "22:00",
-            "open": "04:30"
-          }
-        ],
-        "monday": [
-          {
-            "close": "22:00",
-            "open": "04:30"
-          }
-        ],
-        "saturday": [
-          {
-            "close": "22:00",
-            "open": "04:30"
-          }
-        ],
-        "sunday": [
-          {
-            "close": "22:00",
-            "open": "05:30"
-          }
-        ],
-        "thursday": [
-          {
-            "close": "22:00",
-            "open": "04:30"
-          }
-        ],
-        "tuesday": [
-          {
-            "close": "22:00",
-            "open": "04:30"
-          }
-        ],
-        "wednesday": [
-          {
-            "close": "22:00",
-            "open": "04:30"
-          }
-        ]
-      },
-      "latitude": 33.65049,
-      "longitude": -117.91870999999998,
-      "name": "Starbucks",
-      "phone": "(949) 613-5863",
-      "place_id": "ChIJmzzhwoff3IAR0ukjEMg_4hw",
-      "primary_type": "coffee_shop",
-      "specials_pages": [],
-      "types": [
-        "coffee_shop",
-        "cafe",
-        "food_store",
-        "store",
-        "point_of_interest",
-        "food",
-        "establishment"
-      ],
-      "website_url": ""
-    },
-    {
       "address": "2301 N Tustin Ave, Santa Ana, CA 92705, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -146588,9 +146948,9 @@
         "coffee_shop",
         "cafe",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": ""
@@ -148804,6 +149164,73 @@
       "website_url": "https://www.starbucks.com/store-locator/store/7638"
     },
     {
+      "address": "2096 Harbor Blvd, Costa Mesa, CA 92627, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Costa Mesa",
+      "google_maps_url": "https://maps.google.com/?cid=2081296106295388626&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "22:00",
+            "open": "04:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "22:00",
+            "open": "04:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "22:00",
+            "open": "04:30"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "22:00",
+            "open": "05:30"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "22:00",
+            "open": "04:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "22:00",
+            "open": "04:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "22:00",
+            "open": "04:30"
+          }
+        ]
+      },
+      "latitude": 33.65049,
+      "longitude": -117.91870999999998,
+      "name": "Starbucks Coffee Company",
+      "phone": "(949) 613-5863",
+      "place_id": "ChIJmzzhwoff3IAR0ukjEMg_4hw",
+      "primary_type": "coffee_shop",
+      "specials_pages": [],
+      "types": [
+        "coffee_shop",
+        "cafe",
+        "food_store",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "2122 SE Bristol St, Newport Beach, CA 92660, USA",
       "business_status": "OPERATIONAL",
       "city": "Newport Beach",
@@ -148993,13 +149420,13 @@
         ],
         "saturday": [
           {
-            "close": "20:00",
+            "close": "19:30",
             "open": "04:30"
           }
         ],
         "sunday": [
           {
-            "close": "20:00",
+            "close": "19:30",
             "open": "04:30"
           }
         ],
@@ -149028,23 +149455,21 @@
       "phone": "(657) 269-1288",
       "place_id": "ChIJYwouUAHf3IARcWh5IX59Xcw",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-21T20:38:45Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
         "internet_cafe",
-        "breakfast_restaurant",
         "cafe",
-        "food_store",
+        "breakfast_restaurant",
+        "service",
         "restaurant",
+        "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "service",
-        "store",
         "establishment"
       ],
-      "website_url": "https://www.starbucks.com/store-locator/store/1008976/"
+      "website_url": "https://www.starbucks.com/stores/22637-222604/ca/costa-mesa/250-bristol-st-costa-mesa"
     },
     {
       "address": "2523 Eastbluff Dr, Newport Beach, CA 92660, USA",
@@ -149187,7 +149612,7 @@
       "website_url": "https://www.starbucks.com/store-locator/store/19458"
     },
     {
-      "address": "2590 Newport Blvd, Costa Mesa, CA 92627, USA",
+      "address": "2590 Newport Blvd Ste A, Costa Mesa, CA 92627, USA",
       "business_status": "OPERATIONAL",
       "city": "Costa Mesa",
       "google_maps_url": "https://maps.google.com/?cid=3300939297129166140&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
@@ -149241,23 +149666,21 @@
       "phone": "(949) 642-3667",
       "place_id": "ChIJ768QSgrf3IARPPWCNs1Kzy0",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-21T20:38:45Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
-        "internet_cafe",
         "breakfast_restaurant",
+        "internet_cafe",
         "cafe",
-        "restaurant",
         "food_store",
         "service",
-        "store",
-        "point_of_interest",
+        "restaurant",
         "food",
+        "point_of_interest",
+        "store",
         "establishment"
       ],
-      "website_url": "https://www.starbucks.com/store-locator/store/8624/"
+      "website_url": "https://www.starbucks.com/stores/11093-104235/ca/costa-mesa/2590-newport-blvd-suite-a-costa-mesa"
     },
     {
       "address": "2660 San Miguel Dr, Newport Beach, CA 92660, USA",
@@ -149525,19 +149948,17 @@
       "phone": "(714) 979-0372",
       "place_id": "ChIJk8vE4Vvf3IARZstxFfNSLjE",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-21T20:38:45Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
         "cafe",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
-      "website_url": "https://www.starbucks.com/store-locator/store/65467"
+      "website_url": "https://www.starbucks.com/stores/15820-142347/ca/costa-mesa/3030-harbor-blvd-ste-a-costa-mesa"
     },
     {
       "address": "3100 W Balboa Blvd, Newport Beach, CA 92663, USA",
@@ -149730,8 +150151,6 @@
       "phone": "(949) 244-2082",
       "place_id": "ChIJQ1m00Trf3IAR7yro8EUyKCw",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-21T20:38:45Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
@@ -149741,12 +150160,12 @@
         "food_store",
         "restaurant",
         "food",
-        "point_of_interest",
         "service",
         "store",
+        "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://www.starbucks.com/store-locator/store/1013066/"
+      "website_url": "https://www.starbucks.com/stores/26039-243267/ca/costa-mesa/3333-bear-st-costa-mesa"
     },
     {
       "address": "377 Pacific Coast Hwy Ste A, Newport Beach, CA 92660, USA",
@@ -149943,8 +150362,6 @@
       "phone": "(949) 515-3510",
       "place_id": "ChIJU-FNX-7f3IAR4TPAf2fZVas",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-21T20:38:45Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
@@ -149954,12 +150371,12 @@
         "food_store",
         "restaurant",
         "food",
-        "point_of_interest",
         "service",
         "store",
+        "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://www.starbucks.com/store-locator/store/113205/"
+      "website_url": "https://www.starbucks.com/stores/15007-192684/ca/costa-mesa/450-e-17th-st-costa-mesa"
     },
     {
       "address": "4501 Jamboree Rd, Newport Beach, CA 92660, USA",
@@ -150033,6 +150450,77 @@
         "establishment"
       ],
       "website_url": "https://www.starbucks.com/store-locator/store/8717/"
+    },
+    {
+      "address": "545 Anton Blvd Suite 101, Costa Mesa, CA 92626, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Costa Mesa",
+      "google_maps_url": "https://maps.google.com/?cid=11766808430210323833&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "20:00",
+            "open": "04:30"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:00",
+            "open": "04:30"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:00",
+            "open": "05:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "20:00",
+            "open": "05:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "20:00",
+            "open": "04:30"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "20:00",
+            "open": "04:30"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "20:00",
+            "open": "04:30"
+          }
+        ]
+      },
+      "latitude": 33.68992,
+      "longitude": -117.87755,
+      "name": "Starbucks Coffee Company",
+      "phone": "(714) 557-4377",
+      "place_id": "ChIJaa6BXN_e3IAReRXCjuwZTKM",
+      "primary_type": "coffee_shop",
+      "specials_pages": [],
+      "types": [
+        "coffee_shop",
+        "internet_cafe",
+        "breakfast_restaurant",
+        "cafe",
+        "food_store",
+        "restaurant",
+        "food",
+        "service",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://www.starbucks.com/stores/6466-56439/ca/costa-mesa/545-anton-blvd-suite-101-costa-mesa"
     },
     {
       "address": "5922 Edinger Ave, Huntington Beach, CA 92649, USA",
@@ -150432,8 +150920,6 @@
       "phone": "(714) 429-1782",
       "place_id": "ChIJe6u6TTrf3IARhDaOq0mip9U",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-21T20:38:45Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
@@ -150443,12 +150929,12 @@
         "food_store",
         "restaurant",
         "food",
-        "point_of_interest",
         "service",
         "store",
+        "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://www.starbucks.com/store-locator/store/15894/"
+      "website_url": "https://www.starbucks.com/stores/5302-446/ca/costa-mesa/901-s-coast-dr-costa-mesa"
     },
     {
       "address": "9025 Warner Ave A, Fountain Valley, CA 92708, USA",
@@ -150658,79 +151144,6 @@
         "establishment"
       ],
       "website_url": "https://www.starbucks.com/store-locator/store/14084/"
-    },
-    {
-      "address": "Center, 545 Anton Blvd, Costa Mesa, CA 92626, USA",
-      "business_status": "OPERATIONAL",
-      "city": "Costa Mesa",
-      "google_maps_url": "https://maps.google.com/?cid=11766808430210323833&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {
-        "friday": [
-          {
-            "close": "20:00",
-            "open": "04:30"
-          }
-        ],
-        "monday": [
-          {
-            "close": "20:00",
-            "open": "04:30"
-          }
-        ],
-        "saturday": [
-          {
-            "close": "20:00",
-            "open": "05:00"
-          }
-        ],
-        "sunday": [
-          {
-            "close": "20:00",
-            "open": "05:00"
-          }
-        ],
-        "thursday": [
-          {
-            "close": "20:00",
-            "open": "04:30"
-          }
-        ],
-        "tuesday": [
-          {
-            "close": "20:00",
-            "open": "04:30"
-          }
-        ],
-        "wednesday": [
-          {
-            "close": "20:00",
-            "open": "04:30"
-          }
-        ]
-      },
-      "latitude": 33.68992,
-      "longitude": -117.87755,
-      "name": "Starbucks Coffee Company",
-      "phone": "(714) 557-4377",
-      "place_id": "ChIJaa6BXN_e3IAReRXCjuwZTKM",
-      "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-21T20:38:45Z",
-      "specials_discovery_version": 4,
-      "specials_pages": [],
-      "types": [
-        "coffee_shop",
-        "internet_cafe",
-        "breakfast_restaurant",
-        "cafe",
-        "food_store",
-        "restaurant",
-        "food",
-        "point_of_interest",
-        "service",
-        "store",
-        "establishment"
-      ],
-      "website_url": "https://www.starbucks.com/store-locator/store/16493/"
     },
     {
       "address": "MacArthur & Hutton Centre, 2 Hutton Centre Dr, Santa Ana, CA 92707, USA",
@@ -151709,43 +152122,43 @@
       "hours": {
         "friday": [
           {
-            "close": "22:00",
+            "close": "23:00",
             "open": "15:00"
           }
         ],
         "monday": [
           {
-            "close": "22:00",
+            "close": "23:00",
             "open": "15:00"
           }
         ],
         "saturday": [
           {
-            "close": "22:00",
+            "close": "23:00",
             "open": "15:00"
           }
         ],
         "sunday": [
           {
-            "close": "22:00",
+            "close": "23:00",
             "open": "15:00"
           }
         ],
         "thursday": [
           {
-            "close": "22:00",
+            "close": "23:00",
             "open": "15:00"
           }
         ],
         "tuesday": [
           {
-            "close": "22:00",
+            "close": "23:00",
             "open": "15:00"
           }
         ],
         "wednesday": [
           {
-            "close": "22:00",
+            "close": "23:00",
             "open": "15:00"
           }
         ]
@@ -151762,7 +152175,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "https://www.strayssaloon.com/#"
     },
     {
       "address": "1510 Century Blvd, Santa Ana, CA 92703, USA",
@@ -152428,13 +152841,13 @@
       "types": [
         "sandwich_shop",
         "fast_food_restaurant",
-        "catering_service",
         "meal_takeaway",
+        "catering_service",
         "food_delivery",
         "restaurant",
         "food",
-        "point_of_interest",
         "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://restaurants.subway.com/united-states/ca/costa-mesa/1175-baker-street?utm_source=yxt-goog&utm_medium=local&utm_term=acq&utm_content=49775&utm_campaign=evergreen-2020&y_source=1_MTQ5MDU4MDUtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
@@ -153728,20 +154141,20 @@
       ],
       "types": [
         "sandwich_shop",
-        "catering_service",
         "fast_food_restaurant",
         "salad_shop",
+        "catering_service",
+        "meal_delivery",
         "deli",
         "bakery",
         "confectionery",
-        "meal_delivery",
         "food_delivery",
-        "restaurant",
         "food_store",
+        "restaurant",
+        "food",
+        "point_of_interest",
         "service",
         "store",
-        "point_of_interest",
-        "food",
         "establishment"
       ],
       "website_url": "https://www.subway.com/en-us"
@@ -155193,12 +155606,12 @@
         "sandwich_shop",
         "fast_food_restaurant",
         "catering_service",
-        "meal_takeaway",
         "food_delivery",
+        "meal_takeaway",
         "restaurant",
         "food",
-        "point_of_interest",
         "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://restaurants.subway.com/united-states/ca/costa-mesa/901-s-coast-drive?utm_source=yxt-goog&utm_medium=local&utm_term=acq&utm_content=23665&utm_campaign=evergreen-2020&y_source=1_MTQ5MTEyNDgtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
@@ -155829,9 +156242,9 @@
       "specials_pages": [],
       "types": [
         "restaurant",
+        "sushi_restaurant",
         "asian_restaurant",
         "buffet_restaurant",
-        "sushi_restaurant",
         "japanese_restaurant",
         "food",
         "point_of_interest",
@@ -156035,8 +156448,8 @@
         "bakery",
         "food_store",
         "store",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -157056,38 +157469,62 @@
       "hours": {
         "friday": [
           {
-            "close": "22:00",
+            "close": "14:00",
             "open": "11:30"
+          },
+          {
+            "close": "22:00",
+            "open": "17:00"
           }
         ],
         "saturday": [
           {
-            "close": "22:00",
+            "close": "14:00",
             "open": "11:30"
+          },
+          {
+            "close": "22:00",
+            "open": "17:00"
           }
         ],
         "sunday": [
           {
-            "close": "21:00",
+            "close": "14:00",
             "open": "11:30"
+          },
+          {
+            "close": "21:00",
+            "open": "17:00"
           }
         ],
         "thursday": [
           {
-            "close": "22:00",
+            "close": "14:00",
             "open": "11:30"
+          },
+          {
+            "close": "22:00",
+            "open": "17:00"
           }
         ],
         "tuesday": [
           {
-            "close": "22:00",
+            "close": "14:00",
             "open": "11:30"
+          },
+          {
+            "close": "22:00",
+            "open": "17:00"
           }
         ],
         "wednesday": [
           {
-            "close": "22:00",
+            "close": "14:00",
             "open": "11:30"
+          },
+          {
+            "close": "22:00",
+            "open": "17:00"
           }
         ]
       },
@@ -157101,8 +157538,8 @@
       "types": [
         "japanese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -157567,8 +158004,6 @@
       "phone": "(949) 645-5502",
       "place_id": "ChIJ50Tz-p3f3IAR7X1KIsC-R9A",
       "primary_type": "japanese_restaurant",
-      "specials_checked_at": "2026-11-21T20:38:45Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "japanese_restaurant",
@@ -157578,7 +158013,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "http://sushishojapaneseca.com/"
+      "website_url": "https://sushishocostamesa.com/"
     },
     {
       "address": "100 West Coast Hwy Ste 202, Newport Beach, CA 92663, USA",
@@ -157724,8 +158159,8 @@
         "japanese_restaurant",
         "sushi_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://sushitownoc.com/"
@@ -157803,16 +158238,16 @@
       ],
       "types": [
         "bakery",
-        "cake_shop",
         "dessert_shop",
+        "cake_shop",
         "confectionery",
-        "wholesaler",
         "food_store",
-        "service",
-        "store",
-        "point_of_interest",
+        "wholesaler",
         "manufacturer",
         "food",
+        "point_of_interest",
+        "service",
+        "store",
         "establishment"
       ],
       "website_url": "https://susiecakes.com/locations/costa-mesa"
@@ -158601,13 +159036,13 @@
       "specials_pages": [],
       "types": [
         "salad_shop",
-        "vegetarian_restaurant",
         "meal_takeaway",
+        "vegetarian_restaurant",
         "shipping_service",
+        "service",
         "restaurant",
         "food",
         "point_of_interest",
-        "service",
         "establishment"
       ],
       "website_url": "https://www.sweetgreen.com/locations/costa-mesa"
@@ -159331,7 +159766,7 @@
         "friday": [
           {
             "close": "03:00",
-            "open": "09:00"
+            "open": "10:00"
           }
         ],
         "monday": [
@@ -159347,6 +159782,12 @@
           }
         ],
         "sunday": [
+          {
+            "close": "01:00",
+            "open": "09:00"
+          }
+        ],
+        "thursday": [
           {
             "close": "01:00",
             "open": "09:00"
@@ -159383,10 +159824,10 @@
       ],
       "types": [
         "fast_food_restaurant",
-        "burrito_restaurant",
         "taco_restaurant",
         "mexican_restaurant",
         "meal_takeaway",
+        "burrito_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -159906,7 +160347,7 @@
         "friday": [
           {
             "close": "05:00",
-            "open": "09:00"
+            "open": "10:00"
           }
         ],
         "monday": [
@@ -159922,6 +160363,12 @@
           }
         ],
         "sunday": [
+          {
+            "close": "03:00",
+            "open": "09:00"
+          }
+        ],
+        "thursday": [
           {
             "close": "03:00",
             "open": "09:00"
@@ -159958,12 +160405,12 @@
       ],
       "types": [
         "fast_food_restaurant",
-        "breakfast_restaurant",
-        "vegetarian_restaurant",
-        "tex_mex_restaurant",
         "mexican_restaurant",
+        "tex_mex_restaurant",
         "meal_takeaway",
+        "vegetarian_restaurant",
         "american_restaurant",
+        "breakfast_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -160053,12 +160500,12 @@
         "friday": [
           {
             "close": "04:00",
-            "open": "08:00"
+            "open": "10:00"
           }
         ],
         "monday": [
           {
-            "close": "03:00",
+            "close": "22:00",
             "open": "08:00"
           }
         ],
@@ -160069,6 +160516,12 @@
           }
         ],
         "sunday": [
+          {
+            "close": "03:00",
+            "open": "08:00"
+          }
+        ],
+        "thursday": [
           {
             "close": "03:00",
             "open": "08:00"
@@ -160105,11 +160558,11 @@
       ],
       "types": [
         "fast_food_restaurant",
-        "tex_mex_restaurant",
-        "burrito_restaurant",
         "taco_restaurant",
         "mexican_restaurant",
+        "tex_mex_restaurant",
         "meal_takeaway",
+        "burrito_restaurant",
         "american_restaurant",
         "restaurant",
         "food",
@@ -163144,6 +163597,75 @@
       "website_url": "https://www.instagram.com/tacoslindomichoacan?igsh=MzRlODBiNWFlZA=="
     },
     {
+      "address": "2300 Harbor Blvd, Costa Mesa, CA 92626, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Costa Mesa",
+      "google_maps_url": "https://maps.google.com/?cid=1283573978149371790&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "23:00",
+            "open": "09:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "22:00",
+            "open": "09:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "23:00",
+            "open": "09:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "22:00",
+            "open": "09:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "22:00",
+            "open": "09:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "22:00",
+            "open": "09:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "22:00",
+            "open": "09:00"
+          }
+        ]
+      },
+      "latitude": 33.6566295,
+      "longitude": -117.91694940000001,
+      "name": "Tacos Los G\u00fcichos",
+      "phone": "",
+      "place_id": "ChIJ_XhTqhbf3IARjj-Hgrsr0BE",
+      "primary_type": "taco_restaurant",
+      "specials_pages": [],
+      "types": [
+        "taco_restaurant",
+        "fast_food_restaurant",
+        "mexican_restaurant",
+        "breakfast_restaurant",
+        "meal_takeaway",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "2423 S Anne St, Santa Ana, CA 92704, USA",
       "business_status": "OPERATIONAL",
       "city": "Santa Ana",
@@ -163354,7 +163876,7 @@
         ],
         "monday": [
           {
-            "close": "22:00",
+            "close": "21:00",
             "open": "10:00"
           }
         ],
@@ -163366,7 +163888,7 @@
         ],
         "sunday": [
           {
-            "close": "22:00",
+            "close": "21:00",
             "open": "10:00"
           }
         ],
@@ -164580,8 +165102,8 @@
         "japanese_izakaya_restaurant",
         "japanese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -167049,7 +167571,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "https://www.tenderfix.com/info/faq"
     },
     {
       "address": "4955 Katella Ave Rm 105, Cypress, CA 90720, USA",
@@ -169725,10 +170247,53 @@
     },
     {
       "address": "1534 Adams Ave A, Costa Mesa, CA 92626, USA",
-      "business_status": "CLOSED_TEMPORARILY",
+      "business_status": "OPERATIONAL",
       "city": "Costa Mesa",
       "google_maps_url": "https://maps.google.com/?cid=11452361508862046239&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {},
+      "hours": {
+        "friday": [
+          {
+            "close": "16:00",
+            "open": "07:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "16:00",
+            "open": "07:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "16:00",
+            "open": "07:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "16:00",
+            "open": "07:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "16:00",
+            "open": "07:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "16:00",
+            "open": "07:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "16:00",
+            "open": "07:00"
+          }
+        ]
+      },
       "latitude": 33.6736265,
       "longitude": -117.92107519999999,
       "name": "The Caffeine Club",
@@ -169740,9 +170305,9 @@
         "coffee_shop",
         "cafe",
         "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://order.toasttab.com/online/the-caffeine-club-costa-mesa"
@@ -172662,8 +173227,8 @@
         "cafe",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://themooncoffee.com/"
@@ -173208,8 +173773,11 @@
       ],
       "types": [
         "pizza_restaurant",
-        "meal_takeaway",
+        "pizza_delivery",
+        "meal_delivery",
         "family_restaurant",
+        "food_delivery",
+        "meal_takeaway",
         "restaurant",
         "food",
         "point_of_interest",
@@ -173500,13 +174068,13 @@
       "types": [
         "cake_shop",
         "bakery",
-        "wholesaler",
         "food_store",
-        "service",
-        "store",
-        "point_of_interest",
+        "wholesaler",
         "manufacturer",
+        "store",
+        "service",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://thequeensbaker.wixsite.com/the-queens-bakery"
@@ -173635,8 +174203,8 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://candelariatomas.goherbalife.com/"
@@ -174617,16 +175185,16 @@
       "specials_pages": [],
       "types": [
         "lounge_bar",
-        "gastropub",
-        "live_music_venue",
+        "sports_complex",
         "night_club",
+        "live_music_venue",
         "event_venue",
+        "gastropub",
         "bar",
         "restaurant",
-        "sports_complex",
+        "food",
         "sports_activity_location",
         "point_of_interest",
-        "food",
         "establishment"
       ],
       "website_url": "https://www.wayfarercm.com/"
@@ -175081,13 +175649,13 @@
         ],
         "thursday": [
           {
-            "close": "21:00",
+            "close": "22:00",
             "open": "16:30"
           }
         ],
         "wednesday": [
           {
-            "close": "21:00",
+            "close": "22:00",
             "open": "16:30"
           }
         ]
@@ -175109,6 +175677,27 @@
         "establishment"
       ],
       "website_url": "https://thirdplacecm.com/"
+    },
+    {
+      "address": "Costa Mesa, CA 92626, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Costa Mesa",
+      "google_maps_url": "https://maps.google.com/?cid=18178333818624506669&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.683599099999995,
+      "longitude": -117.91982499999999,
+      "name": "THOP RESTAURANT",
+      "phone": "",
+      "place_id": "ChIJ20oPkFnf3IARLXuVi0tqRvw",
+      "primary_type": "restaurant",
+      "specials_pages": [],
+      "types": [
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
     },
     {
       "address": "9556 Hamilton Ave, Huntington Beach, CA 92646, USA",
@@ -175599,6 +176188,77 @@
         "establishment"
       ],
       "website_url": "https://www.tierramiacoffee.com/"
+    },
+    {
+      "address": "1700 Placentia Ave, Costa Mesa, CA 92627, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Costa Mesa",
+      "google_maps_url": "https://maps.google.com/?cid=5390606694695149169&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "02:00",
+            "open": "10:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "02:00",
+            "open": "09:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "22:00",
+            "open": "09:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "02:00",
+            "open": "10:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "22:00",
+            "open": "10:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "00:30",
+            "open": "10:00"
+          }
+        ]
+      },
+      "latitude": 33.6363858,
+      "longitude": -117.9316182,
+      "name": "Tiki Bar",
+      "phone": "(949) 270-6262",
+      "place_id": "ChIJKyW2WXEg3YARcZ4laTpIz0o",
+      "primary_type": "bar",
+      "specials_pages": [],
+      "types": [
+        "bar",
+        "sports_bar",
+        "bar_and_grill",
+        "sports_complex",
+        "live_music_venue",
+        "event_venue",
+        "restaurant",
+        "food",
+        "sports_activity_location",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "http://tikibaroc.com/"
     },
     {
       "address": "18959 Magnolia St, Fountain Valley, CA 92708, USA",
@@ -176595,10 +177255,10 @@
       "specials_pages": [],
       "types": [
         "bar",
-        "pub",
         "cocktail_bar",
-        "event_venue",
+        "pub",
         "sports_complex",
+        "event_venue",
         "sports_activity_location",
         "point_of_interest",
         "establishment"
@@ -177594,8 +178254,8 @@
       ],
       "types": [
         "italian_restaurant",
-        "european_restaurant",
         "bar",
+        "european_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -179167,44 +179827,44 @@
       "hours": {
         "friday": [
           {
-            "close": "23:00",
-            "open": "12:00"
+            "close": "20:00",
+            "open": "11:00"
           }
         ],
         "monday": [
           {
-            "close": "21:00",
-            "open": "12:00"
+            "close": "17:00",
+            "open": "09:00"
           }
         ],
         "saturday": [
           {
-            "close": "23:00",
+            "close": "21:00",
             "open": "12:00"
           }
         ],
         "sunday": [
           {
-            "close": "22:00",
-            "open": "12:00"
+            "close": "20:00",
+            "open": "11:00"
           }
         ],
         "thursday": [
           {
-            "close": "21:00",
-            "open": "12:00"
+            "close": "20:00",
+            "open": "11:00"
           }
         ],
         "tuesday": [
           {
-            "close": "21:00",
-            "open": "12:00"
+            "close": "17:00",
+            "open": "09:00"
           }
         ],
         "wednesday": [
           {
-            "close": "21:00",
-            "open": "12:00"
+            "close": "17:00",
+            "open": "09:00"
           }
         ]
       },
@@ -179230,8 +179890,8 @@
         "cafe",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.unclefluffy.us/"
@@ -180326,15 +180986,18 @@
       "name": "Verde Restaurant",
       "phone": "(949) 867-8011",
       "place_id": "ChIJp2vefm_f3IARutEgxMOfJxY",
-      "primary_type": "american_restaurant",
+      "primary_type": "italian_restaurant",
       "specials_checked_at": "2026-11-21T20:38:45Z",
       "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
-        "american_restaurant",
-        "salad_shop",
+        "italian_restaurant",
+        "pizza_restaurant",
         "californian_restaurant",
+        "salad_shop",
+        "european_restaurant",
         "bar",
+        "american_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -181015,18 +181678,18 @@
       "specials_pages": [],
       "types": [
         "italian_restaurant",
-        "ice_cream_shop",
+        "pizza_restaurant",
         "coffee_shop",
         "cafe",
+        "ice_cream_shop",
         "dessert_shop",
-        "pizza_restaurant",
         "confectionery",
-        "food_store",
         "european_restaurant",
         "restaurant",
+        "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://www.vitaly.net/"
@@ -181461,8 +182124,8 @@
         "bakery",
         "food_store",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://local.vons.com/ca/costa-mesa/2701-b-harbor-blvd/bakery.html"
@@ -182871,8 +183534,8 @@
       "types": [
         "mexican_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://wahoos.com/"
@@ -183833,10 +184496,10 @@
       "types": [
         "wine_bar",
         "liquor_store",
-        "bar",
-        "store",
-        "point_of_interest",
         "food",
+        "bar",
+        "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": "https://weolive.com/costa-mesa/"
@@ -183970,18 +184633,18 @@
       "specials_pages": [],
       "types": [
         "cafe",
-        "coffee_shop",
-        "wellness_center",
-        "snack_bar",
         "juice_shop",
-        "meal_takeaway",
         "tea_house",
+        "snack_bar",
+        "wellness_center",
+        "coffee_shop",
+        "meal_takeaway",
+        "food_store",
         "restaurant",
         "health",
-        "food_store",
+        "food",
         "store",
         "point_of_interest",
-        "food",
         "establishment"
       ],
       "website_url": "https://wellnessworksandnutrition.com/"
@@ -184864,14 +185527,14 @@
       "specials_pages": [],
       "types": [
         "american_restaurant",
-        "steak_house",
         "cocktail_bar",
-        "bar_and_grill",
+        "steak_house",
         "live_music_venue",
-        "event_venue",
+        "bar_and_grill",
         "bar",
         "restaurant",
         "food",
+        "event_venue",
         "point_of_interest",
         "establishment"
       ],
@@ -185016,8 +185679,8 @@
         "food_store",
         "restaurant",
         "food",
-        "point_of_interest",
         "store",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.wetzels.com/"
@@ -186761,9 +187424,9 @@
         "wine_bar",
         "liquor_store",
         "bar",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://winelab.net/"
@@ -187599,7 +188262,7 @@
         ],
         "thursday": [
           {
-            "close": "19:30",
+            "close": "15:00",
             "open": "11:00"
           }
         ],
@@ -187626,8 +188289,8 @@
       "types": [
         "chinese_restaurant",
         "restaurant",
-        "point_of_interest",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -187983,11 +188646,11 @@
         "coffee_shop",
         "cafe",
         "sandwich_shop",
-        "food_store",
         "restaurant",
+        "food_store",
+        "store",
         "food",
         "point_of_interest",
-        "store",
         "establishment"
       ],
       "website_url": "https://www.wipgoods.com/"
@@ -188553,10 +189216,10 @@
       "types": [
         "japanese_restaurant",
         "farmers_market",
-        "restaurant",
         "market",
-        "point_of_interest",
+        "restaurant",
         "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://www.ichirinusa.com/"
@@ -189313,8 +189976,6 @@
       "phone": "(714) 512-5211",
       "place_id": "ChIJZbO7r-Tf3IARNFOLrt4cj34",
       "primary_type": "sushi_restaurant",
-      "specials_checked_at": "2026-11-21T20:38:45Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "sushi_restaurant",
@@ -189324,7 +189985,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://www.yubuyasushi.com/"
+      "website_url": ""
     },
     {
       "address": "550 Pacific Coast Hwy, Seal Beach, CA 90740, USA",
