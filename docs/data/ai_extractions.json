@@ -1,6 +1,6 @@
 {
   "extraction_version": 6,
-  "generated_at": "2026-12-29T21:34:34Z",
+  "generated_at": "2026-12-30T23:42:51Z",
   "model": "gemini-3.5-flash-lite",
   "pages": [
     {
@@ -2446,7 +2446,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "94070fdeb743518f759bc56435a5a54fd08b743e6e75131e4d3c8e8cb1525ef5",
+      "content_hash": "347f881f828d27dcb19854781479b3e00e3bacedb89c7c61808d756e7229f333",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -2571,7 +2571,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "90a38de14119dabceec33ab1c75e3d79de493aff537a8b77255ac89afb331d5f",
+      "content_hash": "94070fdeb743518f759bc56435a5a54fd08b743e6e75131e4d3c8e8cb1525ef5",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -2696,7 +2696,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "90a38de14119dabceec33ab1c75e3d79de493aff537a8b77255ac89afb331d5f",
+      "content_hash": "94070fdeb743518f759bc56435a5a54fd08b743e6e75131e4d3c8e8cb1525ef5",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -2821,7 +2821,7 @@
       "status": "extract_failed"
     },
     {
-      "content_hash": "94070fdeb743518f759bc56435a5a54fd08b743e6e75131e4d3c8e8cb1525ef5",
+      "content_hash": "347f881f828d27dcb19854781479b3e00e3bacedb89c7c61808d756e7229f333",
       "deals": [],
       "error": "RuntimeError: Gemini HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The specified schema produces a constraint that has too many states for serving. Typical causes of this error are schemas with lots of text (for example, very long property or enum names), schemas with long array length limits (especially when nested), or schemas using complex value matchers (for example, integers or numbers with minimum/maximum bounds or strings with complex formats like date-time)\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
       "extraction_version": 6,
@@ -26620,6 +26620,141 @@
     {
       "content_hash": "c8d989c95bf58f1b250cd958df9d7ce0a39e31d0f778d3fca699ab3c08eb3cb8",
       "deals": [],
+      "extracted_at": "2026-12-03T16:50:26Z",
+      "extraction_version": 5,
+      "fetch_mode": "visual",
+      "key": "f0034b90a0a6038d8820",
+      "model": "gemini-3.5-flash-lite",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "sitemap",
+        "label": "Specials",
+        "url": "https://www.dunkindonuts.com/menu/categories/8-meal-deal/8-meal-deal/"
+      },
+      "rejected_candidates": [],
+      "restaurant": {
+        "address": "15482 Goldenwest St, Westminster, CA 92683, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Westminster",
+        "google_maps_url": "https://maps.google.com/?cid=2589284666897063801&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "21:00",
+              "open": "05:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "21:00",
+              "open": "05:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "21:00",
+              "open": "05:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "21:00",
+              "open": "05:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "21:00",
+              "open": "05:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "21:00",
+              "open": "05:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "21:00",
+              "open": "05:00"
+            }
+          ]
+        },
+        "latitude": 33.737574699999996,
+        "longitude": -118.0065681,
+        "name": "Dunkin'",
+        "phone": "(714) 891-8601",
+        "place_id": "ChIJRXMCoRIm3YARed_DmK_87iM",
+        "primary_type": "coffee_shop",
+        "specials_checked_at": "2026-11-26T23:14:40Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.dunkindonuts.com/menu/categories/6-meal-deal/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.dunkindonuts.com/menu/categories/6-meal-deal/6-meal-deal/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.dunkindonuts.com/menu/categories/8-meal-deal/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.dunkindonuts.com/menu/categories/8-meal-deal/8-meal-deal/"
+          }
+        ],
+        "types": [
+          "coffee_shop",
+          "donut_shop",
+          "breakfast_restaurant",
+          "bagel_shop",
+          "fast_food_restaurant",
+          "cafe",
+          "bakery",
+          "meal_takeaway",
+          "food_store",
+          "restaurant",
+          "food",
+          "store",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "https://www.dunkindonuts.com/locations/us/ca/westminster/15482-goldenwest-st/store-352586/?utm_source=google&utm_medium=local&utm_campaign=localmaps&utm_content=352586&y_source=1_MTIxMDk3NTQtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+      },
+      "status": "no_deals",
+      "visual_assets": [
+        {
+          "byte_size": 139949,
+          "content_hash": "ab1e22ef0662e6536c465809f6e4bf80b772370d6337f2bfe424857952c86f41",
+          "mime_type": "image/gif",
+          "url": "https://www.dunkindonuts.com/brands/inspire/heart.gif"
+        },
+        {
+          "byte_size": 21876,
+          "content_hash": "4cc49dd23cfac62c4e22bc3c3f0d39a805d914efbe1810ae304d28a4e53c1ec4",
+          "mime_type": "image/png",
+          "url": "https://www.dunkindonuts.com/brands/dun/apple-touch-icon.png"
+        }
+      ],
+      "visual_checked_at": "2026-12-03T16:50:26Z",
+      "visual_hash": "3e5efb93c9c79234d8d5856fed03017ff86301f4bb142ad8b55f24d65a1f2352",
+      "visual_status": "no_deals"
+    },
+    {
+      "content_hash": "c8d989c95bf58f1b250cd958df9d7ce0a39e31d0f778d3fca699ab3c08eb3cb8",
+      "deals": [],
       "extracted_at": "2026-11-26T23:18:23Z",
       "extraction_version": 5,
       "fetch_mode": "visual",
@@ -26756,141 +26891,6 @@
       ],
       "visual_checked_at": "2026-11-26T23:18:23Z",
       "visual_hash": "73ca1940b03e91738b722ccc73e7c43896faece01e8d05fe3d1e67df4ed454f6",
-      "visual_status": "no_deals"
-    },
-    {
-      "content_hash": "c8d989c95bf58f1b250cd958df9d7ce0a39e31d0f778d3fca699ab3c08eb3cb8",
-      "deals": [],
-      "extracted_at": "2026-12-03T16:50:26Z",
-      "extraction_version": 5,
-      "fetch_mode": "visual",
-      "key": "f0034b90a0a6038d8820",
-      "model": "gemini-3.5-flash-lite",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "sitemap",
-        "label": "Specials",
-        "url": "https://www.dunkindonuts.com/menu/categories/8-meal-deal/8-meal-deal/"
-      },
-      "rejected_candidates": [],
-      "restaurant": {
-        "address": "15482 Goldenwest St, Westminster, CA 92683, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Westminster",
-        "google_maps_url": "https://maps.google.com/?cid=2589284666897063801&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "21:00",
-              "open": "05:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "21:00",
-              "open": "05:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "21:00",
-              "open": "05:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "21:00",
-              "open": "05:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "21:00",
-              "open": "05:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "21:00",
-              "open": "05:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "21:00",
-              "open": "05:00"
-            }
-          ]
-        },
-        "latitude": 33.737574699999996,
-        "longitude": -118.0065681,
-        "name": "Dunkin'",
-        "phone": "(714) 891-8601",
-        "place_id": "ChIJRXMCoRIm3YARed_DmK_87iM",
-        "primary_type": "coffee_shop",
-        "specials_checked_at": "2026-11-26T23:14:40Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.dunkindonuts.com/menu/categories/6-meal-deal/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.dunkindonuts.com/menu/categories/6-meal-deal/6-meal-deal/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.dunkindonuts.com/menu/categories/8-meal-deal/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.dunkindonuts.com/menu/categories/8-meal-deal/8-meal-deal/"
-          }
-        ],
-        "types": [
-          "coffee_shop",
-          "donut_shop",
-          "breakfast_restaurant",
-          "bagel_shop",
-          "fast_food_restaurant",
-          "cafe",
-          "bakery",
-          "meal_takeaway",
-          "food_store",
-          "restaurant",
-          "food",
-          "store",
-          "point_of_interest",
-          "establishment"
-        ],
-        "website_url": "https://www.dunkindonuts.com/locations/us/ca/westminster/15482-goldenwest-st/store-352586/?utm_source=google&utm_medium=local&utm_campaign=localmaps&utm_content=352586&y_source=1_MTIxMDk3NTQtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
-      },
-      "status": "no_deals",
-      "visual_assets": [
-        {
-          "byte_size": 139949,
-          "content_hash": "ab1e22ef0662e6536c465809f6e4bf80b772370d6337f2bfe424857952c86f41",
-          "mime_type": "image/gif",
-          "url": "https://www.dunkindonuts.com/brands/inspire/heart.gif"
-        },
-        {
-          "byte_size": 21876,
-          "content_hash": "4cc49dd23cfac62c4e22bc3c3f0d39a805d914efbe1810ae304d28a4e53c1ec4",
-          "mime_type": "image/png",
-          "url": "https://www.dunkindonuts.com/brands/dun/apple-touch-icon.png"
-        }
-      ],
-      "visual_checked_at": "2026-12-03T16:50:26Z",
-      "visual_hash": "3e5efb93c9c79234d8d5856fed03017ff86301f4bb142ad8b55f24d65a1f2352",
       "visual_status": "no_deals"
     },
     {
@@ -27124,101 +27124,6 @@
     {
       "content_hash": "c32982a630915653374eb56a8ce64dbb97224c7369431fe1055f19e2caab0874",
       "deals": [],
-      "extracted_at": "2026-09-16T23:28:50Z",
-      "extraction_version": 5,
-      "fetch_mode": "static",
-      "key": "f047b96e5acd716b627e",
-      "model": "gemini-3.5-flash-lite",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "sitemap",
-        "label": "Specials",
-        "url": "https://www.dutchbros.com/support/articles/how-do-your-promotions-work/"
-      },
-      "rejected_candidates": [],
-      "restaurant": {
-        "address": "9067 Warner Ave, Fountain Valley, CA 92708, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Fountain Valley",
-        "google_maps_url": "https://maps.google.com/?cid=8628989749903069380&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "23:00",
-              "open": "05:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "22:00",
-              "open": "05:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "23:00",
-              "open": "05:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "22:00",
-              "open": "05:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "22:00",
-              "open": "05:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "22:00",
-              "open": "05:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "22:00",
-              "open": "05:00"
-            }
-          ]
-        },
-        "latitude": 33.716068899999996,
-        "longitude": -117.96801620000001,
-        "name": "Dutch Bros Coffee",
-        "phone": "(877) 899-2767",
-        "place_id": "ChIJx4khPQMn3YARxJB1jXVUwHc",
-        "primary_type": "coffee_shop",
-        "specials_checked_at": "2026-09-16T23:26:37Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.dutchbros.com/support/articles/how-do-your-promotions-work/"
-          }
-        ],
-        "types": [
-          "coffee_shop",
-          "tea_house",
-          "juice_shop",
-          "cafe",
-          "food_store",
-          "store",
-          "food",
-          "point_of_interest",
-          "establishment"
-        ],
-        "website_url": "https://www.dutchbros.com/locations/ca/fountain-valley/9067-warner-ave?y_source=1_MTAzNzk0NDM3OC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
-      },
-      "status": "no_deals"
-    },
-    {
-      "content_hash": "c32982a630915653374eb56a8ce64dbb97224c7369431fe1055f19e2caab0874",
-      "deals": [],
       "extracted_at": "2026-09-16T23:28:43Z",
       "extraction_version": 5,
       "fetch_mode": "static",
@@ -27308,6 +27213,101 @@
           "establishment"
         ],
         "website_url": "https://www.dutchbros.com/locations/ca/fountain-valley/17954-magnolia-st?y_source=1_MTAxNTkwMDg2Ny03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+      },
+      "status": "no_deals"
+    },
+    {
+      "content_hash": "c32982a630915653374eb56a8ce64dbb97224c7369431fe1055f19e2caab0874",
+      "deals": [],
+      "extracted_at": "2026-09-16T23:28:50Z",
+      "extraction_version": 5,
+      "fetch_mode": "static",
+      "key": "f047b96e5acd716b627e",
+      "model": "gemini-3.5-flash-lite",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "sitemap",
+        "label": "Specials",
+        "url": "https://www.dutchbros.com/support/articles/how-do-your-promotions-work/"
+      },
+      "rejected_candidates": [],
+      "restaurant": {
+        "address": "9067 Warner Ave, Fountain Valley, CA 92708, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Fountain Valley",
+        "google_maps_url": "https://maps.google.com/?cid=8628989749903069380&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "23:00",
+              "open": "05:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "22:00",
+              "open": "05:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "23:00",
+              "open": "05:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "22:00",
+              "open": "05:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "22:00",
+              "open": "05:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "22:00",
+              "open": "05:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "22:00",
+              "open": "05:00"
+            }
+          ]
+        },
+        "latitude": 33.716068899999996,
+        "longitude": -117.96801620000001,
+        "name": "Dutch Bros Coffee",
+        "phone": "(877) 899-2767",
+        "place_id": "ChIJx4khPQMn3YARxJB1jXVUwHc",
+        "primary_type": "coffee_shop",
+        "specials_checked_at": "2026-09-16T23:26:37Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.dutchbros.com/support/articles/how-do-your-promotions-work/"
+          }
+        ],
+        "types": [
+          "coffee_shop",
+          "tea_house",
+          "juice_shop",
+          "cafe",
+          "food_store",
+          "store",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "https://www.dutchbros.com/locations/ca/fountain-valley/9067-warner-ave?y_source=1_MTAzNzk0NDM3OC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
       },
       "status": "no_deals"
     },
@@ -29156,6 +29156,240 @@
         "website_url": "http://elpolloloco.com/locations/store/3969?utm_source=gmb&utm_medium=yext"
       },
       "status": "extract_failed"
+    },
+    {
+      "content_hash": "e2f99ffd86f804a4c9c8fc10062a5f5367fb28b69093f6e72a0b91994bce3279",
+      "deals": [],
+      "extraction_version": 6,
+      "key": "156d05d8c857304ed0ae",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "sitemap",
+        "label": "Specials",
+        "url": "https://www.eltorito.com/happyhour/"
+      },
+      "restaurant": {
+        "address": "5995 Katella Ave, Cypress, CA 90630, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Cypress",
+        "google_maps_url": "https://maps.google.com/?cid=8892177491540237901&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "23:00",
+              "open": "11:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "22:00",
+              "open": "11:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "23:00",
+              "open": "09:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "22:00",
+              "open": "11:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "22:00",
+              "open": "11:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "22:00",
+              "open": "11:00"
+            }
+          ]
+        },
+        "latitude": 33.803602999999995,
+        "longitude": -118.02900109999997,
+        "name": "El Torito",
+        "phone": "(714) 761-8155",
+        "place_id": "ChIJsz6X6M8u3YARTd761lBcZ3s",
+        "primary_type": "mexican_restaurant",
+        "specials_checked_at": "2026-12-30T23:35:44Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.eltorito.com/happyhour/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Learn more",
+            "url": "https://www.eltorito.com/special/happy-hour/"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "https://www.eltorito.com/"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "Learn more",
+            "url": "https://www.eltorito.com/special/sunday-brunch/"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "Learn more",
+            "url": "https://www.eltorito.com/special/taco-tuesday-homepage/"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "View All Specials",
+            "url": "https://www.eltorito.com/specials/"
+          }
+        ],
+        "types": [
+          "mexican_restaurant",
+          "restaurant",
+          "point_of_interest",
+          "food",
+          "establishment"
+        ],
+        "website_url": "https://www.eltorito.com/"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "e2f99ffd86f804a4c9c8fc10062a5f5367fb28b69093f6e72a0b91994bce3279",
+      "deals": [],
+      "extraction_version": 6,
+      "key": "c4324fdcfc0ce9ae5079",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "site_link",
+        "label": "Learn more",
+        "url": "https://www.eltorito.com/special/happy-hour/"
+      },
+      "restaurant": {
+        "address": "5995 Katella Ave, Cypress, CA 90630, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Cypress",
+        "google_maps_url": "https://maps.google.com/?cid=8892177491540237901&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "23:00",
+              "open": "11:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "22:00",
+              "open": "11:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "23:00",
+              "open": "09:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "22:00",
+              "open": "11:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "22:00",
+              "open": "11:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "22:00",
+              "open": "11:00"
+            }
+          ]
+        },
+        "latitude": 33.803602999999995,
+        "longitude": -118.02900109999997,
+        "name": "El Torito",
+        "phone": "(714) 761-8155",
+        "place_id": "ChIJsz6X6M8u3YARTd761lBcZ3s",
+        "primary_type": "mexican_restaurant",
+        "specials_checked_at": "2026-12-30T23:35:44Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.eltorito.com/happyhour/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Learn more",
+            "url": "https://www.eltorito.com/special/happy-hour/"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "https://www.eltorito.com/"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "Learn more",
+            "url": "https://www.eltorito.com/special/sunday-brunch/"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "Learn more",
+            "url": "https://www.eltorito.com/special/taco-tuesday-homepage/"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "View All Specials",
+            "url": "https://www.eltorito.com/specials/"
+          }
+        ],
+        "types": [
+          "mexican_restaurant",
+          "restaurant",
+          "point_of_interest",
+          "food",
+          "establishment"
+        ],
+        "website_url": "https://www.eltorito.com/"
+      },
+      "status": "pending"
     },
     {
       "content_hash": "",
@@ -61640,165 +61874,6 @@
       "content_hash": "e058d747a278eb19d47007e9d5a4032244d47417087db2ac33d9e961c55a68dc",
       "deals": [
         {
-          "ai_confidence": 0.9,
-          "applies_days": [],
-          "applies_month_days": [],
-          "categories": [
-            "food"
-          ],
-          "details": [
-            "Valid on any salad"
-          ],
-          "pauses": [],
-          "source_evidence": [
-            "$2 Off Any Salad Just For You"
-          ],
-          "summary": "$2 Off Any Salad Just For You",
-          "time_window": null,
-          "valid_through": null
-        }
-      ],
-      "extracted_at": "2026-10-02T16:48:29Z",
-      "extraction_version": 5,
-      "fetch_mode": "static",
-      "key": "f709a647d4c8c05cec57",
-      "model": "gemini-3.5-flash-lite",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "sitemap",
-        "label": "Specials",
-        "url": "https://www.panerabread.com/en-us/press/press-room/panera-brings-the-cozy-this-holiday-season-with-new-sips-sweet-treats-and-a-1-dollar-soup-deal.html"
-      },
-      "rejected_candidates": [],
-      "restaurant": {
-        "address": "1348 Bison Ave, Newport Beach, CA 92660, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Newport Beach",
-        "google_maps_url": "https://maps.google.com/?cid=13568543563531833339&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "21:00",
-              "open": "06:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "21:00",
-              "open": "06:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "21:00",
-              "open": "06:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "20:00",
-              "open": "07:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "21:00",
-              "open": "06:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "21:00",
-              "open": "06:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "21:00",
-              "open": "06:00"
-            }
-          ]
-        },
-        "latitude": 33.638019,
-        "longitude": -117.85992499999998,
-        "name": "Panera Bread",
-        "phone": "(949) 721-8800",
-        "place_id": "ChIJ5X9fQSPe3IAR-0-6V3smTbw",
-        "primary_type": "cafe",
-        "specials_checked_at": "2026-10-01T19:46:02Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.panerabread.com/en-us/articles/family-feast-family-sized-meal-deal.html"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.panerabread.com/en-us/panera-promo-codes-discount-coupons-deals.html"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.panerabread.com/en-us/press/press-room/love-is-in-the-air-with-nationwide-baegal-valentines-day-deal-and-mypanera-days-celebration.html"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.panerabread.com/en-us/press/press-room/panera-bread-warms-up-national-soup-month-with-launch-of-new-toasted-sourdough-melts-sandwiches-and-1-dollar-cup-of-soup-deal.html"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.panerabread.com/en-us/press/press-room/panera-brings-the-cozy-this-holiday-season-with-new-sips-sweet-treats-and-a-1-dollar-soup-deal.html"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.panerabread.com/en-us/press/press-room/panera-brings-the-flavor-with-a-swicy-deal-five-irresistible-new-bakery-items-and-new-croissant-breakfast-sandwiches.html"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.panerabread.com/en-us/press/press-room/panera-launches-week-long-celebration-featuring-mypanera-week-deals.html"
-          }
-        ],
-        "types": [
-          "cafe",
-          "soup_restaurant",
-          "salad_shop",
-          "breakfast_restaurant",
-          "coffee_shop",
-          "catering_service",
-          "sandwich_shop",
-          "bakery",
-          "meal_takeaway",
-          "food_delivery",
-          "shipping_service",
-          "food_store",
-          "restaurant",
-          "food",
-          "store",
-          "point_of_interest",
-          "service",
-          "establishment"
-        ],
-        "website_url": "https://www.panerabread.com/en-us/cafe/locations/ca/newport-beach/1348-bison-avenue?utm_medium=local&utm_source=google&utm_campaign=dpm-dist&utm_term=204125&utm_content=main"
-      },
-      "status": "ok"
-    },
-    {
-      "content_hash": "e058d747a278eb19d47007e9d5a4032244d47417087db2ac33d9e961c55a68dc",
-      "deals": [
-        {
           "ai_confidence": 0.95,
           "applies_days": [],
           "applies_month_days": [],
@@ -61971,6 +62046,165 @@
           "establishment"
         ],
         "website_url": "https://www.panerabread.com/en-us/cafe/locations/ca/huntington-beach/19461-main-street?utm_medium=local&utm_source=google&utm_campaign=dpm-dist&utm_term=203268&utm_content=main"
+      },
+      "status": "ok"
+    },
+    {
+      "content_hash": "e058d747a278eb19d47007e9d5a4032244d47417087db2ac33d9e961c55a68dc",
+      "deals": [
+        {
+          "ai_confidence": 0.9,
+          "applies_days": [],
+          "applies_month_days": [],
+          "categories": [
+            "food"
+          ],
+          "details": [
+            "Valid on any salad"
+          ],
+          "pauses": [],
+          "source_evidence": [
+            "$2 Off Any Salad Just For You"
+          ],
+          "summary": "$2 Off Any Salad Just For You",
+          "time_window": null,
+          "valid_through": null
+        }
+      ],
+      "extracted_at": "2026-10-02T16:48:29Z",
+      "extraction_version": 5,
+      "fetch_mode": "static",
+      "key": "f709a647d4c8c05cec57",
+      "model": "gemini-3.5-flash-lite",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "sitemap",
+        "label": "Specials",
+        "url": "https://www.panerabread.com/en-us/press/press-room/panera-brings-the-cozy-this-holiday-season-with-new-sips-sweet-treats-and-a-1-dollar-soup-deal.html"
+      },
+      "rejected_candidates": [],
+      "restaurant": {
+        "address": "1348 Bison Ave, Newport Beach, CA 92660, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Newport Beach",
+        "google_maps_url": "https://maps.google.com/?cid=13568543563531833339&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "21:00",
+              "open": "06:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "21:00",
+              "open": "06:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "21:00",
+              "open": "06:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "20:00",
+              "open": "07:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "21:00",
+              "open": "06:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "21:00",
+              "open": "06:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "21:00",
+              "open": "06:00"
+            }
+          ]
+        },
+        "latitude": 33.638019,
+        "longitude": -117.85992499999998,
+        "name": "Panera Bread",
+        "phone": "(949) 721-8800",
+        "place_id": "ChIJ5X9fQSPe3IAR-0-6V3smTbw",
+        "primary_type": "cafe",
+        "specials_checked_at": "2026-10-01T19:46:02Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.panerabread.com/en-us/articles/family-feast-family-sized-meal-deal.html"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.panerabread.com/en-us/panera-promo-codes-discount-coupons-deals.html"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.panerabread.com/en-us/press/press-room/love-is-in-the-air-with-nationwide-baegal-valentines-day-deal-and-mypanera-days-celebration.html"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.panerabread.com/en-us/press/press-room/panera-bread-warms-up-national-soup-month-with-launch-of-new-toasted-sourdough-melts-sandwiches-and-1-dollar-cup-of-soup-deal.html"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.panerabread.com/en-us/press/press-room/panera-brings-the-cozy-this-holiday-season-with-new-sips-sweet-treats-and-a-1-dollar-soup-deal.html"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.panerabread.com/en-us/press/press-room/panera-brings-the-flavor-with-a-swicy-deal-five-irresistible-new-bakery-items-and-new-croissant-breakfast-sandwiches.html"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.panerabread.com/en-us/press/press-room/panera-launches-week-long-celebration-featuring-mypanera-week-deals.html"
+          }
+        ],
+        "types": [
+          "cafe",
+          "soup_restaurant",
+          "salad_shop",
+          "breakfast_restaurant",
+          "coffee_shop",
+          "catering_service",
+          "sandwich_shop",
+          "bakery",
+          "meal_takeaway",
+          "food_delivery",
+          "shipping_service",
+          "food_store",
+          "restaurant",
+          "food",
+          "store",
+          "point_of_interest",
+          "service",
+          "establishment"
+        ],
+        "website_url": "https://www.panerabread.com/en-us/cafe/locations/ca/newport-beach/1348-bison-avenue?utm_medium=local&utm_source=google&utm_campaign=dpm-dist&utm_term=204125&utm_content=main"
       },
       "status": "ok"
     },
@@ -62646,154 +62880,6 @@
     {
       "content_hash": "0506cee8a597c24e9cdc0aa6c1e26f7deedb725ebdcb9ae1b82d428ea0f6d332",
       "deals": [],
-      "extracted_at": "2026-10-02T19:31:57Z",
-      "extraction_version": 5,
-      "fetch_mode": "static",
-      "key": "009dabe442bfee8aa075",
-      "model": "gemini-3.5-flash-lite",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "sitemap",
-        "label": "Specials",
-        "url": "https://www.panerabread.com/en-us/press/press-room/panera-launches-week-long-celebration-featuring-mypanera-week-deals.html"
-      },
-      "rejected_candidates": [
-        "$0 Delivery Fee on orders of $5 or more",
-        "$2.50 off Panera at Home soups & macs and $1 off salad dressings",
-        "Buy One Get One Soup 50% off",
-        "Buy One Get One Salad 50% off",
-        "Buy One Get One Sandwich 50% off",
-        "Unlimited Sip Club annual plan for only $99",
-        "Buy One Get One Entr\u00e9e 50% off for Sip Club members"
-      ],
-      "restaurant": {
-        "address": "1348 Bison Ave, Newport Beach, CA 92660, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Newport Beach",
-        "google_maps_url": "https://maps.google.com/?cid=13568543563531833339&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "21:00",
-              "open": "06:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "21:00",
-              "open": "06:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "21:00",
-              "open": "06:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "20:00",
-              "open": "07:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "21:00",
-              "open": "06:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "21:00",
-              "open": "06:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "21:00",
-              "open": "06:00"
-            }
-          ]
-        },
-        "latitude": 33.638019,
-        "longitude": -117.85992499999998,
-        "name": "Panera Bread",
-        "phone": "(949) 721-8800",
-        "place_id": "ChIJ5X9fQSPe3IAR-0-6V3smTbw",
-        "primary_type": "cafe",
-        "specials_checked_at": "2026-10-01T19:46:02Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.panerabread.com/en-us/articles/family-feast-family-sized-meal-deal.html"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.panerabread.com/en-us/panera-promo-codes-discount-coupons-deals.html"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.panerabread.com/en-us/press/press-room/love-is-in-the-air-with-nationwide-baegal-valentines-day-deal-and-mypanera-days-celebration.html"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.panerabread.com/en-us/press/press-room/panera-bread-warms-up-national-soup-month-with-launch-of-new-toasted-sourdough-melts-sandwiches-and-1-dollar-cup-of-soup-deal.html"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.panerabread.com/en-us/press/press-room/panera-brings-the-cozy-this-holiday-season-with-new-sips-sweet-treats-and-a-1-dollar-soup-deal.html"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.panerabread.com/en-us/press/press-room/panera-brings-the-flavor-with-a-swicy-deal-five-irresistible-new-bakery-items-and-new-croissant-breakfast-sandwiches.html"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "sitemap",
-            "label": "Specials",
-            "url": "https://www.panerabread.com/en-us/press/press-room/panera-launches-week-long-celebration-featuring-mypanera-week-deals.html"
-          }
-        ],
-        "types": [
-          "cafe",
-          "soup_restaurant",
-          "salad_shop",
-          "breakfast_restaurant",
-          "coffee_shop",
-          "catering_service",
-          "sandwich_shop",
-          "bakery",
-          "meal_takeaway",
-          "food_delivery",
-          "shipping_service",
-          "food_store",
-          "restaurant",
-          "food",
-          "store",
-          "point_of_interest",
-          "service",
-          "establishment"
-        ],
-        "website_url": "https://www.panerabread.com/en-us/cafe/locations/ca/newport-beach/1348-bison-avenue?utm_medium=local&utm_source=google&utm_campaign=dpm-dist&utm_term=204125&utm_content=main"
-      },
-      "status": "no_deals"
-    },
-    {
-      "content_hash": "0506cee8a597c24e9cdc0aa6c1e26f7deedb725ebdcb9ae1b82d428ea0f6d332",
-      "deals": [],
       "extracted_at": "2026-10-11T19:14:47Z",
       "extraction_version": 5,
       "fetch_mode": "static",
@@ -62936,6 +63022,154 @@
           "establishment"
         ],
         "website_url": "https://www.panerabread.com/en-us/cafe/locations/ca/huntington-beach/19461-main-street?utm_medium=local&utm_source=google&utm_campaign=dpm-dist&utm_term=203268&utm_content=main"
+      },
+      "status": "no_deals"
+    },
+    {
+      "content_hash": "0506cee8a597c24e9cdc0aa6c1e26f7deedb725ebdcb9ae1b82d428ea0f6d332",
+      "deals": [],
+      "extracted_at": "2026-10-02T19:31:57Z",
+      "extraction_version": 5,
+      "fetch_mode": "static",
+      "key": "009dabe442bfee8aa075",
+      "model": "gemini-3.5-flash-lite",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "sitemap",
+        "label": "Specials",
+        "url": "https://www.panerabread.com/en-us/press/press-room/panera-launches-week-long-celebration-featuring-mypanera-week-deals.html"
+      },
+      "rejected_candidates": [
+        "$0 Delivery Fee on orders of $5 or more",
+        "$2.50 off Panera at Home soups & macs and $1 off salad dressings",
+        "Buy One Get One Soup 50% off",
+        "Buy One Get One Salad 50% off",
+        "Buy One Get One Sandwich 50% off",
+        "Unlimited Sip Club annual plan for only $99",
+        "Buy One Get One Entr\u00e9e 50% off for Sip Club members"
+      ],
+      "restaurant": {
+        "address": "1348 Bison Ave, Newport Beach, CA 92660, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Newport Beach",
+        "google_maps_url": "https://maps.google.com/?cid=13568543563531833339&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "21:00",
+              "open": "06:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "21:00",
+              "open": "06:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "21:00",
+              "open": "06:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "20:00",
+              "open": "07:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "21:00",
+              "open": "06:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "21:00",
+              "open": "06:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "21:00",
+              "open": "06:00"
+            }
+          ]
+        },
+        "latitude": 33.638019,
+        "longitude": -117.85992499999998,
+        "name": "Panera Bread",
+        "phone": "(949) 721-8800",
+        "place_id": "ChIJ5X9fQSPe3IAR-0-6V3smTbw",
+        "primary_type": "cafe",
+        "specials_checked_at": "2026-10-01T19:46:02Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.panerabread.com/en-us/articles/family-feast-family-sized-meal-deal.html"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.panerabread.com/en-us/panera-promo-codes-discount-coupons-deals.html"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.panerabread.com/en-us/press/press-room/love-is-in-the-air-with-nationwide-baegal-valentines-day-deal-and-mypanera-days-celebration.html"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.panerabread.com/en-us/press/press-room/panera-bread-warms-up-national-soup-month-with-launch-of-new-toasted-sourdough-melts-sandwiches-and-1-dollar-cup-of-soup-deal.html"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.panerabread.com/en-us/press/press-room/panera-brings-the-cozy-this-holiday-season-with-new-sips-sweet-treats-and-a-1-dollar-soup-deal.html"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.panerabread.com/en-us/press/press-room/panera-brings-the-flavor-with-a-swicy-deal-five-irresistible-new-bakery-items-and-new-croissant-breakfast-sandwiches.html"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.panerabread.com/en-us/press/press-room/panera-launches-week-long-celebration-featuring-mypanera-week-deals.html"
+          }
+        ],
+        "types": [
+          "cafe",
+          "soup_restaurant",
+          "salad_shop",
+          "breakfast_restaurant",
+          "coffee_shop",
+          "catering_service",
+          "sandwich_shop",
+          "bakery",
+          "meal_takeaway",
+          "food_delivery",
+          "shipping_service",
+          "food_store",
+          "restaurant",
+          "food",
+          "store",
+          "point_of_interest",
+          "service",
+          "establishment"
+        ],
+        "website_url": "https://www.panerabread.com/en-us/cafe/locations/ca/newport-beach/1348-bison-avenue?utm_medium=local&utm_source=google&utm_campaign=dpm-dist&utm_term=204125&utm_content=main"
       },
       "status": "no_deals"
     },
@@ -82909,278 +83143,6 @@
     },
     {
       "content_hash": "7782238b5a363e826969d79cff49fce362fb172b6142b6993c73d78bd3966b8e",
-      "deals": [],
-      "extraction_version": 5,
-      "key": "22703a7d9ff81741c97d",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "site_link",
-        "label": "Specials",
-        "url": "http://www.wienerschnitzel.com/coupons/"
-      },
-      "restaurant": {
-        "address": "13852 Harbor Blvd, Garden Grove, CA 92843, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=8523630382093019077&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ]
-        },
-        "latitude": 33.7618599,
-        "longitude": -117.9200647,
-        "name": "Wienerschnitzel",
-        "phone": "(714) 554-8640",
-        "place_id": "ChIJSRvI6AvY3IARxadhIawESnY",
-        "primary_type": "fast_food_restaurant",
-        "specials_checked_at": "2026-10-08T20:04:26Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "http://www.wienerschnitzel.com/coupons/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
-          }
-        ],
-        "types": [
-          "fast_food_restaurant",
-          "hot_dog_restaurant",
-          "american_restaurant",
-          "ice_cream_shop",
-          "dessert_shop",
-          "confectionery",
-          "food_store",
-          "store",
-          "restaurant",
-          "point_of_interest",
-          "food",
-          "establishment"
-        ],
-        "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
-      },
-      "status": "pending"
-    },
-    {
-      "content_hash": "7782238b5a363e826969d79cff49fce362fb172b6142b6993c73d78bd3966b8e",
-      "deals": [],
-      "extraction_version": 5,
-      "key": "cda7ca75fb3300b90f11",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "site_link",
-        "label": "Specials",
-        "url": "http://www.wienerschnitzel.com/coupons/"
-      },
-      "restaurant": {
-        "address": "10192 W Garden Grove Blvd, Garden Grove, CA 92840, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=3808824406339491982&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ]
-        },
-        "latitude": 33.7738115,
-        "longitude": -117.9547732,
-        "name": "Wienerschnitzel",
-        "phone": "(714) 537-3720",
-        "place_id": "ChIJjcCYpHYo3YARjhi0F56p2zQ",
-        "primary_type": "fast_food_restaurant",
-        "specials_checked_at": "2026-10-08T20:04:26Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "http://www.wienerschnitzel.com/coupons/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
-          }
-        ],
-        "types": [
-          "fast_food_restaurant",
-          "hot_dog_restaurant",
-          "american_restaurant",
-          "ice_cream_shop",
-          "dessert_shop",
-          "confectionery",
-          "food_store",
-          "store",
-          "restaurant",
-          "point_of_interest",
-          "food",
-          "establishment"
-        ],
-        "website_url": "http://www.wienerschnitzel.com/location/125-garden-grove-brookhurst-garden-grove-10192-garden-grove-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
-      },
-      "status": "pending"
-    },
-    {
-      "content_hash": "7782238b5a363e826969d79cff49fce362fb172b6142b6993c73d78bd3966b8e",
       "deals": [
         {
           "ai_confidence": 0.95,
@@ -83537,6 +83499,278 @@
         "website_url": "http://www.wienerschnitzel.com/location/177-goldenwest-wyoming-westminster-13872-goldenwest-westminster-ca-92683/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
       },
       "status": "ok"
+    },
+    {
+      "content_hash": "7782238b5a363e826969d79cff49fce362fb172b6142b6993c73d78bd3966b8e",
+      "deals": [],
+      "extraction_version": 5,
+      "key": "22703a7d9ff81741c97d",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "site_link",
+        "label": "Specials",
+        "url": "http://www.wienerschnitzel.com/coupons/"
+      },
+      "restaurant": {
+        "address": "13852 Harbor Blvd, Garden Grove, CA 92843, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=8523630382093019077&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7618599,
+        "longitude": -117.9200647,
+        "name": "Wienerschnitzel",
+        "phone": "(714) 554-8640",
+        "place_id": "ChIJSRvI6AvY3IARxadhIawESnY",
+        "primary_type": "fast_food_restaurant",
+        "specials_checked_at": "2026-10-08T20:04:26Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "http://www.wienerschnitzel.com/coupons/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
+          }
+        ],
+        "types": [
+          "fast_food_restaurant",
+          "hot_dog_restaurant",
+          "american_restaurant",
+          "ice_cream_shop",
+          "dessert_shop",
+          "confectionery",
+          "food_store",
+          "store",
+          "restaurant",
+          "point_of_interest",
+          "food",
+          "establishment"
+        ],
+        "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "7782238b5a363e826969d79cff49fce362fb172b6142b6993c73d78bd3966b8e",
+      "deals": [],
+      "extraction_version": 5,
+      "key": "cda7ca75fb3300b90f11",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "site_link",
+        "label": "Specials",
+        "url": "http://www.wienerschnitzel.com/coupons/"
+      },
+      "restaurant": {
+        "address": "10192 W Garden Grove Blvd, Garden Grove, CA 92840, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=3808824406339491982&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7738115,
+        "longitude": -117.9547732,
+        "name": "Wienerschnitzel",
+        "phone": "(714) 537-3720",
+        "place_id": "ChIJjcCYpHYo3YARjhi0F56p2zQ",
+        "primary_type": "fast_food_restaurant",
+        "specials_checked_at": "2026-10-08T20:04:26Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "http://www.wienerschnitzel.com/coupons/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
+          }
+        ],
+        "types": [
+          "fast_food_restaurant",
+          "hot_dog_restaurant",
+          "american_restaurant",
+          "ice_cream_shop",
+          "dessert_shop",
+          "confectionery",
+          "food_store",
+          "store",
+          "restaurant",
+          "point_of_interest",
+          "food",
+          "establishment"
+        ],
+        "website_url": "http://www.wienerschnitzel.com/location/125-garden-grove-brookhurst-garden-grove-10192-garden-grove-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
+      },
+      "status": "pending"
     },
     {
       "content_hash": "7782238b5a363e826969d79cff49fce362fb172b6142b6993c73d78bd3966b8e",
@@ -84863,142 +85097,6 @@
       "content_hash": "0702eb0b0f7ed6ce6ef21efeecc1bc7b27bf7ade11c95d12aa2fcf93fed22826",
       "deals": [],
       "extraction_version": 5,
-      "key": "342be0fc3058aa7e7803",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "site_link",
-        "label": "Specials",
-        "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
-      },
-      "restaurant": {
-        "address": "13852 Harbor Blvd, Garden Grove, CA 92843, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=8523630382093019077&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ]
-        },
-        "latitude": 33.7618599,
-        "longitude": -117.9200647,
-        "name": "Wienerschnitzel",
-        "phone": "(714) 554-8640",
-        "place_id": "ChIJSRvI6AvY3IARxadhIawESnY",
-        "primary_type": "fast_food_restaurant",
-        "specials_checked_at": "2026-10-08T20:04:26Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "http://www.wienerschnitzel.com/coupons/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
-          }
-        ],
-        "types": [
-          "fast_food_restaurant",
-          "hot_dog_restaurant",
-          "american_restaurant",
-          "ice_cream_shop",
-          "dessert_shop",
-          "confectionery",
-          "food_store",
-          "store",
-          "restaurant",
-          "point_of_interest",
-          "food",
-          "establishment"
-        ],
-        "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
-      },
-      "status": "pending"
-    },
-    {
-      "content_hash": "0702eb0b0f7ed6ce6ef21efeecc1bc7b27bf7ade11c95d12aa2fcf93fed22826",
-      "deals": [],
-      "extraction_version": 5,
       "key": "3c60c3413c5b195e9d76",
       "page": {
         "confidence": "high",
@@ -85128,6 +85226,142 @@
           "establishment"
         ],
         "website_url": "http://www.wienerschnitzel.com/location/125-garden-grove-brookhurst-garden-grove-10192-garden-grove-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "0702eb0b0f7ed6ce6ef21efeecc1bc7b27bf7ade11c95d12aa2fcf93fed22826",
+      "deals": [],
+      "extraction_version": 5,
+      "key": "342be0fc3058aa7e7803",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "site_link",
+        "label": "Specials",
+        "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
+      },
+      "restaurant": {
+        "address": "13852 Harbor Blvd, Garden Grove, CA 92843, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=8523630382093019077&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7618599,
+        "longitude": -117.9200647,
+        "name": "Wienerschnitzel",
+        "phone": "(714) 554-8640",
+        "place_id": "ChIJSRvI6AvY3IARxadhIawESnY",
+        "primary_type": "fast_food_restaurant",
+        "specials_checked_at": "2026-10-08T20:04:26Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "http://www.wienerschnitzel.com/coupons/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
+          }
+        ],
+        "types": [
+          "fast_food_restaurant",
+          "hot_dog_restaurant",
+          "american_restaurant",
+          "ice_cream_shop",
+          "dessert_shop",
+          "confectionery",
+          "food_store",
+          "store",
+          "restaurant",
+          "point_of_interest",
+          "food",
+          "establishment"
+        ],
+        "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
       },
       "status": "pending"
     },
@@ -85960,142 +86194,6 @@
       "content_hash": "70937dd3f2d51cf30a939911a832f22d302275e066c282f915becc4b6ee28d3b",
       "deals": [],
       "extraction_version": 5,
-      "key": "c8ddf2633c6d482443c8",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "site_link",
-        "label": "Specials",
-        "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
-      },
-      "restaurant": {
-        "address": "13852 Harbor Blvd, Garden Grove, CA 92843, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=8523630382093019077&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ]
-        },
-        "latitude": 33.7618599,
-        "longitude": -117.9200647,
-        "name": "Wienerschnitzel",
-        "phone": "(714) 554-8640",
-        "place_id": "ChIJSRvI6AvY3IARxadhIawESnY",
-        "primary_type": "fast_food_restaurant",
-        "specials_checked_at": "2026-10-08T20:04:26Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "http://www.wienerschnitzel.com/coupons/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
-          }
-        ],
-        "types": [
-          "fast_food_restaurant",
-          "hot_dog_restaurant",
-          "american_restaurant",
-          "ice_cream_shop",
-          "dessert_shop",
-          "confectionery",
-          "food_store",
-          "store",
-          "restaurant",
-          "point_of_interest",
-          "food",
-          "establishment"
-        ],
-        "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
-      },
-      "status": "pending"
-    },
-    {
-      "content_hash": "70937dd3f2d51cf30a939911a832f22d302275e066c282f915becc4b6ee28d3b",
-      "deals": [],
-      "extraction_version": 5,
       "key": "de3e59a4dc40dc22f4d7",
       "page": {
         "confidence": "high",
@@ -86225,6 +86323,142 @@
           "establishment"
         ],
         "website_url": "http://www.wienerschnitzel.com/location/125-garden-grove-brookhurst-garden-grove-10192-garden-grove-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "70937dd3f2d51cf30a939911a832f22d302275e066c282f915becc4b6ee28d3b",
+      "deals": [],
+      "extraction_version": 5,
+      "key": "c8ddf2633c6d482443c8",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "site_link",
+        "label": "Specials",
+        "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
+      },
+      "restaurant": {
+        "address": "13852 Harbor Blvd, Garden Grove, CA 92843, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=8523630382093019077&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7618599,
+        "longitude": -117.9200647,
+        "name": "Wienerschnitzel",
+        "phone": "(714) 554-8640",
+        "place_id": "ChIJSRvI6AvY3IARxadhIawESnY",
+        "primary_type": "fast_food_restaurant",
+        "specials_checked_at": "2026-10-08T20:04:26Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "http://www.wienerschnitzel.com/coupons/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
+          }
+        ],
+        "types": [
+          "fast_food_restaurant",
+          "hot_dog_restaurant",
+          "american_restaurant",
+          "ice_cream_shop",
+          "dessert_shop",
+          "confectionery",
+          "food_store",
+          "store",
+          "restaurant",
+          "point_of_interest",
+          "food",
+          "establishment"
+        ],
+        "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
       },
       "status": "pending"
     },
@@ -86805,142 +87039,6 @@
       "content_hash": "70cecea4285994b27e1f031c3a8288fb704114bf84af427eeb30ae89664963f3",
       "deals": [],
       "extraction_version": 5,
-      "key": "30428f688ba694cb76e4",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "site_link",
-        "label": "Specials",
-        "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
-      },
-      "restaurant": {
-        "address": "13852 Harbor Blvd, Garden Grove, CA 92843, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=8523630382093019077&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ]
-        },
-        "latitude": 33.7618599,
-        "longitude": -117.9200647,
-        "name": "Wienerschnitzel",
-        "phone": "(714) 554-8640",
-        "place_id": "ChIJSRvI6AvY3IARxadhIawESnY",
-        "primary_type": "fast_food_restaurant",
-        "specials_checked_at": "2026-10-08T20:04:26Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "http://www.wienerschnitzel.com/coupons/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
-          }
-        ],
-        "types": [
-          "fast_food_restaurant",
-          "hot_dog_restaurant",
-          "american_restaurant",
-          "ice_cream_shop",
-          "dessert_shop",
-          "confectionery",
-          "food_store",
-          "store",
-          "restaurant",
-          "point_of_interest",
-          "food",
-          "establishment"
-        ],
-        "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
-      },
-      "status": "pending"
-    },
-    {
-      "content_hash": "70cecea4285994b27e1f031c3a8288fb704114bf84af427eeb30ae89664963f3",
-      "deals": [],
-      "extraction_version": 5,
       "key": "381a50aa017148a92de2",
       "page": {
         "confidence": "high",
@@ -87070,6 +87168,142 @@
           "establishment"
         ],
         "website_url": "http://www.wienerschnitzel.com/location/125-garden-grove-brookhurst-garden-grove-10192-garden-grove-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "70cecea4285994b27e1f031c3a8288fb704114bf84af427eeb30ae89664963f3",
+      "deals": [],
+      "extraction_version": 5,
+      "key": "30428f688ba694cb76e4",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "site_link",
+        "label": "Specials",
+        "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
+      },
+      "restaurant": {
+        "address": "13852 Harbor Blvd, Garden Grove, CA 92843, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=8523630382093019077&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7618599,
+        "longitude": -117.9200647,
+        "name": "Wienerschnitzel",
+        "phone": "(714) 554-8640",
+        "place_id": "ChIJSRvI6AvY3IARxadhIawESnY",
+        "primary_type": "fast_food_restaurant",
+        "specials_checked_at": "2026-10-08T20:04:26Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "http://www.wienerschnitzel.com/coupons/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/7-chili-cheese-dog-chili-cheese-fries-and-small-soda-613/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
+          }
+        ],
+        "types": [
+          "fast_food_restaurant",
+          "hot_dog_restaurant",
+          "american_restaurant",
+          "ice_cream_shop",
+          "dessert_shop",
+          "confectionery",
+          "food_store",
+          "store",
+          "restaurant",
+          "point_of_interest",
+          "food",
+          "establishment"
+        ],
+        "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
       },
       "status": "pending"
     },
@@ -88495,142 +88729,6 @@
       "content_hash": "88d6800498bc31dcd059ab209aef40f55637fc97525086c64c5174cfc644701c",
       "deals": [],
       "extraction_version": 5,
-      "key": "b717355267785cee8c3c",
-      "page": {
-        "confidence": "high",
-        "discovered_via": "site_link",
-        "label": "Specials",
-        "url": "https://www.wienerschnitzel.com/coupon/8-two-chili-dogs-two-corn-dogs-and-chili-cheese-fries-540/"
-      },
-      "restaurant": {
-        "address": "10192 W Garden Grove Blvd, Garden Grove, CA 92840, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Garden Grove",
-        "google_maps_url": "https://maps.google.com/?cid=3808824406339491982&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "00:00",
-              "open": "10:00"
-            }
-          ]
-        },
-        "latitude": 33.7738115,
-        "longitude": -117.9547732,
-        "name": "Wienerschnitzel",
-        "phone": "(714) 537-3720",
-        "place_id": "ChIJjcCYpHYo3YARjhi0F56p2zQ",
-        "primary_type": "fast_food_restaurant",
-        "specials_checked_at": "2026-11-12T21:33:48Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "http://www.wienerschnitzel.com/coupons/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/8-two-chili-dogs-two-corn-dogs-and-chili-cheese-fries-540/"
-          },
-          {
-            "confidence": "high",
-            "discovered_via": "site_link",
-            "label": "Specials",
-            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
-          }
-        ],
-        "types": [
-          "fast_food_restaurant",
-          "hot_dog_restaurant",
-          "american_restaurant",
-          "ice_cream_shop",
-          "dessert_shop",
-          "confectionery",
-          "restaurant",
-          "point_of_interest",
-          "food_store",
-          "store",
-          "food",
-          "establishment"
-        ],
-        "website_url": "http://www.wienerschnitzel.com/location/125-garden-grove-brookhurst-garden-grove-10192-garden-grove-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
-      },
-      "status": "pending"
-    },
-    {
-      "content_hash": "88d6800498bc31dcd059ab209aef40f55637fc97525086c64c5174cfc644701c",
-      "deals": [],
-      "extraction_version": 5,
       "key": "9fecf5de7f6dbe4b1a3f",
       "page": {
         "confidence": "high",
@@ -88760,6 +88858,142 @@
           "establishment"
         ],
         "website_url": "http://www.wienerschnitzel.com/location/15-harbour-katella-garden-grove-13852-harbor-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "88d6800498bc31dcd059ab209aef40f55637fc97525086c64c5174cfc644701c",
+      "deals": [],
+      "extraction_version": 5,
+      "key": "b717355267785cee8c3c",
+      "page": {
+        "confidence": "high",
+        "discovered_via": "site_link",
+        "label": "Specials",
+        "url": "https://www.wienerschnitzel.com/coupon/8-two-chili-dogs-two-corn-dogs-and-chili-cheese-fries-540/"
+      },
+      "restaurant": {
+        "address": "10192 W Garden Grove Blvd, Garden Grove, CA 92840, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Garden Grove",
+        "google_maps_url": "https://maps.google.com/?cid=3808824406339491982&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "00:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7738115,
+        "longitude": -117.9547732,
+        "name": "Wienerschnitzel",
+        "phone": "(714) 537-3720",
+        "place_id": "ChIJjcCYpHYo3YARjhi0F56p2zQ",
+        "primary_type": "fast_food_restaurant",
+        "specials_checked_at": "2026-11-12T21:33:48Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "http://www.wienerschnitzel.com/coupons/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/3-pretzel-bun-chili-dog-230/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/5-corn-dog-small-fries-and-small-soda-251/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-regular-size-two-classic-chili-cheese-fries-647/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/6-two-chili-dogs-chili-cheese-fries-541/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/8-deluxe-cheeseburger-small-fries-small-soda-554/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/8-two-chili-dogs-two-corn-dogs-and-chili-cheese-fries-540/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.wienerschnitzel.com/coupon/corn-dog-chili-dog-chili-cheese-fries-538/"
+          }
+        ],
+        "types": [
+          "fast_food_restaurant",
+          "hot_dog_restaurant",
+          "american_restaurant",
+          "ice_cream_shop",
+          "dessert_shop",
+          "confectionery",
+          "restaurant",
+          "point_of_interest",
+          "food_store",
+          "store",
+          "food",
+          "establishment"
+        ],
+        "website_url": "http://www.wienerschnitzel.com/location/125-garden-grove-brookhurst-garden-grove-10192-garden-grove-blvd-garden-grove-ca-92840/?utm_source=google&utm_medium=profiles&utm_campaign=local_profiles"
       },
       "status": "pending"
     },
@@ -98471,122 +98705,6 @@
     {
       "content_hash": "b9fce990c86015013d3f8f9f090495f55cbab7189f0fab11bcd8108262f139a4",
       "deals": [],
-      "extracted_at": "2026-09-27T18:39:02Z",
-      "extraction_version": 5,
-      "fetch_mode": "visual",
-      "key": "19cec4e1074e8465423c",
-      "model": "gemini-3.5-flash-lite",
-      "page": {
-        "confidence": "medium",
-        "discovered_via": "page_text",
-        "label": "Website specials",
-        "url": "http://www.carlitosdiner.com/"
-      },
-      "rejected_candidates": [],
-      "restaurant": {
-        "address": "7451 Warner Ave G, Huntington Beach, CA 92647, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Huntington Beach",
-        "google_maps_url": "https://maps.google.com/?cid=436858277318907960&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "20:00",
-              "open": "08:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "20:00",
-              "open": "08:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "20:00",
-              "open": "08:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "16:00",
-              "open": "08:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "20:00",
-              "open": "08:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "20:00",
-              "open": "08:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "20:00",
-              "open": "08:00"
-            }
-          ]
-        },
-        "latitude": 33.716098,
-        "longitude": -117.99848000000001,
-        "name": "Carlitos Diner",
-        "phone": "(714) 841-9966",
-        "place_id": "ChIJB5cwb4om3YAROFjI5EkIEAY",
-        "primary_type": "mexican_restaurant",
-        "specials_checked_at": "2026-09-16T17:37:55Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "medium",
-            "discovered_via": "page_text",
-            "label": "Website specials",
-            "url": "http://www.carlitosdiner.com/"
-          }
-        ],
-        "types": [
-          "mexican_restaurant",
-          "american_restaurant",
-          "restaurant",
-          "food",
-          "point_of_interest",
-          "establishment"
-        ],
-        "website_url": "http://www.carlitosdiner.com/"
-      },
-      "status": "no_deals",
-      "visual_assets": [
-        {
-          "byte_size": 48465,
-          "content_hash": "4b55e896574bfad12fd4c846efb36c4ddb513695fe7542fc5d6a27002e5f44cc",
-          "mime_type": "image/jpeg",
-          "url": "https://www.carlitosdiner.com/images/asadatacos.jpg"
-        },
-        {
-          "byte_size": 1725057,
-          "content_hash": "7d165c7bf0db7b60430383b32b037419150cfa9a655a3188f0c4d1b7c8e08aab",
-          "mime_type": "image/png",
-          "url": "https://www.carlitosdiner.com/images/breakfast-burrito.png"
-        },
-        {
-          "byte_size": 725665,
-          "content_hash": "357da4476df421461f7c87f17aa23a138abcc1fc5f2627dc48dc82aebf90cef4",
-          "mime_type": "image/png",
-          "url": "https://www.carlitosdiner.com/images/location1.png"
-        }
-      ],
-      "visual_cache_hit": true,
-      "visual_checked_at": "2026-12-06T02:02:42Z",
-      "visual_hash": "8eecc95f035bc1394e43f08555fe3d1a472916655621078a6d75c20e8e32a69c",
-      "visual_status": "no_deals"
-    },
-    {
-      "content_hash": "b9fce990c86015013d3f8f9f090495f55cbab7189f0fab11bcd8108262f139a4",
-      "deals": [],
       "extracted_at": "2026-09-27T18:38:53Z",
       "extraction_version": 5,
       "fetch_mode": "visual",
@@ -98702,6 +98820,122 @@
       ],
       "visual_cache_hit": true,
       "visual_checked_at": "2026-12-06T02:02:41Z",
+      "visual_hash": "8eecc95f035bc1394e43f08555fe3d1a472916655621078a6d75c20e8e32a69c",
+      "visual_status": "no_deals"
+    },
+    {
+      "content_hash": "b9fce990c86015013d3f8f9f090495f55cbab7189f0fab11bcd8108262f139a4",
+      "deals": [],
+      "extracted_at": "2026-09-27T18:39:02Z",
+      "extraction_version": 5,
+      "fetch_mode": "visual",
+      "key": "19cec4e1074e8465423c",
+      "model": "gemini-3.5-flash-lite",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "page_text",
+        "label": "Website specials",
+        "url": "http://www.carlitosdiner.com/"
+      },
+      "rejected_candidates": [],
+      "restaurant": {
+        "address": "7451 Warner Ave G, Huntington Beach, CA 92647, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Huntington Beach",
+        "google_maps_url": "https://maps.google.com/?cid=436858277318907960&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "20:00",
+              "open": "08:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "20:00",
+              "open": "08:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "20:00",
+              "open": "08:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "16:00",
+              "open": "08:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "20:00",
+              "open": "08:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "20:00",
+              "open": "08:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "20:00",
+              "open": "08:00"
+            }
+          ]
+        },
+        "latitude": 33.716098,
+        "longitude": -117.99848000000001,
+        "name": "Carlitos Diner",
+        "phone": "(714) 841-9966",
+        "place_id": "ChIJB5cwb4om3YAROFjI5EkIEAY",
+        "primary_type": "mexican_restaurant",
+        "specials_checked_at": "2026-09-16T17:37:55Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "http://www.carlitosdiner.com/"
+          }
+        ],
+        "types": [
+          "mexican_restaurant",
+          "american_restaurant",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "http://www.carlitosdiner.com/"
+      },
+      "status": "no_deals",
+      "visual_assets": [
+        {
+          "byte_size": 48465,
+          "content_hash": "4b55e896574bfad12fd4c846efb36c4ddb513695fe7542fc5d6a27002e5f44cc",
+          "mime_type": "image/jpeg",
+          "url": "https://www.carlitosdiner.com/images/asadatacos.jpg"
+        },
+        {
+          "byte_size": 1725057,
+          "content_hash": "7d165c7bf0db7b60430383b32b037419150cfa9a655a3188f0c4d1b7c8e08aab",
+          "mime_type": "image/png",
+          "url": "https://www.carlitosdiner.com/images/breakfast-burrito.png"
+        },
+        {
+          "byte_size": 725665,
+          "content_hash": "357da4476df421461f7c87f17aa23a138abcc1fc5f2627dc48dc82aebf90cef4",
+          "mime_type": "image/png",
+          "url": "https://www.carlitosdiner.com/images/location1.png"
+        }
+      ],
+      "visual_cache_hit": true,
+      "visual_checked_at": "2026-12-06T02:02:42Z",
       "visual_hash": "8eecc95f035bc1394e43f08555fe3d1a472916655621078a6d75c20e8e32a69c",
       "visual_status": "no_deals"
     },
@@ -99985,121 +100219,6 @@
       "status": "pending"
     },
     {
-      "content_hash": "2086db087520bed1a17299957a497b8447fad2a2ad3318e0062fe415a6136b08",
-      "deals": [],
-      "extracted_at": "2026-10-27T19:37:36Z",
-      "extraction_version": 5,
-      "fetch_mode": "visual",
-      "key": "5252e60784ab8cfcff36",
-      "model": "gemini-3.5-flash-lite",
-      "page": {
-        "confidence": "medium",
-        "discovered_via": "site_link",
-        "label": "Special Events",
-        "url": "https://www.costco.com/special-events.html"
-      },
-      "rejected_candidates": [],
-      "restaurant": {
-        "address": "17900 Newhope St, Fountain Valley, CA 92708, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Fountain Valley",
-        "google_maps_url": "https://maps.google.com/?cid=10562614375882950347&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "20:30",
-              "open": "10:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "20:30",
-              "open": "10:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "18:00",
-              "open": "09:30"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "18:00",
-              "open": "10:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "20:30",
-              "open": "10:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "20:30",
-              "open": "10:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "20:30",
-              "open": "10:00"
-            }
-          ]
-        },
-        "latitude": 33.7031756,
-        "longitude": -117.931125,
-        "name": "Costco Bakery",
-        "phone": "(714) 338-2183",
-        "place_id": "ChIJuwF-qVAn3YARywbwzc_xlZI",
-        "primary_type": "bakery",
-        "specials_checked_at": "2026-10-16T02:23:43Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "medium",
-            "discovered_via": "site_link",
-            "label": "Special Events",
-            "url": "https://www.costco.com/special-events.html"
-          }
-        ],
-        "types": [
-          "bakery",
-          "food_store",
-          "store",
-          "point_of_interest",
-          "food",
-          "establishment"
-        ],
-        "website_url": "https://www.costco.com/warehouse-locations/fountain-valley-ca-411.html"
-      },
-      "status": "no_deals",
-      "visual_assets": [
-        {
-          "byte_size": 51566,
-          "content_hash": "c77a3451955f5f5f8a4bca5c265b5e6b0e001f7555fc3078b3e0a47d13e36caf",
-          "mime_type": "image/png",
-          "url": "https://gdx-assets.costco.com/adobe/assets/urn%3Aaaid%3Aaem%3A03da53aa-4508-4735-b9f8-901a25fa09e1/as/product-img-coming-soon-en.png?auto-format=false%5C"
-        },
-        {
-          "byte_size": 63883,
-          "content_hash": "0b432f6757887fb1b0a6ba8ef40238c420b799d07ec91411ac8c9a047bc4a520",
-          "mime_type": "image/png",
-          "url": "https://gdx-assets.costco.com/adobe/assets/urn%3Aaaid%3Aaem%3A17d87906-fe5a-457a-b4ca-4e61ae3c3b3c/as/card_num.png?auto-format=false%5C"
-        },
-        {
-          "byte_size": 340638,
-          "content_hash": "e48420c3b5d87982e1891b64ea5f32952408b58ec73f84edee17f75fbc81061c",
-          "mime_type": "image/png",
-          "url": "https://gdx-assets.costco.com/adobe/assets/urn%3Aaaid%3Aaem%3A17e01ef8-5905-480a-b006-14b568e686fe/as/dmc-membership-num.png?auto-format=false%5C"
-        }
-      ],
-      "visual_checked_at": "2026-10-27T19:37:36Z",
-      "visual_hash": "ab57336b8d59314414dea7a7ddd1b5cd4e67bac892f962eeeb128a44e8f5b853",
-      "visual_status": "no_deals"
-    },
-    {
       "content_hash": "632621576e2f786e2b71f42b741e281b6bdaffba6967d0cd896acda3b7c8febe",
       "deals": [],
       "extracted_at": "2026-10-24T17:35:43Z",
@@ -100211,6 +100330,121 @@
         }
       ],
       "visual_checked_at": "2026-10-24T17:35:43Z",
+      "visual_hash": "ab57336b8d59314414dea7a7ddd1b5cd4e67bac892f962eeeb128a44e8f5b853",
+      "visual_status": "no_deals"
+    },
+    {
+      "content_hash": "2086db087520bed1a17299957a497b8447fad2a2ad3318e0062fe415a6136b08",
+      "deals": [],
+      "extracted_at": "2026-10-27T19:37:36Z",
+      "extraction_version": 5,
+      "fetch_mode": "visual",
+      "key": "5252e60784ab8cfcff36",
+      "model": "gemini-3.5-flash-lite",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "site_link",
+        "label": "Special Events",
+        "url": "https://www.costco.com/special-events.html"
+      },
+      "rejected_candidates": [],
+      "restaurant": {
+        "address": "17900 Newhope St, Fountain Valley, CA 92708, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Fountain Valley",
+        "google_maps_url": "https://maps.google.com/?cid=10562614375882950347&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "20:30",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "20:30",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "18:00",
+              "open": "09:30"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "18:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "20:30",
+              "open": "10:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "20:30",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "20:30",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.7031756,
+        "longitude": -117.931125,
+        "name": "Costco Bakery",
+        "phone": "(714) 338-2183",
+        "place_id": "ChIJuwF-qVAn3YARywbwzc_xlZI",
+        "primary_type": "bakery",
+        "specials_checked_at": "2026-10-16T02:23:43Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "Special Events",
+            "url": "https://www.costco.com/special-events.html"
+          }
+        ],
+        "types": [
+          "bakery",
+          "food_store",
+          "store",
+          "point_of_interest",
+          "food",
+          "establishment"
+        ],
+        "website_url": "https://www.costco.com/warehouse-locations/fountain-valley-ca-411.html"
+      },
+      "status": "no_deals",
+      "visual_assets": [
+        {
+          "byte_size": 51566,
+          "content_hash": "c77a3451955f5f5f8a4bca5c265b5e6b0e001f7555fc3078b3e0a47d13e36caf",
+          "mime_type": "image/png",
+          "url": "https://gdx-assets.costco.com/adobe/assets/urn%3Aaaid%3Aaem%3A03da53aa-4508-4735-b9f8-901a25fa09e1/as/product-img-coming-soon-en.png?auto-format=false%5C"
+        },
+        {
+          "byte_size": 63883,
+          "content_hash": "0b432f6757887fb1b0a6ba8ef40238c420b799d07ec91411ac8c9a047bc4a520",
+          "mime_type": "image/png",
+          "url": "https://gdx-assets.costco.com/adobe/assets/urn%3Aaaid%3Aaem%3A17d87906-fe5a-457a-b4ca-4e61ae3c3b3c/as/card_num.png?auto-format=false%5C"
+        },
+        {
+          "byte_size": 340638,
+          "content_hash": "e48420c3b5d87982e1891b64ea5f32952408b58ec73f84edee17f75fbc81061c",
+          "mime_type": "image/png",
+          "url": "https://gdx-assets.costco.com/adobe/assets/urn%3Aaaid%3Aaem%3A17e01ef8-5905-480a-b006-14b568e686fe/as/dmc-membership-num.png?auto-format=false%5C"
+        }
+      ],
+      "visual_checked_at": "2026-10-27T19:37:36Z",
       "visual_hash": "ab57336b8d59314414dea7a7ddd1b5cd4e67bac892f962eeeb128a44e8f5b853",
       "visual_status": "no_deals"
     },
@@ -104948,6 +105182,93 @@
       "status": "no_deals"
     },
     {
+      "content_hash": "f47a771304146d062007d4984861b448ef11dc8ef104542fe63b4906dd803f6e",
+      "deals": [],
+      "extraction_version": 6,
+      "key": "6a596c00e19e8c49489e",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "site_link",
+        "label": "Specials",
+        "url": "https://www.elpollonorteno.net/specials"
+      },
+      "restaurant": {
+        "address": "1087 Baker St, Costa Mesa, CA 92626, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Costa Mesa",
+        "google_maps_url": "https://maps.google.com/?cid=3233562194396333711&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ]
+        },
+        "latitude": 33.679745,
+        "longitude": -117.90281569999999,
+        "name": "El Pollo Norte\u00f1o Costa Mesa",
+        "phone": "(949) 948-8548",
+        "place_id": "ChIJ2SRloRXf3IARj0YgBK_r3yw",
+        "primary_type": "mexican_restaurant",
+        "specials_checked_at": "2026-12-30T23:35:44Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "Specials",
+            "url": "https://www.elpollonorteno.net/specials"
+          }
+        ],
+        "types": [
+          "mexican_restaurant",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "https://www.elpollonorteno.net/elpollonortenocostamesa?utm_source=google&utm_medium=organic&utm_campaign=gmb&utm_content=cm"
+      },
+      "status": "pending"
+    },
+    {
       "content_hash": "e606d1d2991d4f5b0813783c37868ec49ddf1e32c926679a8f0f1628887294da",
       "deals": [],
       "extraction_version": 5,
@@ -105474,6 +105795,562 @@
       "status": "ok"
     },
     {
+      "content_hash": "0a1b35fca76baaac248b1e344909b8cb4fbd8d16ee71909f219cb536b7e7c668",
+      "deals": [],
+      "extraction_version": 6,
+      "key": "995e96924184b322ffb9",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "page_text",
+        "label": "Website specials",
+        "url": "https://www.eltorito.com/"
+      },
+      "restaurant": {
+        "address": "5995 Katella Ave, Cypress, CA 90630, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Cypress",
+        "google_maps_url": "https://maps.google.com/?cid=8892177491540237901&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "23:00",
+              "open": "11:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "22:00",
+              "open": "11:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "23:00",
+              "open": "09:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "22:00",
+              "open": "11:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "22:00",
+              "open": "11:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "22:00",
+              "open": "11:00"
+            }
+          ]
+        },
+        "latitude": 33.803602999999995,
+        "longitude": -118.02900109999997,
+        "name": "El Torito",
+        "phone": "(714) 761-8155",
+        "place_id": "ChIJsz6X6M8u3YARTd761lBcZ3s",
+        "primary_type": "mexican_restaurant",
+        "specials_checked_at": "2026-12-30T23:35:44Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.eltorito.com/happyhour/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Learn more",
+            "url": "https://www.eltorito.com/special/happy-hour/"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "https://www.eltorito.com/"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "Learn more",
+            "url": "https://www.eltorito.com/special/sunday-brunch/"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "Learn more",
+            "url": "https://www.eltorito.com/special/taco-tuesday-homepage/"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "View All Specials",
+            "url": "https://www.eltorito.com/specials/"
+          }
+        ],
+        "types": [
+          "mexican_restaurant",
+          "restaurant",
+          "point_of_interest",
+          "food",
+          "establishment"
+        ],
+        "website_url": "https://www.eltorito.com/"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "3c4f3255ab5b487dd7789c0a492d4a61f6a41f991d51d422fbf3fe0f1b8fe7e0",
+      "deals": [],
+      "extraction_version": 6,
+      "key": "d40a45c65721c826e499",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "site_link",
+        "label": "Learn more",
+        "url": "https://www.eltorito.com/special/sunday-brunch/"
+      },
+      "restaurant": {
+        "address": "5995 Katella Ave, Cypress, CA 90630, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Cypress",
+        "google_maps_url": "https://maps.google.com/?cid=8892177491540237901&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "23:00",
+              "open": "11:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "22:00",
+              "open": "11:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "23:00",
+              "open": "09:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "22:00",
+              "open": "11:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "22:00",
+              "open": "11:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "22:00",
+              "open": "11:00"
+            }
+          ]
+        },
+        "latitude": 33.803602999999995,
+        "longitude": -118.02900109999997,
+        "name": "El Torito",
+        "phone": "(714) 761-8155",
+        "place_id": "ChIJsz6X6M8u3YARTd761lBcZ3s",
+        "primary_type": "mexican_restaurant",
+        "specials_checked_at": "2026-12-30T23:35:44Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.eltorito.com/happyhour/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Learn more",
+            "url": "https://www.eltorito.com/special/happy-hour/"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "https://www.eltorito.com/"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "Learn more",
+            "url": "https://www.eltorito.com/special/sunday-brunch/"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "Learn more",
+            "url": "https://www.eltorito.com/special/taco-tuesday-homepage/"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "View All Specials",
+            "url": "https://www.eltorito.com/specials/"
+          }
+        ],
+        "types": [
+          "mexican_restaurant",
+          "restaurant",
+          "point_of_interest",
+          "food",
+          "establishment"
+        ],
+        "website_url": "https://www.eltorito.com/"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "f8ead95020e753a0308d1e1dc5cbcfc9ea52d8ace6c5b6e710d736b592c1ee7e",
+      "deals": [],
+      "extraction_version": 6,
+      "key": "20452be0340aa1de6718",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "site_link",
+        "label": "Learn more",
+        "url": "https://www.eltorito.com/special/taco-tuesday-homepage/"
+      },
+      "restaurant": {
+        "address": "5995 Katella Ave, Cypress, CA 90630, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Cypress",
+        "google_maps_url": "https://maps.google.com/?cid=8892177491540237901&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "23:00",
+              "open": "11:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "22:00",
+              "open": "11:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "23:00",
+              "open": "09:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "22:00",
+              "open": "11:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "22:00",
+              "open": "11:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "22:00",
+              "open": "11:00"
+            }
+          ]
+        },
+        "latitude": 33.803602999999995,
+        "longitude": -118.02900109999997,
+        "name": "El Torito",
+        "phone": "(714) 761-8155",
+        "place_id": "ChIJsz6X6M8u3YARTd761lBcZ3s",
+        "primary_type": "mexican_restaurant",
+        "specials_checked_at": "2026-12-30T23:35:44Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.eltorito.com/happyhour/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Learn more",
+            "url": "https://www.eltorito.com/special/happy-hour/"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "https://www.eltorito.com/"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "Learn more",
+            "url": "https://www.eltorito.com/special/sunday-brunch/"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "Learn more",
+            "url": "https://www.eltorito.com/special/taco-tuesday-homepage/"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "View All Specials",
+            "url": "https://www.eltorito.com/specials/"
+          }
+        ],
+        "types": [
+          "mexican_restaurant",
+          "restaurant",
+          "point_of_interest",
+          "food",
+          "establishment"
+        ],
+        "website_url": "https://www.eltorito.com/"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "208409e0cf8494914331c56faf48f4dd8c56bced62f5fbd0d336e1b4fe42d819",
+      "deals": [],
+      "extraction_version": 6,
+      "key": "974d6f758e90047cd055",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "site_link",
+        "label": "View All Specials",
+        "url": "https://www.eltorito.com/specials/"
+      },
+      "restaurant": {
+        "address": "5995 Katella Ave, Cypress, CA 90630, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Cypress",
+        "google_maps_url": "https://maps.google.com/?cid=8892177491540237901&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "23:00",
+              "open": "11:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "22:00",
+              "open": "11:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "23:00",
+              "open": "09:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "22:00",
+              "open": "11:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "22:00",
+              "open": "11:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "22:00",
+              "open": "11:00"
+            }
+          ]
+        },
+        "latitude": 33.803602999999995,
+        "longitude": -118.02900109999997,
+        "name": "El Torito",
+        "phone": "(714) 761-8155",
+        "place_id": "ChIJsz6X6M8u3YARTd761lBcZ3s",
+        "primary_type": "mexican_restaurant",
+        "specials_checked_at": "2026-12-30T23:35:44Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "high",
+            "discovered_via": "sitemap",
+            "label": "Specials",
+            "url": "https://www.eltorito.com/happyhour/"
+          },
+          {
+            "confidence": "high",
+            "discovered_via": "site_link",
+            "label": "Learn more",
+            "url": "https://www.eltorito.com/special/happy-hour/"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "https://www.eltorito.com/"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "Learn more",
+            "url": "https://www.eltorito.com/special/sunday-brunch/"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "Learn more",
+            "url": "https://www.eltorito.com/special/taco-tuesday-homepage/"
+          },
+          {
+            "confidence": "medium",
+            "discovered_via": "site_link",
+            "label": "View All Specials",
+            "url": "https://www.eltorito.com/specials/"
+          }
+        ],
+        "types": [
+          "mexican_restaurant",
+          "restaurant",
+          "point_of_interest",
+          "food",
+          "establishment"
+        ],
+        "website_url": "https://www.eltorito.com/"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "65e4b7f162b1941b5f3256c6b4cedc8b0d8a352e5b3aa6ef5538f5cf25fecca0",
+      "deals": [],
+      "extraction_version": 6,
+      "key": "cb4b534b04189d3bd961",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "page_text",
+        "label": "Website specials",
+        "url": "http://www.elzarapecypress.com/"
+      },
+      "restaurant": {
+        "address": "4197 Ball Rd, Cypress, CA 90630, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Cypress",
+        "google_maps_url": "https://maps.google.com/?cid=4037853831884722417&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "21:00",
+              "open": "11:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "20:00",
+              "open": "11:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "21:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "20:00",
+              "open": "10:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "20:00",
+              "open": "11:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "20:00",
+              "open": "11:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "20:00",
+              "open": "11:00"
+            }
+          ]
+        },
+        "latitude": 33.817826,
+        "longitude": -118.0595161,
+        "name": "El Zarape | Mexican Restaurant",
+        "phone": "(714) 952-0562",
+        "place_id": "ChIJyVkX2YUu3YAR8VBwqKpWCTg",
+        "primary_type": "mexican_restaurant",
+        "specials_checked_at": "2026-12-30T23:35:44Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "http://www.elzarapecypress.com/"
+          }
+        ],
+        "types": [
+          "mexican_restaurant",
+          "family_restaurant",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "http://www.elzarapecypress.com/"
+      },
+      "status": "pending"
+    },
+    {
       "content_hash": "c619c0d33c8667ef38eb2376c7d35d07477646fea7e2f3d4ba23ee4681eeae76",
       "deals": [],
       "extraction_version": 6,
@@ -105557,6 +106434,92 @@
           "establishment"
         ],
         "website_url": "https://location.epicwings.com/us/ca/santa-ana/santa-ana"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "de71f8c711d6570f2b02f6dfd1e73ef0ccaa0b85e4605724f0465bbc48e7a581",
+      "deals": [],
+      "extraction_version": 6,
+      "key": "3034161c16db064a7f9e",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "page_text",
+        "label": "Website specials",
+        "url": "https://everytable.com/"
+      },
+      "restaurant": {
+        "address": "6875 Katella Ave, Cypress, CA 90630, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Cypress",
+        "google_maps_url": "https://maps.google.com/?cid=3984442671599050359&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "19:00",
+              "open": "08:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "19:00",
+              "open": "08:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "15:00",
+              "open": "10:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "19:00",
+              "open": "08:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "19:00",
+              "open": "08:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "19:00",
+              "open": "08:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "19:00",
+              "open": "08:00"
+            }
+          ]
+        },
+        "latitude": 33.8039364,
+        "longitude": -118.01239389999999,
+        "name": "Everytable",
+        "phone": "(562) 247-5937",
+        "place_id": "ChIJf1mPbu4p3YARd96R1H-VSzc",
+        "primary_type": "restaurant",
+        "specials_checked_at": "2026-12-30T23:35:44Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "https://everytable.com/"
+          }
+        ],
+        "types": [
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "https://everytable.com/"
       },
       "status": "pending"
     },
@@ -107262,6 +108225,50 @@
           "establishment"
         ],
         "website_url": "https://www.greenflowerdispensarymenu.com/"
+      },
+      "status": "pending"
+    },
+    {
+      "content_hash": "c4ceaea40d9d0e52e8d38594dc7c4d4d7a1c970e12df9d82bac4a443db48530a",
+      "deals": [],
+      "extraction_version": 6,
+      "key": "fb9940056ae5edfc63fb",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "page_text",
+        "label": "Website specials",
+        "url": "https://greenmenudispensary.store/"
+      },
+      "restaurant": {
+        "address": "20382 Newport Blvd, Costa Mesa, CA 92707, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Costa Mesa",
+        "google_maps_url": "https://maps.google.com/?cid=11604594812062551162&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {},
+        "latitude": 33.6675332,
+        "longitude": -117.89165949999997,
+        "name": "Green Planet Licensed Plasma Dispensary",
+        "phone": "",
+        "place_id": "ChIJuUwvXOTf3IARekxUb3_NC6E",
+        "primary_type": "bistro",
+        "specials_checked_at": "2026-12-30T23:35:44Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "https://greenmenudispensary.store/"
+          }
+        ],
+        "types": [
+          "bistro",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "https://greenmenudispensary.store/"
       },
       "status": "pending"
     },
@@ -109026,121 +110033,6 @@
     {
       "content_hash": "",
       "deals": [],
-      "extracted_at": "2026-11-16T23:31:43Z",
-      "extraction_version": 5,
-      "fetch_mode": "visual",
-      "key": "a7f05d2d01c7ffab9a07",
-      "model": "gemini-3.5-flash-lite",
-      "page": {
-        "confidence": "medium",
-        "discovered_via": "page_text",
-        "label": "Website specials",
-        "url": "http://www.holemole.com/"
-      },
-      "rejected_candidates": [],
-      "restaurant": {
-        "address": "17491 Beach Blvd, Huntington Beach, CA 92647, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Huntington Beach",
-        "google_maps_url": "https://maps.google.com/?cid=5041947249053250982&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "22:00",
-              "open": "09:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "22:00",
-              "open": "09:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "22:00",
-              "open": "09:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "22:00",
-              "open": "09:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "22:00",
-              "open": "09:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "22:00",
-              "open": "09:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "22:00",
-              "open": "09:00"
-            }
-          ]
-        },
-        "latitude": 33.7086721,
-        "longitude": -117.98949580000001,
-        "name": "Hol\u00e9 Mol\u00e9",
-        "phone": "(714) 841-3474",
-        "place_id": "ChIJiY_04-0m3YARprUTRE-Y-EU",
-        "primary_type": "mexican_restaurant",
-        "specials_checked_at": "2026-10-15T18:35:41Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "medium",
-            "discovered_via": "page_text",
-            "label": "Website specials",
-            "url": "http://www.holemole.com/"
-          }
-        ],
-        "types": [
-          "mexican_restaurant",
-          "fast_food_restaurant",
-          "restaurant",
-          "point_of_interest",
-          "food",
-          "establishment"
-        ],
-        "website_url": "http://www.holemole.com/"
-      },
-      "status": "no_deals",
-      "visual_assets": [
-        {
-          "byte_size": 402401,
-          "content_hash": "acabb6c8412836056e847d672605df8ffe083372073b071658de409ae4b5195b",
-          "mime_type": "image/png",
-          "url": "https://holemole.com/wp-content/uploads/2025/03/burrito.png"
-        },
-        {
-          "byte_size": 468628,
-          "content_hash": "8c86f666fdc690f489713fa2b9e0869ab1c8c83dedee20c2af154d8152d46bcf",
-          "mime_type": "image/png",
-          "url": "https://holemole.com/wp-content/uploads/2025/03/holeMole-cevitch.png"
-        },
-        {
-          "byte_size": 1216420,
-          "content_hash": "856ecd34f72362e5f1117bfd6465cca1179e36a6797f6bc5895acba8d24938cb",
-          "mime_type": "image/png",
-          "url": "https://holemole.com/wp-content/uploads/2025/03/holeMole_TacoBox-937x1024.png"
-        }
-      ],
-      "visual_checked_at": "2026-11-16T23:31:43Z",
-      "visual_hash": "4a87cadb4eb863a46e27753fce83ae0328a05ee7ca3f4342de4997d5e69356ef",
-      "visual_status": "no_deals"
-    },
-    {
-      "content_hash": "",
-      "deals": [],
       "extracted_at": "2026-11-21T20:42:58Z",
       "extraction_version": 5,
       "fetch_mode": "visual",
@@ -109251,6 +110143,121 @@
         }
       ],
       "visual_checked_at": "2026-11-21T20:42:58Z",
+      "visual_hash": "4a87cadb4eb863a46e27753fce83ae0328a05ee7ca3f4342de4997d5e69356ef",
+      "visual_status": "no_deals"
+    },
+    {
+      "content_hash": "",
+      "deals": [],
+      "extracted_at": "2026-11-16T23:31:43Z",
+      "extraction_version": 5,
+      "fetch_mode": "visual",
+      "key": "a7f05d2d01c7ffab9a07",
+      "model": "gemini-3.5-flash-lite",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "page_text",
+        "label": "Website specials",
+        "url": "http://www.holemole.com/"
+      },
+      "rejected_candidates": [],
+      "restaurant": {
+        "address": "17491 Beach Blvd, Huntington Beach, CA 92647, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Huntington Beach",
+        "google_maps_url": "https://maps.google.com/?cid=5041947249053250982&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "22:00",
+              "open": "09:00"
+            }
+          ]
+        },
+        "latitude": 33.7086721,
+        "longitude": -117.98949580000001,
+        "name": "Hol\u00e9 Mol\u00e9",
+        "phone": "(714) 841-3474",
+        "place_id": "ChIJiY_04-0m3YARprUTRE-Y-EU",
+        "primary_type": "mexican_restaurant",
+        "specials_checked_at": "2026-10-15T18:35:41Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "http://www.holemole.com/"
+          }
+        ],
+        "types": [
+          "mexican_restaurant",
+          "fast_food_restaurant",
+          "restaurant",
+          "point_of_interest",
+          "food",
+          "establishment"
+        ],
+        "website_url": "http://www.holemole.com/"
+      },
+      "status": "no_deals",
+      "visual_assets": [
+        {
+          "byte_size": 402401,
+          "content_hash": "acabb6c8412836056e847d672605df8ffe083372073b071658de409ae4b5195b",
+          "mime_type": "image/png",
+          "url": "https://holemole.com/wp-content/uploads/2025/03/burrito.png"
+        },
+        {
+          "byte_size": 468628,
+          "content_hash": "8c86f666fdc690f489713fa2b9e0869ab1c8c83dedee20c2af154d8152d46bcf",
+          "mime_type": "image/png",
+          "url": "https://holemole.com/wp-content/uploads/2025/03/holeMole-cevitch.png"
+        },
+        {
+          "byte_size": 1216420,
+          "content_hash": "856ecd34f72362e5f1117bfd6465cca1179e36a6797f6bc5895acba8d24938cb",
+          "mime_type": "image/png",
+          "url": "https://holemole.com/wp-content/uploads/2025/03/holeMole_TacoBox-937x1024.png"
+        }
+      ],
+      "visual_checked_at": "2026-11-16T23:31:43Z",
       "visual_hash": "4a87cadb4eb863a46e27753fce83ae0328a05ee7ca3f4342de4997d5e69356ef",
       "visual_status": "no_deals"
     },
@@ -121766,97 +122773,6 @@
       "error": "No promotion text found",
       "extraction_version": 6,
       "fetch_mode": "static",
-      "key": "a222cd104ee37f23c30a",
-      "page": {
-        "confidence": "medium",
-        "discovered_via": "page_text",
-        "label": "Website specials",
-        "url": "http://originaltommys.com/"
-      },
-      "restaurant": {
-        "address": "7000 Westminster Blvd., Westminster, CA 92683, USA",
-        "business_status": "OPERATIONAL",
-        "city": "Westminster",
-        "google_maps_url": "https://maps.google.com/?cid=49398626325504699&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-        "hours": {
-          "friday": [
-            {
-              "close": "01:00",
-              "open": "09:00"
-            }
-          ],
-          "monday": [
-            {
-              "close": "23:00",
-              "open": "09:00"
-            }
-          ],
-          "saturday": [
-            {
-              "close": "01:00",
-              "open": "09:00"
-            }
-          ],
-          "sunday": [
-            {
-              "close": "23:00",
-              "open": "09:00"
-            }
-          ],
-          "thursday": [
-            {
-              "close": "23:00",
-              "open": "09:00"
-            }
-          ],
-          "tuesday": [
-            {
-              "close": "23:00",
-              "open": "09:00"
-            }
-          ],
-          "wednesday": [
-            {
-              "close": "23:00",
-              "open": "09:00"
-            }
-          ]
-        },
-        "latitude": 33.7588358,
-        "longitude": -118.00677610000001,
-        "name": "Original Tommy's",
-        "phone": "(714) 895-4320",
-        "place_id": "ChIJ3xCIeKgo3YARuyKG9sl_rwA",
-        "primary_type": "hamburger_restaurant",
-        "specials_checked_at": "2026-11-26T23:14:40Z",
-        "specials_discovery_version": 4,
-        "specials_pages": [
-          {
-            "confidence": "medium",
-            "discovered_via": "page_text",
-            "label": "Website specials",
-            "url": "http://originaltommys.com/"
-          }
-        ],
-        "types": [
-          "hamburger_restaurant",
-          "fast_food_restaurant",
-          "american_restaurant",
-          "restaurant",
-          "food",
-          "point_of_interest",
-          "establishment"
-        ],
-        "website_url": "http://originaltommys.com/"
-      },
-      "status": "fetch_failed"
-    },
-    {
-      "content_hash": "",
-      "deals": [],
-      "error": "No promotion text found",
-      "extraction_version": 6,
-      "fetch_mode": "static",
       "key": "fa127fac1bbe427c6279",
       "page": {
         "confidence": "medium",
@@ -121920,6 +122836,97 @@
         "place_id": "ChIJ46nghgIn3YARJ2Z7KGXC088",
         "primary_type": "hamburger_restaurant",
         "specials_checked_at": "2026-11-20T21:56:10Z",
+        "specials_discovery_version": 4,
+        "specials_pages": [
+          {
+            "confidence": "medium",
+            "discovered_via": "page_text",
+            "label": "Website specials",
+            "url": "http://originaltommys.com/"
+          }
+        ],
+        "types": [
+          "hamburger_restaurant",
+          "fast_food_restaurant",
+          "american_restaurant",
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "website_url": "http://originaltommys.com/"
+      },
+      "status": "fetch_failed"
+    },
+    {
+      "content_hash": "",
+      "deals": [],
+      "error": "No promotion text found",
+      "extraction_version": 6,
+      "fetch_mode": "static",
+      "key": "a222cd104ee37f23c30a",
+      "page": {
+        "confidence": "medium",
+        "discovered_via": "page_text",
+        "label": "Website specials",
+        "url": "http://originaltommys.com/"
+      },
+      "restaurant": {
+        "address": "7000 Westminster Blvd., Westminster, CA 92683, USA",
+        "business_status": "OPERATIONAL",
+        "city": "Westminster",
+        "google_maps_url": "https://maps.google.com/?cid=49398626325504699&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "hours": {
+          "friday": [
+            {
+              "close": "01:00",
+              "open": "09:00"
+            }
+          ],
+          "monday": [
+            {
+              "close": "23:00",
+              "open": "09:00"
+            }
+          ],
+          "saturday": [
+            {
+              "close": "01:00",
+              "open": "09:00"
+            }
+          ],
+          "sunday": [
+            {
+              "close": "23:00",
+              "open": "09:00"
+            }
+          ],
+          "thursday": [
+            {
+              "close": "23:00",
+              "open": "09:00"
+            }
+          ],
+          "tuesday": [
+            {
+              "close": "23:00",
+              "open": "09:00"
+            }
+          ],
+          "wednesday": [
+            {
+              "close": "23:00",
+              "open": "09:00"
+            }
+          ]
+        },
+        "latitude": 33.7588358,
+        "longitude": -118.00677610000001,
+        "name": "Original Tommy's",
+        "phone": "(714) 895-4320",
+        "place_id": "ChIJ3xCIeKgo3YARuyKG9sl_rwA",
+        "primary_type": "hamburger_restaurant",
+        "specials_checked_at": "2026-11-26T23:14:40Z",
         "specials_discovery_version": 4,
         "specials_pages": [
           {
@@ -157889,9 +158896,9 @@
     }
   ],
   "summary": {
-    "candidate_pages": 1125,
+    "candidate_pages": 1135,
     "failed_pages": 323,
-    "pending_pages": 248,
+    "pending_pages": 258,
     "processed_pages": 554,
     "published_deals": 390,
     "published_sources": 169,
@@ -157901,7 +158908,7 @@
     "visual_assets_checked": 8,
     "visual_attempts": 4,
     "visual_cache_hits": 0,
-    "visual_candidates": 325,
+    "visual_candidates": 306,
     "visual_deals": 36,
     "visual_pages": 14
   }
