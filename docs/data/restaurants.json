@@ -62,8 +62,8 @@
     },
     "Westminster": {
       "activated_at": "2026-09-17T16:13:29Z",
-      "last_refreshed": "2026-11-26T23:15:23Z",
-      "restaurant_count": 207,
+      "last_refreshed": "2027-01-01T21:26:23Z",
+      "restaurant_count": 212,
       "status": "active"
     }
   },
@@ -120,25 +120,25 @@
       "Los Alamitos",
       "Cypress"
     ],
-    "closed_count": 127,
+    "closed_count": 129,
     "failed_map_cells": 0,
-    "last_scan_map_cells": 49,
+    "last_scan_map_cells": 54,
     "last_scanned_cities": [
-      "Costa Mesa"
+      "Westminster"
     ],
-    "last_source_scan_at": "2026-12-31T21:00:33Z",
+    "last_source_scan_at": "2027-01-01T21:26:23Z",
     "map_cells": 654,
-    "official_websites": 2147,
-    "operational_count": 2899,
+    "official_websites": 2152,
+    "operational_count": 2902,
     "queued_cities": [],
-    "restaurant_count": 3026,
+    "restaurant_count": 3031,
     "source_sites_checked": 12,
     "specials_pages_found": 509,
-    "successful_map_cells": 49
+    "successful_map_cells": 54
   },
   "discovery_version": 4,
-  "generated_at": "2026-12-31T21:00:33Z",
-  "refresh_after": "2026-12-31T23:15:23Z",
+  "generated_at": "2027-01-01T21:26:23Z",
+  "refresh_after": "2027-01-08T22:08:59Z",
   "restaurants": [
     {
       "address": "12885 Beach Blvd #1, Stanton, CA 90680, USA",
@@ -566,13 +566,13 @@
       "specials_pages": [],
       "types": [
         "mexican_restaurant",
-        "hot_dog_stand",
-        "hamburger_restaurant",
-        "fast_food_restaurant",
         "taco_restaurant",
+        "fast_food_restaurant",
+        "hamburger_restaurant",
+        "family_restaurant",
+        "hot_dog_stand",
         "meal_takeaway",
         "american_restaurant",
-        "family_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -3881,8 +3881,8 @@
       "types": [
         "bakery",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -5745,6 +5745,30 @@
         "establishment"
       ],
       "website_url": "http://annoodlesandphosantaana.com/"
+    },
+    {
+      "address": "6731 Westminster Blvd. #101B, Westminster, CA 92683, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Westminster",
+      "google_maps_url": "https://maps.google.com/?cid=11502317605888333350&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {},
+      "latitude": 33.7606447,
+      "longitude": -118.01052329999999,
+      "name": "An Noodles and Pho",
+      "phone": "(657) 227-3206",
+      "place_id": "ChIJJexBfEAp3YARJhaysOtwoJ8",
+      "primary_type": "vietnamese_restaurant",
+      "specials_checked_at": "2027-01-01T21:26:05Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "vietnamese_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://annoodlesandphowestminster.com/"
     },
     {
       "address": "9572 Garden Grove Blvd, Garden Grove, CA 92844, USA",
@@ -8903,8 +8927,8 @@
       "types": [
         "bakery",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -10153,6 +10177,75 @@
         "establishment"
       ],
       "website_url": ""
+    },
+    {
+      "address": "15084 Goldenwest St, Westminster, CA 92683, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Westminster",
+      "google_maps_url": "https://maps.google.com/?cid=13188988219940402742&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "14:00",
+            "open": "07:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "14:00",
+            "open": "07:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "14:00",
+            "open": "07:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "14:00",
+            "open": "07:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "12:00",
+            "open": "07:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "14:00",
+            "open": "07:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "14:00",
+            "open": "07:00"
+          }
+        ]
+      },
+      "latitude": 33.7430179,
+      "longitude": -118.0063718,
+      "name": "BagelNow! Westminster",
+      "phone": "(657) 364-9029",
+      "place_id": "ChIJtVdizpEn3YARNvZbZOiyCLc",
+      "primary_type": "bagel_shop",
+      "specials_checked_at": "2027-01-01T21:26:05Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [],
+      "types": [
+        "bagel_shop",
+        "bakery",
+        "food_store",
+        "store",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": "https://bagelnow.us/"
     },
     {
       "address": "16566 Bolsa Chica St, Huntington Beach, CA 92649, USA",
@@ -11801,6 +11894,12 @@
           }
         ],
         "sunday": [
+          {
+            "close": "19:00",
+            "open": "08:00"
+          }
+        ],
+        "thursday": [
           {
             "close": "19:00",
             "open": "08:00"
@@ -15126,15 +15225,15 @@
       ],
       "types": [
         "pizza_restaurant",
-        "italian_restaurant",
-        "sandwich_shop",
         "meal_delivery",
+        "sandwich_shop",
         "food_delivery",
-        "food_store",
+        "italian_restaurant",
         "european_restaurant",
+        "food_store",
+        "store",
         "restaurant",
         "food",
-        "store",
         "point_of_interest",
         "establishment"
       ],
@@ -15366,7 +15465,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "https://www.facebook.com/61570887323139"
     },
     {
       "address": "12900 S Euclid St Unit 125, Garden Grove, CA 92840, USA",
@@ -18376,6 +18475,8 @@
       "phone": "(714) 895-4211",
       "place_id": "ChIJtRkBryAm3YARZ4uhh_xtC3o",
       "primary_type": "fast_food_restaurant",
+      "specials_checked_at": "2027-01-01T21:26:05Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
@@ -18385,7 +18486,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "https://bobsburgersrestaurant.shop/"
     },
     {
       "address": "10100 Westminster Ave, Garden Grove, CA 92843, USA",
@@ -22493,8 +22594,8 @@
         "bakery",
         "food_store",
         "food",
-        "store",
         "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": ""
@@ -22917,8 +23018,8 @@
       "types": [
         "bakery",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -26104,10 +26205,10 @@
       "primary_type": "restaurant",
       "specials_pages": [],
       "types": [
-        "food_store",
         "restaurant",
-        "food",
+        "food_store",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -27179,10 +27280,10 @@
       "types": [
         "pizza_restaurant",
         "pizza_delivery",
-        "italian_restaurant",
         "meal_takeaway",
         "meal_delivery",
         "food_delivery",
+        "italian_restaurant",
         "european_restaurant",
         "restaurant",
         "food",
@@ -28385,9 +28486,9 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
+        "chicken_restaurant",
         "hamburger_restaurant",
         "western_restaurant",
-        "chicken_restaurant",
         "american_restaurant",
         "restaurant",
         "food",
@@ -29151,9 +29252,9 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
+        "chicken_restaurant",
         "hamburger_restaurant",
         "western_restaurant",
-        "chicken_restaurant",
         "american_restaurant",
         "restaurant",
         "food",
@@ -30284,18 +30385,18 @@
         "asian_fusion_restaurant",
         "fusion_restaurant",
         "asian_restaurant",
-        "vietnamese_restaurant",
+        "meal_delivery",
         "coffee_shop",
-        "cafe",
         "bakery",
         "meal_takeaway",
-        "meal_delivery",
+        "cafe",
+        "vietnamese_restaurant",
         "food_delivery",
         "food_store",
         "restaurant",
         "food",
-        "store",
         "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": "https://www.carrotanddaikon.com/"
@@ -35899,8 +36000,8 @@
       "types": [
         "bakery",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -36172,8 +36273,8 @@
       "types": [
         "bakery",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -38282,7 +38383,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "https://www.instagram.com/comtamthanh.official/"
     },
     {
       "address": "13531 Beach Blvd, Westminster, CA 92683, USA",
@@ -38712,8 +38813,8 @@
       "specials_pages": [],
       "types": [
         "lounge_bar",
-        "night_club",
         "bar",
+        "night_club",
         "point_of_interest",
         "establishment"
       ],
@@ -41113,8 +41214,8 @@
         "coffee_shop",
         "cafe",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -42114,9 +42215,9 @@
       "specials_pages": [],
       "types": [
         "coffee_shop",
+        "dessert_shop",
         "vietnamese_restaurant",
         "cafe",
-        "dessert_shop",
         "confectionery",
         "food_store",
         "restaurant",
@@ -43429,7 +43530,7 @@
         "friday": [
           {
             "close": "03:30",
-            "open": "07:00"
+            "open": "06:00"
           }
         ],
         "monday": [
@@ -43452,7 +43553,7 @@
         ],
         "thursday": [
           {
-            "close": "22:00",
+            "close": "02:00",
             "open": "06:00"
           }
         ],
@@ -43480,14 +43581,14 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "breakfast_restaurant",
-        "hamburger_restaurant",
-        "vegan_restaurant",
-        "vegetarian_restaurant",
         "taco_restaurant",
+        "vegan_restaurant",
         "mexican_restaurant",
+        "hamburger_restaurant",
         "meal_takeaway",
+        "vegetarian_restaurant",
         "american_restaurant",
+        "breakfast_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -43504,7 +43605,7 @@
         "friday": [
           {
             "close": "02:00",
-            "open": "07:00"
+            "open": "06:00"
           }
         ],
         "monday": [
@@ -43527,7 +43628,7 @@
         ],
         "thursday": [
           {
-            "close": "22:00",
+            "close": "00:00",
             "open": "06:00"
           }
         ],
@@ -43555,13 +43656,13 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "breakfast_restaurant",
-        "hamburger_restaurant",
         "vegan_restaurant",
-        "vegetarian_restaurant",
         "taco_restaurant",
         "mexican_restaurant",
+        "hamburger_restaurant",
         "meal_takeaway",
+        "breakfast_restaurant",
+        "vegetarian_restaurant",
         "american_restaurant",
         "restaurant",
         "food",
@@ -45780,64 +45881,28 @@
       "latitude": 33.7599647,
       "longitude": -118.01782029999998,
       "name": "Dino's Italian Restaurant",
-      "phone": "",
+      "phone": "(714) 897-1552",
       "place_id": "ChIJeXi5Waso3YARu7X14AOtiuQ",
       "primary_type": "italian_restaurant",
-      "specials_checked_at": "2026-11-26T23:14:40Z",
+      "specials_checked_at": "2027-01-01T21:26:05Z",
       "specials_discovery_version": 4,
-      "specials_pages": [
-        {
-          "confidence": "high",
-          "discovered_via": "site_link",
-          "label": "Friday Lunch Specials",
-          "url": "https://thedinospizza.com/specials/friday-specials/"
-        },
-        {
-          "confidence": "high",
-          "discovered_via": "site_link",
-          "label": "Wednesday Lunch Specials",
-          "url": "https://thedinospizza.com/specials/wednesday-lunch-specials/"
-        },
-        {
-          "confidence": "medium",
-          "discovered_via": "page_text",
-          "label": "Website specials",
-          "url": "https://thedinospizza.com/"
-        },
-        {
-          "confidence": "medium",
-          "discovered_via": "site_link",
-          "label": "Specials",
-          "url": "https://thedinospizza.com/specials/"
-        },
-        {
-          "confidence": "medium",
-          "discovered_via": "site_link",
-          "label": "Dino\u2019s Family Specials",
-          "url": "https://thedinospizza.com/specials/family-specials/"
-        },
-        {
-          "confidence": "medium",
-          "discovered_via": "site_link",
-          "label": "Free Delivery 11 am to 2 pm",
-          "url": "https://thedinospizza.com/specials/free-delivery-11-am-to-2-pm/"
-        },
-        {
-          "confidence": "medium",
-          "discovered_via": "site_link",
-          "label": "Wine Wednesday Special",
-          "url": "https://thedinospizza.com/wine-wednesday-special/"
-        }
-      ],
+      "specials_pages": [],
       "types": [
         "italian_restaurant",
+        "pizza_restaurant",
+        "family_restaurant",
+        "catering_service",
+        "food_delivery",
         "european_restaurant",
+        "food_store",
+        "store",
         "restaurant",
         "food",
+        "service",
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://thedinospizza.com/"
+      "website_url": "https://thedinospizza.com/?utm_source=google"
     },
     {
       "address": "18912 Brookhurst St, Fountain Valley, CA 92708, USA",
@@ -46758,19 +46823,17 @@
       "phone": "(714) 892-0050",
       "place_id": "ChIJeWLSr54o3YARat9l9vNg3Cs",
       "primary_type": "donut_shop",
-      "specials_checked_at": "2026-11-26T23:14:40Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "donut_shop",
         "bakery",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://unitedautismthereapy.com/"
+      "website_url": ""
     },
     {
       "address": "3381 Katella Ave, Los Alamitos, CA 90720, USA",
@@ -47371,12 +47434,12 @@
         "cafe",
         "catering_service",
         "food_delivery",
-        "food_store",
-        "restaurant",
-        "food",
-        "store",
-        "point_of_interest",
         "service",
+        "restaurant",
+        "food_store",
+        "store",
+        "food",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": ""
@@ -48007,7 +48070,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://dripdrip.cafe/story"
+      "website_url": ""
     },
     {
       "address": "1316 Bison Ave, Newport Beach, CA 92660, USA",
@@ -48690,8 +48753,8 @@
       "hours": {
         "friday": [
           {
-            "close": "21:00",
-            "open": "05:00"
+            "close": "20:30",
+            "open": "08:30"
           }
         ],
         "monday": [
@@ -48714,8 +48777,8 @@
         ],
         "thursday": [
           {
-            "close": "21:00",
-            "open": "05:00"
+            "close": "12:30",
+            "open": "07:30"
           }
         ],
         "tuesday": [
@@ -48767,17 +48830,17 @@
       ],
       "types": [
         "coffee_shop",
-        "donut_shop",
-        "breakfast_restaurant",
-        "bagel_shop",
         "fast_food_restaurant",
-        "cafe",
-        "bakery",
+        "bagel_shop",
         "meal_takeaway",
-        "food_store",
+        "donut_shop",
+        "cafe",
+        "breakfast_restaurant",
+        "bakery",
         "restaurant",
-        "food",
+        "food_store",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -52911,13 +52974,13 @@
       "types": [
         "mexican_restaurant",
         "fast_food_restaurant",
-        "catering_service",
         "chicken_restaurant",
+        "catering_service",
         "food_delivery",
         "restaurant",
         "food",
-        "point_of_interest",
         "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://restaurants.elpolloloco.com/ca/westminster/13850-goldenwest-st?utm_source=gmb&utm_medium=yext"
@@ -53806,10 +53869,10 @@
       ],
       "types": [
         "mexican_restaurant",
-        "burrito_restaurant",
-        "chicken_restaurant",
         "taco_restaurant",
+        "chicken_restaurant",
         "meal_takeaway",
+        "burrito_restaurant",
         "meal_delivery",
         "food_delivery",
         "restaurant",
@@ -56265,9 +56328,9 @@
       ],
       "types": [
         "hamburger_restaurant",
-        "breakfast_restaurant",
         "fast_food_restaurant",
         "american_restaurant",
+        "breakfast_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -68496,26 +68559,7 @@
       "business_status": "OPERATIONAL",
       "city": "Westminster",
       "google_maps_url": "https://maps.google.com/?cid=13932010456340925336&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {
-        "friday": [
-          {
-            "close": "15:00",
-            "open": "09:00"
-          }
-        ],
-        "saturday": [
-          {
-            "close": "15:00",
-            "open": "09:00"
-          }
-        ],
-        "sunday": [
-          {
-            "close": "15:00",
-            "open": "09:00"
-          }
-        ]
-      },
+      "hours": {},
       "latitude": 33.753667199999995,
       "longitude": -117.99033800000001,
       "name": "Hoang Gia | Nem Nuong & Coffee",
@@ -72312,17 +72356,17 @@
       "specials_pages": [],
       "types": [
         "sandwich_shop",
-        "halal_restaurant",
         "vegan_restaurant",
-        "vegetarian_restaurant",
-        "catering_service",
+        "halal_restaurant",
         "meal_takeaway",
+        "catering_service",
+        "vegetarian_restaurant",
         "meal_delivery",
         "food_delivery",
+        "service",
         "restaurant",
         "food",
         "point_of_interest",
-        "service",
         "establishment"
       ],
       "website_url": "https://locations.ikessandwich.com/ca/westminster/551/?utm_source=gmb&utm_medium=profile&utm_campaign=westminister-location-page"
@@ -73370,9 +73414,9 @@
       "specials_pages": [],
       "types": [
         "hamburger_restaurant",
-        "diner",
         "fast_food_restaurant",
         "american_restaurant",
+        "diner",
         "restaurant",
         "food",
         "point_of_interest",
@@ -75122,14 +75166,14 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "breakfast_restaurant",
-        "hamburger_restaurant",
-        "dessert_restaurant",
         "chicken_restaurant",
+        "dessert_restaurant",
         "mexican_restaurant",
+        "hamburger_restaurant",
         "meal_delivery",
-        "food_delivery",
         "american_restaurant",
+        "food_delivery",
+        "breakfast_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -79344,53 +79388,10 @@
     },
     {
       "address": "15223 Beach Blvd, Westminster, CA 92683, USA",
-      "business_status": "OPERATIONAL",
+      "business_status": "CLOSED_TEMPORARILY",
       "city": "Westminster",
       "google_maps_url": "https://maps.google.com/?cid=13655006130935041293&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {
-        "friday": [
-          {
-            "close": "20:00",
-            "open": "10:00"
-          }
-        ],
-        "monday": [
-          {
-            "close": "20:00",
-            "open": "10:00"
-          }
-        ],
-        "saturday": [
-          {
-            "close": "20:00",
-            "open": "10:00"
-          }
-        ],
-        "sunday": [
-          {
-            "close": "18:00",
-            "open": "10:00"
-          }
-        ],
-        "thursday": [
-          {
-            "close": "20:00",
-            "open": "10:00"
-          }
-        ],
-        "tuesday": [
-          {
-            "close": "20:00",
-            "open": "10:00"
-          }
-        ],
-        "wednesday": [
-          {
-            "close": "20:00",
-            "open": "10:00"
-          }
-        ]
-      },
+      "hours": {},
       "latitude": 33.7410119,
       "longitude": -117.98997650000001,
       "name": "Just Hot Dogs Chicago Style",
@@ -79587,6 +79588,8 @@
       "phone": "(657) 210-4048",
       "place_id": "ChIJX2k1ar_f3IAR1wqzkzrIVZU",
       "primary_type": "korean_restaurant",
+      "specials_checked_at": "2027-01-01T21:26:05Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "korean_restaurant",
@@ -80537,8 +80540,8 @@
       "primary_type": "bar",
       "specials_pages": [],
       "types": [
-        "night_club",
         "karaoke",
+        "night_club",
         "bar",
         "point_of_interest",
         "establishment"
@@ -81818,7 +81821,16 @@
       "phone": "(657) 213-7442",
       "place_id": "ChIJfzbF9Kgu3YARdDLOB4mn8TE",
       "primary_type": "chicken_restaurant",
-      "specials_pages": [],
+      "specials_checked_at": "2027-01-01T21:26:05Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "medium",
+          "discovered_via": "page_text",
+          "label": "Website specials",
+          "url": "https://locations.kfc.com/ca/cypress/9041-valley-view-street"
+        }
+      ],
       "types": [
         "chicken_restaurant",
         "fast_food_restaurant",
@@ -82022,15 +82034,15 @@
       "types": [
         "meal_takeaway",
         "dessert_restaurant",
-        "vietnamese_restaurant",
+        "sandwich_shop",
         "coffee_shop",
         "cafe",
-        "sandwich_shop",
+        "vietnamese_restaurant",
         "food_store",
         "restaurant",
         "food",
-        "store",
         "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": ""
@@ -82149,6 +82161,8 @@
       "phone": "(714) 229-4997",
       "place_id": "ChIJhxZtcrwu3YARAXJBpyUBgDY",
       "primary_type": "diner",
+      "specials_checked_at": "2027-01-01T21:26:05Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "diner",
@@ -83572,6 +83586,8 @@
       "phone": "(949) 203-4863",
       "place_id": "ChIJH1YNOJvf3IARYwlh892e4PU",
       "primary_type": "sushi_restaurant",
+      "specials_checked_at": "2027-01-01T21:26:05Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "sushi_restaurant",
@@ -83838,6 +83854,8 @@
       "phone": "(657) 337-0784",
       "place_id": "ChIJj3G8AIUv3YARURuRbeH0mms",
       "primary_type": "sushi_restaurant",
+      "specials_checked_at": "2027-01-01T21:26:05Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "sushi_restaurant",
@@ -84624,11 +84642,11 @@
       "specials_pages": [],
       "types": [
         "mexican_restaurant",
+        "taco_restaurant",
         "soup_restaurant",
+        "meal_takeaway",
         "breakfast_restaurant",
         "burrito_restaurant",
-        "taco_restaurant",
-        "meal_takeaway",
         "restaurant",
         "food",
         "point_of_interest",
@@ -85471,6 +85489,8 @@
       "phone": "(949) 645-2226",
       "place_id": "ChIJuRP6AOzf3IARI722-_phdpA",
       "primary_type": "mexican_restaurant",
+      "specials_checked_at": "2027-01-01T21:26:05Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "mexican_restaurant",
@@ -86974,8 +86994,8 @@
         "bakery",
         "food_store",
         "food",
-        "store",
         "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": "https://lavieenrosebakeryandcoffee.azcpos.com/home/menu"
@@ -88747,7 +88767,58 @@
       "phone": "(714) 821-1175",
       "place_id": "ChIJATRDhsgo3YARWn2g4mlTOgI",
       "primary_type": "sandwich_shop",
-      "specials_pages": [],
+      "specials_checked_at": "2027-01-01T21:26:05Z",
+      "specials_discovery_version": 4,
+      "specials_pages": [
+        {
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://leesandwiches.com/enjoy-our-happy-holiday-great-deals-from-12-20-2020-1-1-2021-at-participating-locations-2/"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://leesandwiches.com/enjoy-our-happy-holiday-great-deals-from-12-20-2020-1-1-2021-at-participating-locations/"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://leesandwiches.com/gifting-your-loved-ones-with-our-new-year-gift-card-special-deals/"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://leesandwiches.com/happy-1st-anniversary-of-gardena-whole-week-special-promotion-gifts-only-at-gardena-from-09-28-10-04/"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://leesandwiches.com/happy-easter-promotion-only-from-4-2-to-4-11-2021/"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://leesandwiches.com/happy-thanksgiving-with-our-special-promotion-only-11-25-2021-2/"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://leesandwiches.com/happy-thanksgiving-with-our-special-promotion-only-11-25-2021-3/"
+        },
+        {
+          "confidence": "high",
+          "discovered_via": "sitemap",
+          "label": "Specials",
+          "url": "https://leesandwiches.com/happy-thanksgiving-with-our-special-promotion-only-11-25-2021/"
+        }
+      ],
       "types": [
         "sandwich_shop",
         "fast_food_restaurant",
@@ -91727,6 +91798,8 @@
       "phone": "(657) 238-6110",
       "place_id": "ChIJMyW-SAAv3YAR23lr5OlKdrs",
       "primary_type": "breakfast_restaurant",
+      "specials_checked_at": "2027-01-01T21:26:05Z",
+      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "breakfast_restaurant",
@@ -92398,8 +92471,8 @@
       "types": [
         "bakery",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -95022,9 +95095,9 @@
       "specials_pages": [],
       "types": [
         "mexican_restaurant",
-        "breakfast_restaurant",
-        "seafood_restaurant",
         "taco_restaurant",
+        "seafood_restaurant",
+        "breakfast_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -102123,9 +102196,9 @@
         }
       ],
       "types": [
-        "night_club",
         "karaoke",
         "bar",
+        "night_club",
         "point_of_interest",
         "establishment"
       ],
@@ -103830,14 +103903,14 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "breakfast_restaurant",
         "hamburger_restaurant",
-        "coffee_shop",
-        "cafe",
         "sandwich_shop",
         "american_restaurant",
-        "food_store",
+        "coffee_shop",
+        "cafe",
+        "breakfast_restaurant",
         "restaurant",
+        "food_store",
         "food",
         "store",
         "point_of_interest",
@@ -104198,7 +104271,7 @@
       "website_url": ""
     },
     {
-      "address": "10491 Bolsa Ave Unit b, Westminster, CA 92683, USA",
+      "address": "10491 Bolsa Ave Ste b, Westminster, CA 92683, USA",
       "business_status": "OPERATIONAL",
       "city": "Westminster",
       "google_maps_url": "https://maps.google.com/?cid=12758983634369404814&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
@@ -105072,8 +105145,8 @@
       ],
       "types": [
         "restaurant",
-        "pub",
         "sports_bar",
+        "pub",
         "bar",
         "food",
         "point_of_interest",
@@ -124573,8 +124646,6 @@
       "phone": "(714) 531-2490",
       "place_id": "ChIJqatB6cYn3YARBBk7-H5szBU",
       "primary_type": "restaurant",
-      "specials_checked_at": "2026-11-26T23:14:40Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "vietnamese_restaurant",
@@ -124583,10 +124654,10 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://link.amazon/B0a5HB3b1"
+      "website_url": "https://rebrand.ly/pho79"
     },
     {
-      "address": "14072 Magnolia St #107, Westminster, CA 92683, USA",
+      "address": "14072 Magnolia St Ste 107, Westminster, CA 92683, USA",
       "business_status": "OPERATIONAL",
       "city": "Westminster",
       "google_maps_url": "https://maps.google.com/?cid=6317123557024181303&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
@@ -124617,7 +124688,7 @@
         ],
         "thursday": [
           {
-            "close": "20:00",
+            "close": "00:00",
             "open": "08:30"
           }
         ],
@@ -125018,7 +125089,7 @@
       "website_url": "http://photastee.com/"
     },
     {
-      "address": "10451 Bolsa Ave #101, Westminster, CA 92683, USA",
+      "address": "10451 Bolsa Ave Ste 101, Westminster, CA 92683, USA",
       "business_status": "OPERATIONAL",
       "city": "Westminster",
       "google_maps_url": "https://maps.google.com/?cid=9618219715416014553&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
@@ -125971,37 +126042,37 @@
         "friday": [
           {
             "close": "23:00",
-            "open": "10:00"
+            "open": "08:00"
           }
         ],
         "monday": [
           {
             "close": "22:00",
-            "open": "10:00"
+            "open": "08:00"
           }
         ],
         "saturday": [
           {
             "close": "23:00",
-            "open": "10:00"
+            "open": "08:00"
           }
         ],
         "sunday": [
           {
             "close": "22:00",
-            "open": "10:00"
+            "open": "08:00"
           }
         ],
         "thursday": [
           {
             "close": "22:00",
-            "open": "10:00"
+            "open": "08:00"
           }
         ],
         "wednesday": [
           {
             "close": "22:00",
-            "open": "10:00"
+            "open": "08:00"
           }
         ]
       },
@@ -127717,9 +127788,9 @@
       "specials_pages": [],
       "types": [
         "mexican_restaurant",
-        "hot_dog_stand",
-        "seafood_restaurant",
         "taco_restaurant",
+        "seafood_restaurant",
+        "hot_dog_stand",
         "meal_takeaway",
         "american_restaurant",
         "restaurant",
@@ -128015,8 +128086,8 @@
       ],
       "types": [
         "hawaiian_restaurant",
-        "meal_takeaway",
         "american_restaurant",
+        "meal_takeaway",
         "restaurant",
         "food",
         "point_of_interest",
@@ -129369,10 +129440,10 @@
       "specials_pages": [],
       "types": [
         "chicken_restaurant",
-        "cajun_restaurant",
         "fast_food_restaurant",
-        "seafood_restaurant",
+        "cajun_restaurant",
         "american_restaurant",
+        "seafood_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -129580,9 +129651,9 @@
       "specials_pages": [],
       "types": [
         "fast_food_restaurant",
-        "cajun_restaurant",
-        "seafood_restaurant",
         "chicken_restaurant",
+        "seafood_restaurant",
+        "cajun_restaurant",
         "american_restaurant",
         "restaurant",
         "food",
@@ -129978,13 +130049,13 @@
       "types": [
         "bar",
         "cocktail_bar",
-        "bar_and_grill",
         "sports_bar",
+        "bar_and_grill",
         "sports_complex",
-        "event_venue",
         "sports_activity_location",
         "restaurant",
         "food",
+        "event_venue",
         "point_of_interest",
         "establishment"
       ],
@@ -131185,7 +131256,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "https://www.instagram.com/quancheers/"
     },
     {
       "address": "14241 N Euclid St C11, Garden Grove, CA 92843, USA",
@@ -131502,7 +131573,7 @@
       "website_url": "http://queenspancakes.com/"
     },
     {
-      "address": "14024 Magnolia St #102, Westminster, CA 92683, USA",
+      "address": "14024 Magnolia St Ste 102, Westminster, CA 92683, USA",
       "business_status": "OPERATIONAL",
       "city": "Westminster",
       "google_maps_url": "https://maps.google.com/?cid=12977621368151429610&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
@@ -131696,6 +131767,71 @@
         "establishment"
       ],
       "website_url": "https://findaloco.com/en/directory/quan-bun-ban-mai/"
+    },
+    {
+      "address": "9098 Bolsa Ave, Westminster, CA 92683, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Westminster",
+      "google_maps_url": "https://maps.google.com/?cid=11060911504649420977&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "19:00",
+            "open": "08:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "19:00",
+            "open": "08:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "19:00",
+            "open": "08:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "19:00",
+            "open": "08:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "19:00",
+            "open": "08:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "19:00",
+            "open": "08:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "19:00",
+            "open": "08:00"
+          }
+        ]
+      },
+      "latitude": 33.7443324,
+      "longitude": -117.97065459999999,
+      "name": "Qu\u00e1n Chay T\u00f9 Thi\u00ean",
+      "phone": "",
+      "place_id": "ChIJuw2UPQAn3YARsQCpBmlAgJk",
+      "primary_type": "vegetarian_restaurant",
+      "specials_pages": [],
+      "types": [
+        "vegetarian_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
     },
     {
       "address": "10563 Bolsa Ave, Garden Grove, CA 92843, USA",
@@ -134254,6 +134390,67 @@
       "website_url": ""
     },
     {
+      "address": "7681 Westminster Blvd., Westminster, CA 92683, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Westminster",
+      "google_maps_url": "https://maps.google.com/?cid=12751073721227084231&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "friday": [
+          {
+            "close": "16:00",
+            "open": "10:00"
+          }
+        ],
+        "monday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "20:00",
+            "open": "10:00"
+          }
+        ],
+        "sunday": [
+          {
+            "close": "18:00",
+            "open": "10:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "16:00",
+            "open": "10:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "16:00",
+            "open": "10:00"
+          }
+        ]
+      },
+      "latitude": 33.759697599999996,
+      "longitude": -117.9953242,
+      "name": "Rieu House",
+      "phone": "(657) 334-9140",
+      "place_id": "ChIJa2Kwn1gn3YARxwGPyv3p9LA",
+      "primary_type": "asian_restaurant",
+      "specials_pages": [],
+      "types": [
+        "asian_restaurant",
+        "noodle_shop",
+        "vietnamese_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
+    },
+    {
       "address": "17236 CA-1, Huntington Beach, CA 92649, USA",
       "business_status": "OPERATIONAL",
       "city": "Huntington Beach",
@@ -134496,14 +134693,13 @@
       "name": "Rise & Dine Cuisine",
       "phone": "(657) 431-9040",
       "place_id": "ChIJGdHgus4n3YARCpb0g35z9Qg",
-      "primary_type": "brunch_restaurant",
+      "primary_type": "restaurant",
       "specials_checked_at": "2026-11-26T23:14:40Z",
       "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
-        "brunch_restaurant",
-        "breakfast_restaurant",
         "restaurant",
+        "brunch_restaurant",
         "food",
         "point_of_interest",
         "establishment"
@@ -134527,10 +134723,6 @@
           }
         ],
         "saturday": [
-          {
-            "close": "14:30",
-            "open": "11:00"
-          },
           {
             "close": "21:00",
             "open": "16:30"
@@ -137660,6 +137852,53 @@
         "establishment"
       ],
       "website_url": "http://www.saborcito.com/"
+    },
+    {
+      "address": "9061 Edinger Ave, Westminster, CA 92683, USA",
+      "business_status": "OPERATIONAL",
+      "city": "Westminster",
+      "google_maps_url": "https://maps.google.com/?cid=4866737939791426415&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "hours": {
+        "monday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ],
+        "saturday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ],
+        "tuesday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ],
+        "wednesday": [
+          {
+            "close": "21:00",
+            "open": "08:00"
+          }
+        ]
+      },
+      "latitude": 33.7305828,
+      "longitude": -117.97086069999999,
+      "name": "Sabor Neza Mexican Food",
+      "phone": "(657) 227-3587",
+      "place_id": "ChIJq0nvL7sn3YARbzMvBF8gikM",
+      "primary_type": "mexican_restaurant",
+      "specials_pages": [],
+      "types": [
+        "mexican_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "website_url": ""
     },
     {
       "address": "17225 Brookhurst St, Fountain Valley, CA 92708, USA",
@@ -146014,13 +146253,13 @@
       "specials_pages": [],
       "types": [
         "donut_shop",
-        "breakfast_restaurant",
+        "sandwich_shop",
         "coffee_shop",
         "cafe",
-        "sandwich_shop",
+        "breakfast_restaurant",
         "bakery",
-        "food_store",
         "restaurant",
+        "food_store",
         "food",
         "store",
         "point_of_interest",
@@ -148082,7 +148321,7 @@
       "website_url": "https://www.starbucks.com/store-locator/store/94724/"
     },
     {
-      "address": "13102 Goldenwest St, Westminster, CA 92683, USA",
+      "address": "13102 Goldenwest St A, Westminster, CA 92683, USA",
       "business_status": "OPERATIONAL",
       "city": "Westminster",
       "google_maps_url": "https://maps.google.com/?cid=18090187874005074683&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
@@ -148136,8 +148375,6 @@
       "phone": "(714) 894-1733",
       "place_id": "ChIJAyLGq8Al3YAR-8ImhgZCDfs",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-26T23:14:40Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
@@ -148152,7 +148389,7 @@
         "store",
         "establishment"
       ],
-      "website_url": "https://www.starbucks.com/store-locator/store/12829/"
+      "website_url": "https://www.starbucks.com/stores/6800-80380/ca/westminster/13102-goldenwest-street-a-westminster"
     },
     {
       "address": "13172 W Garden Grove Blvd, Garden Grove, CA 92843, USA",
@@ -148368,7 +148605,7 @@
       "website_url": "https://www.starbucks.com/store-locator/store/1012235/"
     },
     {
-      "address": "14022 Springdale St, Westminster, CA 92683, USA",
+      "address": "14022 Springdale St Ste M, Westminster, CA 92683, USA",
       "business_status": "OPERATIONAL",
       "city": "Westminster",
       "google_maps_url": "https://maps.google.com/?cid=2961899407962728443&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
@@ -148376,43 +148613,43 @@
         "friday": [
           {
             "close": "20:00",
-            "open": "04:30"
+            "open": "04:00"
           }
         ],
         "monday": [
           {
             "close": "20:00",
-            "open": "04:30"
+            "open": "04:00"
           }
         ],
         "saturday": [
           {
             "close": "20:00",
-            "open": "04:30"
+            "open": "04:00"
           }
         ],
         "sunday": [
           {
             "close": "20:00",
-            "open": "04:30"
+            "open": "04:00"
           }
         ],
         "thursday": [
           {
             "close": "20:00",
-            "open": "04:30"
+            "open": "04:00"
           }
         ],
         "tuesday": [
           {
             "close": "20:00",
-            "open": "04:30"
+            "open": "04:00"
           }
         ],
         "wednesday": [
           {
             "close": "20:00",
-            "open": "04:30"
+            "open": "04:00"
           }
         ]
       },
@@ -148422,23 +148659,21 @@
       "phone": "(714) 903-7807",
       "place_id": "ChIJD1k6_VMv3YAR--cOmNHHGik",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-26T23:14:40Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
         "internet_cafe",
-        "breakfast_restaurant",
         "cafe",
-        "food_store",
-        "restaurant",
-        "food",
-        "store",
-        "point_of_interest",
+        "breakfast_restaurant",
         "service",
+        "restaurant",
+        "food_store",
+        "store",
+        "food",
+        "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://www.starbucks.com/store-locator/store/14013/"
+      "website_url": "https://www.starbucks.com/stores/6828-83041/ca/westminster/14022-springdale-street-suite-m-westminster"
     },
     {
       "address": "14041 Beach Blvd, Westminster, CA 92683, USA",
@@ -148495,8 +148730,6 @@
       "phone": "(714) 898-9202",
       "place_id": "ChIJAyLGq8Al3YARuS-aQ3-gU5E",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-26T23:14:40Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
@@ -148506,12 +148739,12 @@
         "food_store",
         "restaurant",
         "food",
+        "service",
         "store",
         "point_of_interest",
-        "service",
         "establishment"
       ],
-      "website_url": "https://www.starbucks.com/store-locator/store/1024381"
+      "website_url": "https://www.starbucks.com/stores/6990-285761/ca/westminster/14041-beach-blvd-westminster"
     },
     {
       "address": "1425 E Edinger Ave, Santa Ana, CA 92705, USA",
@@ -148706,23 +148939,21 @@
       "phone": "(714) 892-6306",
       "place_id": "ChIJ-xkDhhIm3YAReIBwnocebcE",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-26T23:14:40Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
         "internet_cafe",
-        "breakfast_restaurant",
         "cafe",
-        "food_store",
-        "restaurant",
-        "food",
-        "store",
-        "point_of_interest",
+        "breakfast_restaurant",
         "service",
+        "restaurant",
+        "food_store",
+        "store",
+        "food",
+        "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://www.starbucks.com/store-locator/store/1005311/"
+      "website_url": "https://www.starbucks.com/stores/19353-183744/ca/westminster/15388-goldenwest-st-westminster"
     },
     {
       "address": "16470 Pacific Coast Hwy, Huntington Beach, CA 92649, USA",
@@ -149410,19 +149641,17 @@
       "phone": "(714) 657-1351",
       "place_id": "ChIJgS8O-gUm3YARDMkm37SXh7M",
       "primary_type": "coffee_shop",
-      "specials_checked_at": "2026-11-26T23:14:40Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "coffee_shop",
         "cafe",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://www.starbucks.com/store-locator/store/7638"
+      "website_url": "https://www.starbucks.com/stores/76797-108113/ca/westminster/200-westminster-mall-westminster"
     },
     {
       "address": "2096 Harbor Blvd, Costa Mesa, CA 92627, USA",
@@ -153418,12 +153647,12 @@
         "sandwich_shop",
         "fast_food_restaurant",
         "catering_service",
-        "meal_takeaway",
         "food_delivery",
+        "meal_takeaway",
         "restaurant",
         "food",
-        "point_of_interest",
         "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://restaurants.subway.com/united-states/ca/westminster/14004-beach-boulevard?utm_source=yxt-goog&utm_medium=local&utm_term=acq&utm_content=33458&utm_campaign=evergreen-2020&y_source=1_MTQ4OTcwNzYtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
@@ -153489,13 +153718,13 @@
       "types": [
         "sandwich_shop",
         "fast_food_restaurant",
-        "catering_service",
         "meal_takeaway",
+        "catering_service",
         "food_delivery",
+        "service",
         "restaurant",
         "food",
         "point_of_interest",
-        "service",
         "establishment"
       ],
       "website_url": "https://restaurants.subway.com/united-states/ca/westminster/14022-springdale-st?utm_source=yxt-goog&utm_medium=local&utm_term=acq&utm_content=6517&utm_campaign=evergreen-2020&y_source=1_MTQ4OTY5NDAtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
@@ -153631,13 +153860,13 @@
       "types": [
         "sandwich_shop",
         "fast_food_restaurant",
-        "catering_service",
         "meal_takeaway",
+        "catering_service",
         "food_delivery",
         "restaurant",
         "food",
-        "point_of_interest",
         "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "https://restaurants.subway.com/united-states/ca/westminster/14920-beach-blvd?utm_source=yxt-goog&utm_medium=local&utm_term=acq&utm_content=230&utm_campaign=evergreen-2020&y_source=1_MTQ5MDYxMTUtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
@@ -157612,12 +157841,6 @@
             "open": "10:00"
           }
         ],
-        "sunday": [
-          {
-            "close": "19:00",
-            "open": "10:00"
-          }
-        ],
         "thursday": [
           {
             "close": "19:00",
@@ -160923,7 +161146,7 @@
         "friday": [
           {
             "close": "02:30",
-            "open": "08:00"
+            "open": "10:00"
           }
         ],
         "monday": [
@@ -160941,6 +161164,12 @@
         "sunday": [
           {
             "close": "02:30",
+            "open": "08:00"
+          }
+        ],
+        "thursday": [
+          {
+            "close": "21:00",
             "open": "08:00"
           }
         ],
@@ -160975,9 +161204,9 @@
       ],
       "types": [
         "fast_food_restaurant",
-        "burrito_restaurant",
         "taco_restaurant",
         "mexican_restaurant",
+        "burrito_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -162942,7 +163171,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "https://www.tiktok.com/@tacoselmay0"
     },
     {
       "address": "1619 N Spurgeon St, Santa Ana, CA 92701, USA",
@@ -165795,14 +166024,14 @@
       "specials_pages": [],
       "types": [
         "seafood_restaurant",
-        "chinese_restaurant",
         "family_restaurant",
+        "chinese_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
         "establishment"
       ],
-      "website_url": ""
+      "website_url": "https://www.facebook.com/100867716624718"
     },
     {
       "address": "8951Chapman Ave, Garden Grove, CA 92841, USA",
@@ -167450,8 +167679,8 @@
         "cafe",
         "tea_house",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -171214,9 +171443,9 @@
       "specials_pages": [],
       "types": [
         "restaurant",
-        "hamburger_restaurant",
         "taco_restaurant",
         "mexican_restaurant",
+        "hamburger_restaurant",
         "american_restaurant",
         "food",
         "point_of_interest",
@@ -173014,8 +173243,8 @@
       ],
       "types": [
         "seafood_restaurant",
-        "cajun_restaurant",
         "mexican_restaurant",
+        "cajun_restaurant",
         "american_restaurant",
         "restaurant",
         "food",
@@ -175119,41 +175348,10 @@
     },
     {
       "address": "6731 Westminster Blvd. #101B, Westminster, CA 92683, USA",
-      "business_status": "OPERATIONAL",
+      "business_status": "CLOSED_TEMPORARILY",
       "city": "Westminster",
       "google_maps_url": "https://maps.google.com/?cid=5536741321179705581&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-      "hours": {
-        "friday": [
-          {
-            "close": "21:00",
-            "open": "11:00"
-          }
-        ],
-        "saturday": [
-          {
-            "close": "21:00",
-            "open": "11:00"
-          }
-        ],
-        "sunday": [
-          {
-            "close": "21:00",
-            "open": "23:00"
-          }
-        ],
-        "tuesday": [
-          {
-            "close": "21:00",
-            "open": "11:00"
-          }
-        ],
-        "wednesday": [
-          {
-            "close": "21:00",
-            "open": "11:00"
-          }
-        ]
-      },
+      "hours": {},
       "latitude": 33.7606447,
       "longitude": -118.01052329999999,
       "name": "The Tray Fusion Grill",
@@ -175165,9 +175363,9 @@
       "specials_pages": [],
       "types": [
         "asian_fusion_restaurant",
-        "fusion_restaurant",
-        "asian_restaurant",
         "fast_food_restaurant",
+        "asian_restaurant",
+        "fusion_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
@@ -179925,13 +180123,13 @@
         "saturday": [
           {
             "close": "17:00",
-            "open": "06:00"
+            "open": "05:00"
           }
         ],
         "sunday": [
           {
             "close": "17:00",
-            "open": "05:00"
+            "open": "06:00"
           }
         ],
         "thursday": [
@@ -179959,16 +180157,7 @@
       "phone": "(714) 622-4821",
       "place_id": "ChIJNVVQzSwm3YARpaApxgg05Po",
       "primary_type": "vietnamese_restaurant",
-      "specials_checked_at": "2026-11-26T23:14:40Z",
-      "specials_discovery_version": 4,
-      "specials_pages": [
-        {
-          "confidence": "high",
-          "discovered_via": "site_link",
-          "label": "Daily Special Dishes (Served 6:00 AM \u2013 2:00 PM)",
-          "url": "https://teobanhmibanhcuon.gbic.shop/"
-        }
-      ],
+      "specials_pages": [],
       "types": [
         "vietnamese_restaurant",
         "sandwich_shop",
@@ -179977,7 +180166,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://teobanhmibanhcuon.gbic.shop/"
+      "website_url": ""
     },
     {
       "address": "349 Old Newport Blvd, Newport Beach, CA 92663, USA",
@@ -180864,8 +181053,8 @@
         "bakery",
         "food_store",
         "food",
-        "store",
         "point_of_interest",
+        "store",
         "establishment"
       ],
       "website_url": "https://findaloco.com/en/directory/van-s-bakery/"
@@ -183957,8 +184146,8 @@
       "types": [
         "bakery",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -185733,8 +185922,8 @@
         "donut_shop",
         "bakery",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
@@ -186743,15 +186932,15 @@
       ],
       "types": [
         "fast_food_restaurant",
+        "hot_dog_restaurant",
         "ice_cream_shop",
+        "american_restaurant",
         "dessert_shop",
         "confectionery",
-        "hot_dog_restaurant",
-        "american_restaurant",
         "food_store",
+        "store",
         "restaurant",
         "food",
-        "store",
         "point_of_interest",
         "establishment"
       ],
@@ -189504,8 +189693,8 @@
         "shipping_service",
         "restaurant",
         "food",
-        "point_of_interest",
         "service",
+        "point_of_interest",
         "establishment"
       ],
       "website_url": "http://www.yalakabab.com/"
@@ -189559,8 +189748,6 @@
       "phone": "(714) 899-8425",
       "place_id": "ChIJORSGqrAo3YARjcgtk2ZnjA8",
       "primary_type": "japanese_restaurant",
-      "specials_checked_at": "2026-11-26T23:14:40Z",
-      "specials_discovery_version": 4,
       "specials_pages": [],
       "types": [
         "japanese_restaurant",
@@ -189573,7 +189760,7 @@
         "point_of_interest",
         "establishment"
       ],
-      "website_url": "https://orderyamasteriyaki.com/"
+      "website_url": "https://cash.app/$yamasteriyaki"
     },
     {
       "address": "19091 Beach Blvd, Huntington Beach, CA 92648, USA",
@@ -190701,8 +190888,8 @@
       "types": [
         "bakery",
         "food_store",
-        "food",
         "store",
+        "food",
         "point_of_interest",
         "establishment"
       ],
